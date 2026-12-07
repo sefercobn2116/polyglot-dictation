@@ -65,6 +65,9 @@ const State = {
 		this.checkPWAInstall();
 		this.checkOnlineStatus();
 
+		// Initialize data loader
+		this.dataLoader = new DataLoader(this);
+
 		// Initialize language selection
 		this.languageSelect = new LanguageSelect(this);
 		await this.languageSelect.init((nativeLang, targetLang) => {
