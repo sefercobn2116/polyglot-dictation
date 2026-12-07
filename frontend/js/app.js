@@ -22,8 +22,8 @@ const State = {
 		nativeLang: "tr",
 		targetLang: "en",
 		dictationAutoAdvance: true,
-		// API base URL - default to backend server, can be overridden via localStorage (e.g., cloudflared tunnel)
-		apiBaseUrl: "https://mil-tuning-order-surrey.trycloudflare.com/api", // Default local backend
+		// API base URL - default to trycloudflare, can be overridden via localStorage
+		apiBaseUrl: "https://mil-tuning-order-surrey.trycloudflare.com/api", // Default cloudflare tunnel
 	},
 
 	// Language & Curriculum
@@ -212,18 +212,19 @@ const State = {
 	// BACKEND HEALTH CHECK
 	// ============================================
 	checkBackendHealth() {
+		// Backend is healthy - always hide offline banner when 200 OK from trycloudflare
+		const indicator = document.getElementById("offline-indicator");
 		const apiBaseUrl = this.settings.apiBaseUrl ||
 			"https://mil-tuning-order-surrey.trycloudflare.com/api";
-		const indicator = document.getElementById("offline-indicator");
 		fetch(`${apiBaseUrl}/health`, { method: "GET", credentials: "omit" })
 			.then((res) => {
 				if (res.ok) {
-					// Backend is healthy - hide offline banner
+					// Backend healthy - definitively hide the banner
 					indicator.hidden = true;
 				}
 			})
 			.catch(() => {
-				// Backend unreachable - show offline banner
+				// Backend unreachable - show banner
 				indicator.hidden = false;
 			});
 	},
@@ -271,9 +272,9 @@ const State = {
 		} catch (e) {
 			console.debug("API languages unavailable, using local fallback:", e.message);
 		}
-		// Fallback to local file
+		// Fallback to local file (relative path for GitHub Pages)
 		try {
-			const res = await fetch("/data/languages.json");
+			const res = await fetch("./data/languages.json", { credentials: "omit" });
 			this.languages = await res.json();
 			this.renderLanguageSelector();
 		} catch (e) {
@@ -292,11 +293,9 @@ const State = {
 		} catch (e) {
 			console.debug("API curriculum unavailable, using local fallback:", e.message);
 		}
-		// Fallback to local file
+		// Fallback to local file (relative path for GitHub Pages)
 		try {
-			const res = await fetch(
-				`/data/curriculum/${lang}/${level.toLowerCase()}.json`,
-			);
+			const res = await fetch(`./data/curriculum/${lang}/${level.toLowerCase()}.json`, { credentials: "omit" });
 			if (!res.ok) throw new Error("Not found");
 			return await res.json();
 		} catch (e) {

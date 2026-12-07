@@ -1,0 +1,501 @@
+{
+  "language": "sr",
+  "level": "A0",
+  "name": "Srpski Osnove - Prvi Koraci",
+  "description": "Osnove srpskog jezika: azbuka, osnovni pozdravi, brojevi i osnovne fraze (latinica i ćirilica)",
+  "estimatedHours": 5,
+  "modules": [
+    {
+      "id": "modul-1",
+      "title": "Azbuka i Zvuci",
+      "description": "Nauči srpsku azbuku (latinica i ćirilica) i osnovnu izgovor",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "lekcija-1",
+          "title": "Samoglasnici (A, E, I, O, U)",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "sr-a0-1-1-1",
+              "text": "A / А",
+              "translation": "A (samoglasnik)",
+              "phonetic": "/a/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-1-2",
+              "text": "E / Е",
+              "translation": "E (samoglasnik)",
+              "phonetic": "/e/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-1-3",
+              "text": "I / И",
+              "translation": "I (samoglasnik)",
+              "phonetic": "/i/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-1-4",
+              "text": "O / О",
+              "translation": "O (samoglasnik)",
+              "phonetic": "/o/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-1-5",
+              "text": "U / У",
+              "translation": "U (samoglasnik)",
+              "phonetic": "/u/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-1-6",
+              "text": "a e i o u / а е и о у",
+              "translation": "Svi samoglasnici",
+              "phonetic": "/a e i o u/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-1-7",
+              "text": "kuća / кућа",
+              "translation": "ev",
+              "phonetic": "/ˈku.tɕa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-1-8",
+              "text": "knjiga / књига",
+              "translation": "kitap",
+              "phonetic": "/ˈkɲi.ɡa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-1-9",
+              "text": "auto / ауто",
+              "translation": "araba",
+              "phonetic": "/ˈau.to/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-1-10",
+              "text": "Srpska azbuka ima trideset slova. / Српска азбука има тридесет слова.",
+              "translation": "Sırp azbukası otuz harften oluşur.",
+              "phonetic": "/ˈsrps.ka ˈaz.bu.ka i.ma ˈtri.de.set ˈslo.va/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "lekcija-2",
+          "title": "Posebni Suglasnici (Č, Ć, Đ, DŽ, Lj, Nj, Š, Ž)",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "sr-a0-1-2-1",
+              "text": "Č / Ч",
+              "translation": "Ç (çimçik ç)",
+              "phonetic": "/tʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-2-2",
+              "text": "Ć / Ћ",
+              "translation": "Yumuşak ç (tj)",
+              "phonetic": "/tɕ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-2-3",
+              "text": "Đ / Ђ",
+              "translation": "Yumuşak d (dj)",
+              "phonetic": "/dʑ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-2-4",
+              "text": "čokolada / чоколада",
+              "translation": "çikolata",
+              "phonetic": "/tʃo.ko.ˈla.da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-2-5",
+              "text": "ćevapi / ћевапи",
+              "translation": "çevapi (yemek)",
+              "phonetic": "/ˈtɛ.va.pi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-2-6",
+              "text": "đavo / ђаво",
+              "translation": "şeytan",
+              "phonetic": "/ˈdʑa.vo/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-2-7",
+              "text": "džep / џеп",
+              "translation": "cep",
+              "phonetic": "/dʒep/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-2-8",
+              "text": "ljubav / љубав",
+              "translation": "aşk/sevgi",
+              "phonetic": "/ˈʎu.baʋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-2-9",
+              "text": "nja / ња",
+              "translation": "o (kısaltma)",
+              "phonetic": "/ɲa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-1-2-10",
+              "text": "Školski džep je pun čokolade. / Школски џеп је пун чоколаде.",
+              "translation": "Okul cebi çikolatayla dolu.",
+              "phonetic": "/ˈʃkol.ski dʒep jɛ pun tʃo.ko.ˈla.de/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-2",
+      "title": "Pozdravli i Upoznavanje",
+      "description": "Osnovni pozdravi i predstavljanje sebi",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "lekcija-3",
+          "title": "Osnovni Pozdravi",
+          "type": "dictation",
+          "order": 1,
+          "items": [
+            {
+              "id": "sr-a0-2-1-1",
+              "text": "Zdravo / Здраво",
+              "translation": "Merhaba",
+              "phonetic": "/ˈzdra.ʋo/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-1-2",
+              "text": "Dobro jutro / Добро јутро",
+              "translation": "Günaydın",
+              "phonetic": "/ˈdob.ro ˈju.tro/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-1-3",
+              "text": "Dobar dan / Добар дан",
+              "translation": "İyi günler",
+              "phonetic": "/ˈdo.bar dan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-1-4",
+              "text": "Dobro veče / Добро вече",
+              "translation": "İyi akşamlar",
+              "phonetic": "/ˈdob.ro ˈve.tʃe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-1-5",
+              "text": "Kako si? / Како си?",
+              "translation": "Nasılsın?",
+              "phonetic": "/ˈka.ko si/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-1-6",
+              "text": "Dobro sam, hvala / Добро сам, хвала",
+              "translation": "İyiyim, teşekkürler",
+              "phonetic": "/ˈdo.bro sam ˈxva.la/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-1-7",
+              "text": "A ti? / А ти?",
+              "translation": "Sen nasılsın?",
+              "phonetic": "/a ti/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-1-8",
+              "text": "Ćao / Ћао",
+              "translation": "Hoşça kal/Güle güle",
+              "phonetic": "/tɕao/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-1-9",
+              "text": "Doviđenja / Довиђења",
+              "translation": "Görüşürüz",
+              "phonetic": "/do.vi.ˈd͡ʑe.ɲa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-1-10",
+              "text": "Zdravo, dobro jutro. Kako si? / Здраво, добро јутро. Како си?",
+              "translation": "Merhaba, günaydın. Nasılsın?",
+              "phonetic": "/ˈzdra.ʋo ˈdob.ro ˈju.tro ˈka.ko si/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "lekcija-4",
+          "title": "Predstavljanje Sebi",
+          "type": "pronunciation",
+          "order": 2,
+          "items": [
+            {
+              "id": "sr-a0-2-2-1",
+              "text": "Zovem se... / Зовем се...",
+              "translation": "Benim adım...",
+              "phonetic": "/ˈzo.ʋem se/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-2-2",
+              "text": "Ja sam... / Ја сам...",
+              "translation": "Ben...",
+              "phonetic": "/ja sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-2-3",
+              "text": "Iz... sam / Из... сам",
+              "translation": "...'lıyım/...'den geliyorum",
+              "phonetic": "/iz sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-2-4",
+              "text": "Živim u... / Живим у...",
+              "translation": "...'de yaşıyorum",
+              "phonetic": "/ˈʒi.vim u/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-2-5",
+              "text": "Imam... godina / Имам... година",
+              "translation": "... yaşındayım",
+              "phonetic": "/ˈi.mam ... ˈɡo.di.na/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-2-6",
+              "text": "Ja sam student / Ја сам студент",
+              "translation": "Öğrenciyim (erkek)",
+              "phonetic": "/ja sam stu.ˈdent/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-2-7",
+              "text": "Ja sam studentkinja / Ја сам студенткиња",
+              "translation": "Öğrenciyim (kadın)",
+              "phonetic": "/ja sam stu.dent.ˈki.ɲa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-2-8",
+              "text": "Volim srpski / Волим српски",
+              "translation": "Sırpça seviyorum",
+              "phonetic": "/ˈvo.lim ˈsrps.ki/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-2-9",
+              "text": "Drago mi je / Драго ми је",
+              "translation": "Tanıştığımıza memnun oldum",
+              "phonetic": "/ˈdra.ɡo mi je/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-2-2-10",
+              "text": "Zovem se Ana. Iz Srbije sam. Imam dvadeset pet godina. / Зовем се Ана. Из Србије сам. Имам двадесет пет година.",
+              "translation": "Benim adım Ana. Sırbistanlıyım. Yirmi beş yaşındayım.",
+              "phonetic": "/ˈzo.ʋem se ˈa.na iz ˈsrbi.je sam ˈi.mam dva.de.set ˈpet ˈɡo.di.na/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-3",
+      "title": "Brojevi i Osnovne Reči",
+      "description": "Brojevi 1-20 i osnovni reči za svakodnevni život",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "lekcija-5",
+          "title": "Brojevi (1-10)",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "sr-a0-3-1-1",
+              "text": "jedan / један",
+              "translation": "bir",
+              "phonetic": "/ˈje.dan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-1-2",
+              "text": "dva / два",
+              "translation": "iki",
+              "phonetic": "/dva/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-1-3",
+              "text": "tri / три",
+              "translation": "üç",
+              "phonetic": "/tri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-1-4",
+              "text": "četiri / четири",
+              "translation": "dört",
+              "phonetic": "/ˈtʃe.ti.ri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-1-5",
+              "text": "pet / пет",
+              "translation": "beş",
+              "phonetic": "/pet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-1-6",
+              "text": "šest / шест",
+              "translation": "altı",
+              "phonetic": "/ʃest/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-1-7",
+              "text": "sedam / седам",
+              "translation": "yedi",
+              "phonetic": "/ˈse.dam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-1-8",
+              "text": "osam / осам",
+              "translation": "sekiz",
+              "phonetic": "/ˈo.sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-1-9",
+              "text": "devet / девет",
+              "translation": "dokuz",
+              "phonetic": "/ˈde.ʋet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-1-10",
+              "text": "Jedan, dva, tri, četiri, pet, šest, sedam, osam, devet, deset. / Један, два, три, четири, пет, шест, седам, осам, девет, десет.",
+              "translation": "Bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on.",
+              "phonetic": "/ˈje.dan dva tri ˈtʃe.ti.ri pet ʃest ˈse.dam ˈo.sam ˈde.ʋet ˈde.set/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "lekcija-6",
+          "title": "Brojevi (11-20) i Da/Ne",
+          "type": "dictation",
+          "order": 2,
+          "items": [
+            {
+              "id": "sr-a0-3-2-1",
+              "text": "jedanaest / једанаест",
+              "translation": "on bir",
+              "phonetic": "/je.da.ˈna.est/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-2-2",
+              "text": "dvanaest / двенаест",
+              "translation": "on iki",
+              "phonetic": "/dva.ˈna.est/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-2-3",
+              "text": "trinaest / тринаест",
+              "translation": "on üç",
+              "phonetic": "/tri.ˈna.est/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-2-4",
+              "text": "četrnaest / четрнаест",
+              "translation": "on dört",
+              "phonetic": "/ˈtʃtr.na.est/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-2-5",
+              "text": "petnaest / петнаест",
+              "translation": "on beş",
+              "phonetic": "/pet.ˈna.est/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-2-6",
+              "text": "šesnaest / шеснаест",
+              "translation": "on altı",
+              "phonetic": "/ʃes.ˈna.est/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-2-7",
+              "text": "da / да",
+              "translation": "evet",
+              "phonetic": "/da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-2-8",
+              "text": "ne / не",
+              "translation": "hayır",
+              "phonetic": "/ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-2-9",
+              "text": "hvala / хвала",
+              "translation": "teşekkürler",
+              "phonetic": "/ˈxva.la/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-a0-3-2-10",
+              "text": "Da, imam petnaest godina. Ne, nemam dvadeset godina. / Да, имам петнаест година. Не, немам двадесет година.",
+              "translation": "Evet, on beş yaşındayım. Hayır, yirmi yaşında değilim.",
+              "phonetic": "/da ˈi.mam pet.ˈna.est ˈɡo.di.na ne ˈne.mam dva.de.set ˈɡo.di.na/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

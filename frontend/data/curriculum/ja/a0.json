@@ -1,0 +1,561 @@
+{
+  "language": "ja",
+  "level": "A0",
+  "name": "日本語 基礎 - 最初のステップ",
+  "description": "日本語の基礎：ひらがな、基本の挨拶、数字と必須フレーズ（ローマ字併記）",
+  "estimatedHours": 5,
+  "modules": [
+    {
+      "id": "module-1",
+      "title": "ひらがな と 音",
+      "description": "ひらがなと基本の発音を学ぶ",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "lesson-1",
+          "title": "母音 (あ、い、う、え、お)",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-a0-1-1-1",
+              "text": "あ",
+              "translation": "a (母音)",
+              "phonetic": "/a/",
+              "romaji": "a",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-1-2",
+              "text": "い",
+              "translation": "i (母音)",
+              "phonetic": "/i/",
+              "romaji": "i",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-1-3",
+              "text": "う",
+              "translation": "u (母音)",
+              "phonetic": "/ɯ/",
+              "romaji": "u",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-1-4",
+              "text": "え",
+              "translation": "e (母音)",
+              "phonetic": "/e/",
+              "romaji": "e",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-1-5",
+              "text": "お",
+              "translation": "o (母音)",
+              "phonetic": "/o/",
+              "romaji": "o",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-1-6",
+              "text": "あ い う え お",
+              "translation": "すべての母音",
+              "phonetic": "/a i ɯ e o/",
+              "romaji": "a i u e o",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-1-7",
+              "text": "いえ",
+              "translation": "家",
+              "phonetic": "/ie/",
+              "romaji": "ie",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-1-8",
+              "text": "うみ",
+              "translation": "海",
+              "phonetic": "/umi/",
+              "romaji": "umi",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-1-9",
+              "text": "えき",
+              "translation": "駅",
+              "phonetic": "/eki/",
+              "romaji": "eki",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-1-10",
+              "text": "ひらがなは 46 文字あります。",
+              "translation": "ひらがなは 46 文字あります。",
+              "phonetic": "/çiɾaɡana wa ˈjoɯ ˈɾoɯ moɯzi aɾimasɯ/",
+              "romaji": "hiragana wa yonjuu roku moji arimasu.",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "lesson-2",
+          "title": "子音＋母音 (か行、さ行、た行、な行)",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-a0-1-2-1",
+              "text": "か き く け こ",
+              "translation": "ka ki ku ke ko",
+              "phonetic": "/ka ki ku ke ko/",
+              "romaji": "ka ki ku ke ko",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-2-2",
+              "text": "さ し す せ そ",
+              "translation": "sa shi su se so",
+              "phonetic": "/sa ɕi sɯ se so/",
+              "romaji": "sa shi su se so",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-2-3",
+              "text": "た ち つ て と",
+              "translation": "ta chi tsu te to",
+              "phonetic": "/ta tɕi tsɯ te to/",
+              "romaji": "ta chi tsu te to",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-2-4",
+              "text": "な に ぬ ね の",
+              "translation": "na ni nu ne no",
+              "phonetic": "/na ni nɯ ne no/",
+              "romaji": "na ni nu ne no",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-2-5",
+              "text": "かさ",
+              "translation": "傘",
+              "phonetic": "/kasa/",
+              "romaji": "kasa",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-2-6",
+              "text": "すし",
+              "translation": "寿司",
+              "phonetic": "/sɯɕi/",
+              "romaji": "sushi",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-2-7",
+              "text": "ねこ",
+              "translation": "猫",
+              "phonetic": "/neko/",
+              "romaji": "neko",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-2-8",
+              "text": "たべる",
+              "translation": "食べる",
+              "phonetic": "/tabeɾɯ/",
+              "romaji": "taberu",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-2-9",
+              "text": "のみもの",
+              "translation": "飲み物",
+              "phonetic": "/nomimono/",
+              "romaji": "nomimono",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-1-2-10",
+              "text": "ねこ は さかな を たべます。",
+              "translation": "猫は魚を食べます。",
+              "phonetic": "/neko wa sakana o tabemasɯ/",
+              "romaji": "neko wa sakana o tabemasu.",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "module-2",
+      "title": "挨拶 と 自己紹介",
+      "description": "基本の挨拶と自己紹介",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "lesson-3",
+          "title": "基本の挨拶",
+          "type": "dictation",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-a0-2-1-1",
+              "text": "こんにちは",
+              "translation": "こんにちは / いい日ですね",
+              "phonetic": "/konnitiwa/",
+              "romaji": "konnichiwa",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-1-2",
+              "text": "おはようございます",
+              "translation": "おはようございます (朝)",
+              "phonetic": "/oɾoːɡozaimasɯ/",
+              "romaji": "ohayou gozaimasu",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-1-3",
+              "text": "こんばんは",
+              "translation": "こんばんは (夕方/夜)",
+              "phonetic": "/konbanwa/",
+              "romaji": "konbanwa",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-1-4",
+              "text": "おやすみなさい",
+              "translation": "おやすみなさい (寝る前)",
+              "phonetic": "/ojasɯminasai/",
+              "romaji": "oyasuminasai",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-1-5",
+              "text": "おげんき ですか？",
+              "translation": "お元気ですか？",
+              "phonetic": "/oɡeŋki desɯ ka/",
+              "romaji": "ogenki desu ka?",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-1-6",
+              "text": "はい、げんき です。",
+              "translation": "はい、元気です。",
+              "phonetic": "/hai ɡeŋki desɯ/",
+              "romaji": "hai, genki desu.",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-1-7",
+              "text": "あなたは？",
+              "translation": "あなたは？",
+              "phonetic": "/anata wa/",
+              "romaji": "anata wa?",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-1-8",
+              "text": "さようなら",
+              "translation": "さようなら",
+              "phonetic": "/sajoːnaɾa/",
+              "romaji": "sayounara",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-1-9",
+              "text": "また あと で",
+              "translation": "また後で",
+              "phonetic": "/mata ato de/",
+              "romaji": "mata ato de",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-1-10",
+              "text": "こんにちは、おげんき ですか？",
+              "translation": "こんにちは、お元気ですか？",
+              "phonetic": "/konnitiwa oɡeŋki desɯ ka/",
+              "romaji": "konnichiwa, ogenki desu ka?",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "lesson-4",
+          "title": "自己紹介",
+          "type": "pronunciation",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-a0-2-2-1",
+              "text": "わたし は... です。",
+              "translation": "私は...です。",
+              "phonetic": "/watasi wa ... desɯ/",
+              "romaji": "watashi wa ... desu.",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-2-2",
+              "text": "わたし の なまえ は... です。",
+              "translation": "私の名前は...です。",
+              "phonetic": "/watasi no namae wa ... desɯ/",
+              "romaji": "watashi no namae wa ... desu.",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-2-3",
+              "text": "＿＿ から きました。",
+              "translation": "～から来ました。",
+              "phonetic": "/... kaɾa kimasi ta/",
+              "romaji": "... kara kimashita.",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-2-4",
+              "text": "＿＿ に すんで います。",
+              "translation": "～に住んでいます。",
+              "phonetic": "/... ni sɯnde imasɯ/",
+              "romaji": "... ni sunde imasu.",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-2-5",
+              "text": "＿＿ さい です。",
+              "translation": "～歳です。",
+              "phonetic": "/... sai desɯ/",
+              "romaji": "... sai desu.",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-2-6",
+              "text": "がくせい です。",
+              "translation": "学生です。",
+              "phonetic": "/ɡakɯsee desɯ/",
+              "romaji": "gakusei desu.",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-2-7",
+              "text": "せんせい です。",
+              "translation": "先生です。",
+              "phonetic": "/seɯseː desɯ/",
+              "romaji": "sensei desu.",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-2-8",
+              "text": "にほんご が すき です。",
+              "translation": "日本語が好きです。",
+              "phonetic": "/nihoŋɡo ɡa sɯki desɯ/",
+              "romaji": "nihongo ga suki desu.",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-2-9",
+              "text": "よろしく おねがい します。",
+              "translation": "よろしくお願いします。",
+              "phonetic": "/joɾoɕiɯ oneɡai ɕimasɯ/",
+              "romaji": "yoroshiku onegai shimasu.",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-2-2-10",
+              "text": "わたし は アナ です。アメリカ から きました。にじゅうご さい です。",
+              "translation": "私はアナです。アメリカから来ました。25歳です。",
+              "phonetic": "/watasi wa ana desɯ amerika kara kimasi ta nidzɯːɡo sai desɯ/",
+              "romaji": "watashi wa ana desu. amerika kara kimashita. nijuugo sai desu.",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "module-3",
+      "title": "数字 と 基本語彙",
+      "description": "1-20 の数字と日常生活の基本単語",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "lesson-5",
+          "title": "数字 (1-10)",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-a0-3-1-1",
+              "text": "いち",
+              "translation": "一 (1)",
+              "phonetic": "/itɕi/",
+              "romaji": "ichi",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-1-2",
+              "text": "に",
+              "translation": "二 (2)",
+              "phonetic": "/ni/",
+              "romaji": "ni",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-1-3",
+              "text": "さん",
+              "translation": "三 (3)",
+              "phonetic": "/saɴ/",
+              "romaji": "san",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-1-4",
+              "text": "よん / し",
+              "translation": "四 (4)",
+              "phonetic": "/joɴ/ /ɕi/",
+              "romaji": "yon / shi",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-1-5",
+              "text": "ご",
+              "translation": "五 (5)",
+              "phonetic": "/ɡo/",
+              "romaji": "go",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-1-6",
+              "text": "ろく",
+              "translation": "六 (6)",
+              "phonetic": "/ɾokɯ/",
+              "romaji": "roku",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-1-7",
+              "text": "なな / しち",
+              "translation": "七 (7)",
+              "phonetic": "/nana/ /ɕitɕi/",
+              "romaji": "nana / shichi",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-1-8",
+              "text": "はち",
+              "translation": "八 (8)",
+              "phonetic": "/hatɕi/",
+              "romaji": "hachi",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-1-9",
+              "text": "きゅう / く",
+              "translation": "九 (9)",
+              "phonetic": "/kʲɯː/ /kɯ/",
+              "romaji": "kyuu / ku",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-1-10",
+              "text": "いち に さん し ご ろく しち はち きゅう じゅう。",
+              "translation": "一二三四五六七八九十。",
+              "phonetic": "/itɕi ni saɴ ɕi ɡo ɾokɯ ɕitɕi hatɕi kʲɯː dʑɯː/",
+              "romaji": "ichi ni san shi go roku shichi hachi kyuu juu.",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "lesson-6",
+          "title": "数字 (11-20) と はい/いいえ",
+          "type": "dictation",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-a0-3-2-1",
+              "text": "じゅういち",
+              "translation": "十一 (11)",
+              "phonetic": "/dʑɯːitɕi/",
+              "romaji": "juuichi",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-2-2",
+              "text": "じゅうに",
+              "translation": "十二 (12)",
+              "phonetic": "/dʑɯːni/",
+              "romaji": "juuni",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-2-3",
+              "text": "じゅうさん",
+              "translation": "十三 (13)",
+              "phonetic": "/dʑɯːsaɴ/",
+              "romaji": "juusan",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-2-4",
+              "text": "じゅうよん / じゅうし",
+              "translation": "十四 (14)",
+              "phonetic": "/dʑɯːjoɴ/ /dʑɯːɕi/",
+              "romaji": "juuyon / juushi",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-2-5",
+              "text": "じゅうご",
+              "translation": "十五 (15)",
+              "phonetic": "/dʑɯːɡo/",
+              "romaji": "juugo",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-2-6",
+              "text": "じゅうろく",
+              "translation": "十六 (16)",
+              "phonetic": "/dʑɯːɾokɯ/",
+              "romaji": "juuroku",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-2-7",
+              "text": "はい",
+              "translation": "はい",
+              "phonetic": "/hai/",
+              "romaji": "hai",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-2-8",
+              "text": "いいえ",
+              "translation": "いいえ",
+              "phonetic": "/iːe/",
+              "romaji": "iie",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-2-9",
+              "text": "ありがとう",
+              "translation": "ありがとう",
+              "phonetic": "/aɾiɡatoː/",
+              "romaji": "arigatou",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "ja-a0-3-2-10",
+              "text": "はい、じゅうご さい です。いいえ、はたち では ありません。",
+              "translation": "はい、15歳です。いいえ、20歳ではありません。",
+              "phonetic": "/hai dʑɯːɡo sai desɯ iːe hatati dewa aɾimasɯ/",
+              "romaji": "hai, juugo sai desu. iie, hatachi dewa arimasen.",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

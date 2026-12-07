@@ -1,0 +1,70 @@
+[
+  {
+    "code": "tr",
+    "name": "Türkçe",
+    "nativeName": "Türkçe",
+    "flag": "🇹🇷",
+    "rtl": false,
+    "ttsVoices": ["tr-TR"],
+    "recognitionLang": "tr-TR",
+    "levels": ["A0", "A1", "A2", "B1", "B2", "C1", "C2"],
+    "direction": "ltr"
+  },
+  {
+    "code": "en",
+    "name": "English",
+    "nativeName": "English",
+    "flag": "🇺🇸",
+    "rtl": false,
+    "ttsVoices": ["en-US", "en-GB", "en-AU"],
+    "recognitionLang": "en-US",
+    "levels": ["A0", "A1", "A2", "B1", "B2", "C1", "C2"],
+    "direction": "ltr"
+  },
+  {
+    "code": "es",
+    "name": "Español",
+    "nativeName": "Español",
+    "flag": "🇪🇸",
+    "rtl": false,
+    "ttsVoices": ["es-ES", "es-MX", "es-AR"],
+    "recognitionLang": "es-ES",
+    "levels": ["A0", "A1", "A2", "B1", "B2", "C1", "C2"],
+    "direction": "ltr"
+  },
+  {
+    "code": "sr",
+    "name": "Serbian",
+    "nativeName": "Српски",
+    "flag": "🇷🇸",
+    "rtl": false,
+    "ttsVoices": ["sr-RS"],
+    "recognitionLang": "sr-RS",
+    "levels": ["A0", "A1", "A2", "B1", "B2", "C1", "C2"],
+    "direction": "ltr",
+    "scripts": ["latin", "cyrillic"]
+  },
+  {
+    "code": "de",
+    "name": "Deutsch",
+    "nativeName": "Deutsch",
+    "flag": "🇩🇪",
+    "rtl": false,
+    "ttsVoices": ["de-DE", "de-AT", "de-CH"],
+    "recognitionLang": "de-DE",
+    "levels": ["A0", "A1", "A2", "B1", "B2", "C1", "C2"],
+    "direction": "ltr"
+  },
+  {
+    "code": "ja",
+    "name": "Japanese",
+    "nativeName": "日本語",
+    "flag": "🇯🇵",
+    "rtl": false,
+    "ttsVoices": ["ja-JP"],
+    "recognitionLang": "ja-JP",
+    "levels": ["A0", "A1", "A2", "B1", "B2", "C1", "C2"],
+    "direction": "ltr",
+    "scripts": ["hiragana", "katakana", "kanji", "romaji"]
+  }
+]

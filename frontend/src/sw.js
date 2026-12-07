@@ -1,15 +1,15 @@
-const CACHE_NAME = "polyglot-dictation-cache-v3";
-const OFFLINE_URL = "/offline";
+const CACHE_NAME = "polyglot-dictation-cache-v4";
+const OFFLINE_URL = "./offline";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
       return cache.addAll([
-        "/",
-        "/index.html",
-        "/js/app.js",
-        "/css/style.css",
-        "/manifest.json",
+        "./",
+        "./index.html",
+        "./js/app.js",
+        "./css/style.css",
+        "./manifest.json",
         OFFLINE_URL,
       ]);
     }),

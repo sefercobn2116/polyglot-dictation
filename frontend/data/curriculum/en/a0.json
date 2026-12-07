@@ -1,0 +1,501 @@
+{
+  "language": "en",
+  "level": "A0",
+  "name": "English Basics - First Steps",
+  "description": "Fundamentals of English: alphabet, basic greetings, numbers and essential phrases",
+  "estimatedHours": 5,
+  "modules": [
+    {
+      "id": "module-1",
+      "title": "The Alphabet and Sounds",
+      "description": "Learn the English alphabet and basic pronunciation",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "lesson-1",
+          "title": "Vowels (A, E, I, O, U)",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "en-a0-1-1-1",
+              "text": "A",
+              "translation": "A (vowel)",
+              "phonetic": "/eɪ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-1-2",
+              "text": "E",
+              "translation": "E (vowel)",
+              "phonetic": "/iː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-1-3",
+              "text": "I",
+              "translation": "I (vowel)",
+              "phonetic": "/aɪ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-1-4",
+              "text": "O",
+              "translation": "O (vowel)",
+              "phonetic": "/oʊ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-1-5",
+              "text": "U",
+              "translation": "U (vowel)",
+              "phonetic": "/juː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-1-6",
+              "text": "a e i o u",
+              "translation": "All vowels",
+              "phonetic": "/eɪ iː aɪ oʊ juː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-1-7",
+              "text": "cat",
+              "translation": "kedi",
+              "phonetic": "/kæt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-1-8",
+              "text": "bed",
+              "translation": "yatak",
+              "phonetic": "/bɛd/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-1-9",
+              "text": "book",
+              "translation": "kitap",
+              "phonetic": "/bʊk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-1-10",
+              "text": "The English alphabet has twenty-six letters.",
+              "translation": "İngiliz alfabesi yirmi altı harften oluşur.",
+              "phonetic": "/ðə ˈɪŋɡlɪʃ ˈælfəbɛt hæz ˈtwɛnti sɪks ˈlɛtərz/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "lesson-2",
+          "title": "Common Consonant Sounds",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "en-a0-1-2-1",
+              "text": "TH (voiced)",
+              "translation": "TH (sesli)",
+              "phonetic": "/ð/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-2-2",
+              "text": "TH (unvoiced)",
+              "translation": "TH (sessiz)",
+              "phonetic": "/θ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-2-3",
+              "text": "R",
+              "translation": "R",
+              "phonetic": "/ɹ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-2-4",
+              "text": "this",
+              "translation": "bu",
+              "phonetic": "/ðɪs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-2-5",
+              "text": "think",
+              "translation": "düşünmek",
+              "phonetic": "/θɪŋk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-2-6",
+              "text": "red",
+              "translation": "kırmızı",
+              "phonetic": "/ɹɛd/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-2-7",
+              "text": "that",
+              "translation": "o/şu",
+              "phonetic": "/ðæt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-2-8",
+              "text": "three",
+              "translation": "üç",
+              "phonetic": "/θɹiː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-2-9",
+              "text": "run",
+              "translation": "koşmak",
+              "phonetic": "/ɹʌn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-1-2-10",
+              "text": "The three red trees are over there.",
+              "translation": "Üç kırmızı ağaç orada.",
+              "phonetic": "/ðə θɹiː ɹɛd tɹiz ɑːɹ ˈoʊvɚ ðɛɚ/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "module-2",
+      "title": "Greetings and Introductions",
+      "description": "Basic greetings and introducing yourself",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "lesson-3",
+          "title": "Basic Greetings",
+          "type": "dictation",
+          "order": 1,
+          "items": [
+            {
+              "id": "en-a0-2-1-1",
+              "text": "Hello",
+              "translation": "Merhaba",
+              "phonetic": "/həˈloʊ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-1-2",
+              "text": "Good morning",
+              "translation": "Günaydın",
+              "phonetic": "/ɡʊd ˈmɔːrnɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-1-3",
+              "text": "Good afternoon",
+              "translation": "İyi öğleden sonralar",
+              "phonetic": "/ɡʊd ˌæftərˈnuːn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-1-4",
+              "text": "Good evening",
+              "translation": "İyi akşamlar",
+              "phonetic": "/ɡʊd ˈivnɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-1-5",
+              "text": "How are you?",
+              "translation": "Nasılsın?",
+              "phonetic": "/haʊ ɑːɹ juː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-1-6",
+              "text": "I am fine, thank you",
+              "translation": "İyiyim, teşekkürler",
+              "phonetic": "/aɪ æm faɪn θæŋk juː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-1-7",
+              "text": "And you?",
+              "translation": "Sen nasılsın?",
+              "phonetic": "/ænd juː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-1-8",
+              "text": "Goodbye",
+              "translation": "Hoşça kal",
+              "phonetic": "/ɡʊdˈbaɪ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-1-9",
+              "text": "See you later",
+              "translation": "Görüşürüz",
+              "phonetic": "/siː juː ˈleɪtər/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-1-10",
+              "text": "Hello, good morning. How are you?",
+              "translation": "Merhaba, günaydın. Nasılsın?",
+              "phonetic": "/həˈloʊ ɡʊd ˈmɔːrnɪŋ haʊ ɑːɹ juː/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "lesson-4",
+          "title": "Introducing Yourself",
+          "type": "pronunciation",
+          "order": 2,
+          "items": [
+            {
+              "id": "en-a0-2-2-1",
+              "text": "My name is...",
+              "translation": "Benim adım...",
+              "phonetic": "/maɪ neɪm ɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-2-2",
+              "text": "I am...",
+              "translation": "Ben...",
+              "phonetic": "/aɪ æm/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-2-3",
+              "text": "I am from...",
+              "translation": "...'lıyım/...'den geliyorum",
+              "phonetic": "/aɪ æm fɹʌm/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-2-4",
+              "text": "I live in...",
+              "translation": "...'de yaşıyorum",
+              "phonetic": "/aɪ lɪv ɪn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-2-5",
+              "text": "I am ... years old",
+              "translation": "... yaşındayım",
+              "phonetic": "/aɪ æm ... jɪɚz oʊld/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-2-6",
+              "text": "I am a student",
+              "translation": "Öğrenciyim",
+              "phonetic": "/aɪ æm ə ˈstjudənt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-2-7",
+              "text": "I am a teacher",
+              "translation": "Öğretmenim",
+              "phonetic": "/aɪ æm ə ˈtitʃər/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-2-8",
+              "text": "I like English",
+              "translation": "İngilizce seviyorum",
+              "phonetic": "/aɪ laɪk ˈɪŋɡlɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-2-9",
+              "text": "Nice to meet you",
+              "translation": "Tanıştığımıza memnun oldum",
+              "phonetic": "/naɪs tə mit juː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-2-2-10",
+              "text": "My name is John. I am from the USA. I am twenty-five years old.",
+              "translation": "Benim adım John. Amerikalıyım. Yirmi beş yaşındayım.",
+              "phonetic": "/maɪ neɪm ɪz dʒɒn aɪ æm fɹʌm ðə ju ɛs eɪ aɪ æm ˈtwɛnti faɪv jɪɚz oʊld/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "module-3",
+      "title": "Numbers and Basic Words",
+      "description": "Numbers 1-20 and everyday basic vocabulary",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "lesson-5",
+          "title": "Numbers (1-10)",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "en-a0-3-1-1",
+              "text": "one",
+              "translation": "bir",
+              "phonetic": "/wʌn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-1-2",
+              "text": "two",
+              "translation": "iki",
+              "phonetic": "/tuː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-1-3",
+              "text": "three",
+              "translation": "üç",
+              "phonetic": "/θɹiː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-1-4",
+              "text": "four",
+              "translation": "dört",
+              "phonetic": "/fɔːr/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-1-5",
+              "text": "five",
+              "translation": "beş",
+              "phonetic": "/faɪv/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-1-6",
+              "text": "six",
+              "translation": "altı",
+              "phonetic": "/sɪks/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-1-7",
+              "text": "seven",
+              "translation": "yedi",
+              "phonetic": "/ˈsɛvən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-1-8",
+              "text": "eight",
+              "translation": "sekiz",
+              "phonetic": "/eɪt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-1-9",
+              "text": "nine",
+              "translation": "dokuz",
+              "phonetic": "/naɪn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-1-10",
+              "text": "One, two, three, four, five, six, seven, eight, nine, ten.",
+              "translation": "Bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on.",
+              "phonetic": "/wʌn tuː θɹiː fɔːr faɪv sɪks ˈsɛvən eɪt naɪn tɛn/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "lesson-6",
+          "title": "Numbers (11-20) and Yes/No",
+          "type": "dictation",
+          "order": 2,
+          "items": [
+            {
+              "id": "en-a0-3-2-1",
+              "text": "eleven",
+              "translation": "on bir",
+              "phonetic": "/ɪˈlɛvən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-2-2",
+              "text": "twelve",
+              "translation": "on iki",
+              "phonetic": "/twɛlv/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-2-3",
+              "text": "thirteen",
+              "translation": "on üç",
+              "phonetic": "/ˈθɜːrtiːn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-2-4",
+              "text": "fourteen",
+              "translation": "on dört",
+              "phonetic": "/fɔːrˈtiːn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-2-5",
+              "text": "fifteen",
+              "translation": "on beş",
+              "phonetic": "/fɪfˈtiːn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-2-6",
+              "text": "sixteen",
+              "translation": "on altı",
+              "phonetic": "/sɪksˈtiːn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-2-7",
+              "text": "yes",
+              "translation": "evet",
+              "phonetic": "/jɛs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-2-8",
+              "text": "no",
+              "translation": "hayır",
+              "phonetic": "/noʊ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-2-9",
+              "text": "thank you",
+              "translation": "teşekkürler",
+              "phonetic": "/θæŋk juː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-a0-3-2-10",
+              "text": "Yes, I am fifteen years old. No, I am not twenty years old.",
+              "translation": "Evet, on beş yaşındayım. Hayır, yirmi yaşında değilim.",
+              "phonetic": "/jɛs aɪ æm fɪfˈtiːn jɪɚz oʊld noʊ aɪ æm nɑːt ˈtwɛnti jɪɚz oʊld/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
