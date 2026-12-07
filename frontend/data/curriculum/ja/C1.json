@@ -1,0 +1,4249 @@
+{
+  "language": "ja",
+  "level": "C1",
+  "name": "Nihongo C1 - Jyoukyuu",
+  "description": "Idiomu-teki hyōgen, delicate na kontento, 8000+ go",
+  "estimatedHours": 45,
+  "modules": [
+    {
+      "id": "modul-1",
+      "title": "Module 1",
+      "description": "Module 1 for curriculum",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "ders-1-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-C1-mod1-lesson1-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod1-lesson1-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-C1-mod1-lesson2-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod1-lesson2-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-C1-mod1-lesson3-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod1-lesson3-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-C1-mod1-lesson4-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod1-lesson4-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "ja-C1-mod1-lesson5-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod1-lesson5-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-2",
+      "title": "Module 2",
+      "description": "Module 2 for curriculum",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "ders-2-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-C1-mod2-lesson1-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod2-lesson1-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-C1-mod2-lesson2-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod2-lesson2-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-C1-mod2-lesson3-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod2-lesson3-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-C1-mod2-lesson4-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod2-lesson4-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "ja-C1-mod2-lesson5-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod2-lesson5-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-3",
+      "title": "Module 3",
+      "description": "Module 3 for curriculum",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "ders-3-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-C1-mod3-lesson1-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod3-lesson1-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-C1-mod3-lesson2-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod3-lesson2-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-C1-mod3-lesson3-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod3-lesson3-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-C1-mod3-lesson4-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod3-lesson4-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "ja-C1-mod3-lesson5-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod3-lesson5-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-4",
+      "title": "Module 4",
+      "description": "Module 4 for curriculum",
+      "order": 4,
+      "lessons": [
+        {
+          "id": "ders-4-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-C1-mod4-lesson1-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod4-lesson1-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-C1-mod4-lesson2-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod4-lesson2-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-C1-mod4-lesson3-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod4-lesson3-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-C1-mod4-lesson4-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod4-lesson4-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "ja-C1-mod4-lesson5-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod4-lesson5-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-5",
+      "title": "Module 5",
+      "description": "Module 5 for curriculum",
+      "order": 5,
+      "lessons": [
+        {
+          "id": "ders-5-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-C1-mod5-lesson1-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod5-lesson1-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-5-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-C1-mod5-lesson2-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod5-lesson2-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-5-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-C1-mod5-lesson3-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod5-lesson3-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-5-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-C1-mod5-lesson4-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod5-lesson4-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        },
+        {
+          "id": "ders-5-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "ja-C1-mod5-lesson5-1",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-2",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-3",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-4",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-5",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-6",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-7",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-8",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-9",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-10",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-11",
+              "text": "ニュアンス",
+              "translation": "Nuance",
+              "phonetic": "/ɲɯː.an.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "nyuansu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-12",
+              "text": "高度な",
+              "translation": "Sophisticated",
+              "phonetic": "/koː.do.na/",
+              "audio_only_checkpoint": false,
+              "romaji": "koudouna"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-13",
+              "text": "流暢",
+              "translation": "Eloquent",
+              "phonetic": "/ɾuː.t͡ɕoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "ryuuchou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-14",
+              "text": "曖昧",
+              "translation": "Ambiguous",
+              "phonetic": "/ai.mai/",
+              "audio_only_checkpoint": false,
+              "romaji": "aimai"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-15",
+              "text": "文脈",
+              "translation": "Contextual",
+              "phonetic": "/bun.mjaku/",
+              "audio_only_checkpoint": false,
+              "romaji": "bunmyaku"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-16",
+              "text": "微妙",
+              "translation": "Subtle",
+              "phonetic": "/bi.mjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "bimyou"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-17",
+              "text": "複雑",
+              "translation": "Complex",
+              "phonetic": "/fuku.satsu/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukusatsu"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-18",
+              "text": "洗練",
+              "translation": "Refined",
+              "phonetic": "/sen.ɾen/",
+              "audio_only_checkpoint": false,
+              "romaji": "senren"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-19",
+              "text": "感受性",
+              "translation": "Perceptive",
+              "phonetic": "/kan.ʑu.ɕoː.se.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanjusei"
+            },
+            {
+              "id": "ja-C1-mod5-lesson5-20",
+              "text": "繊細",
+              "translation": "Delicate",
+              "phonetic": "/sen.sai/",
+              "audio_only_checkpoint": true,
+              "romaji": "sensai"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

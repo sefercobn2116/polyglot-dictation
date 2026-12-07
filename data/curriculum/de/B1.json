@@ -1,0 +1,2874 @@
+{
+  "language": "de",
+  "level": "B1",
+  "name": "Deutsch B1 - Mittelstufe",
+  "description": "Konjunktiv II, Meinungen, 2000+ Wörter",
+  "estimatedHours": 20,
+  "modules": [
+    {
+      "id": "modul-1",
+      "title": "Module 1",
+      "description": "Module 1 for curriculum",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "ders-1-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "de-B1-mod1-lesson1-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson1-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson1-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson1-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson1-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson1-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson1-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson1-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson1-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson1-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod1-lesson1-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson1-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson1-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson1-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson1-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-1-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "de-B1-mod1-lesson2-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson2-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson2-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson2-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson2-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod1-lesson2-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson2-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson2-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson2-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson2-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson2-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson2-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson2-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson2-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson2-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-1-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "de-B1-mod1-lesson3-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson3-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson3-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson3-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson3-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson3-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson3-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson3-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson3-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson3-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod1-lesson3-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson3-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson3-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson3-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson3-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-1-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "de-B1-mod1-lesson4-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson4-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson4-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson4-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson4-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod1-lesson4-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson4-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson4-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson4-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson4-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson4-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson4-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson4-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson4-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson4-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-1-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "de-B1-mod1-lesson5-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson5-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson5-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson5-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson5-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson5-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson5-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson5-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson5-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson5-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod1-lesson5-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson5-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson5-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson5-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod1-lesson5-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-2",
+      "title": "Module 2",
+      "description": "Module 2 for curriculum",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "ders-2-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "de-B1-mod2-lesson1-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson1-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson1-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson1-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson1-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod2-lesson1-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson1-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson1-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson1-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson1-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson1-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson1-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson1-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson1-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson1-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-2-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "de-B1-mod2-lesson2-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson2-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson2-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson2-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson2-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson2-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson2-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson2-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson2-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson2-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod2-lesson2-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson2-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson2-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson2-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson2-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-2-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "de-B1-mod2-lesson3-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson3-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson3-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson3-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson3-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod2-lesson3-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson3-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson3-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson3-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson3-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson3-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson3-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson3-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson3-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson3-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-2-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "de-B1-mod2-lesson4-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson4-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson4-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson4-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson4-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson4-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson4-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson4-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson4-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson4-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod2-lesson4-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson4-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson4-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson4-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson4-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-2-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "de-B1-mod2-lesson5-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson5-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson5-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson5-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson5-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod2-lesson5-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson5-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson5-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson5-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson5-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson5-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson5-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson5-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson5-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod2-lesson5-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-3",
+      "title": "Module 3",
+      "description": "Module 3 for curriculum",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "ders-3-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "de-B1-mod3-lesson1-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson1-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson1-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson1-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson1-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson1-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson1-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson1-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson1-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson1-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod3-lesson1-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson1-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson1-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson1-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson1-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-3-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "de-B1-mod3-lesson2-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson2-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson2-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson2-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson2-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod3-lesson2-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson2-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson2-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson2-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson2-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson2-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson2-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson2-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson2-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson2-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-3-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "de-B1-mod3-lesson3-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson3-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson3-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson3-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson3-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson3-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson3-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson3-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson3-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson3-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod3-lesson3-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson3-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson3-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson3-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson3-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-3-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "de-B1-mod3-lesson4-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson4-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson4-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson4-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson4-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod3-lesson4-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson4-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson4-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson4-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson4-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson4-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson4-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson4-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson4-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson4-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-3-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "de-B1-mod3-lesson5-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson5-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson5-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson5-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson5-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson5-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson5-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson5-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson5-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson5-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod3-lesson5-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson5-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson5-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson5-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod3-lesson5-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-4",
+      "title": "Module 4",
+      "description": "Module 4 for curriculum",
+      "order": 4,
+      "lessons": [
+        {
+          "id": "ders-4-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "de-B1-mod4-lesson1-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson1-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson1-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson1-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson1-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod4-lesson1-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson1-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson1-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson1-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson1-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson1-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson1-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson1-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson1-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson1-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-4-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "de-B1-mod4-lesson2-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson2-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson2-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson2-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson2-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson2-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson2-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson2-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson2-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson2-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod4-lesson2-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson2-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson2-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson2-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson2-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-4-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "de-B1-mod4-lesson3-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson3-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson3-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson3-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson3-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod4-lesson3-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson3-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson3-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson3-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson3-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson3-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson3-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson3-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson3-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson3-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-4-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "de-B1-mod4-lesson4-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson4-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson4-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson4-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson4-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson4-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson4-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson4-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson4-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson4-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod4-lesson4-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson4-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson4-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson4-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson4-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-4-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "de-B1-mod4-lesson5-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson5-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson5-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson5-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson5-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod4-lesson5-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson5-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson5-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson5-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson5-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson5-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson5-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson5-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson5-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod4-lesson5-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-5",
+      "title": "Module 5",
+      "description": "Module 5 for curriculum",
+      "order": 5,
+      "lessons": [
+        {
+          "id": "ders-5-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "de-B1-mod5-lesson1-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson1-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson1-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson1-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson1-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson1-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson1-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson1-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson1-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson1-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod5-lesson1-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson1-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson1-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson1-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson1-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-5-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "de-B1-mod5-lesson2-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson2-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson2-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson2-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson2-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod5-lesson2-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson2-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson2-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson2-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson2-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson2-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson2-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson2-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson2-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson2-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-5-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "de-B1-mod5-lesson3-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson3-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson3-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson3-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson3-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson3-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson3-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson3-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson3-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson3-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod5-lesson3-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson3-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson3-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson3-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson3-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-5-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "de-B1-mod5-lesson4-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson4-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson4-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson4-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson4-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod5-lesson4-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson4-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson4-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson4-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson4-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson4-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson4-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson4-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson4-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson4-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-5-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "de-B1-mod5-lesson5-1",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson5-2",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson5-3",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson5-4",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson5-5",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson5-6",
+              "text": "Sehen",
+              "translation": "See",
+              "phonetic": "/ˈzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson5-7",
+              "text": "Denken",
+              "translation": "Think",
+              "phonetic": "/ˈdɛŋkən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson5-8",
+              "text": "Sagen",
+              "translation": "Say",
+              "phonetic": "/ˈzaːɡən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson5-9",
+              "text": "Wissen",
+              "translation": "Know",
+              "phonetic": "/ˈvɪsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson5-10",
+              "text": "Gehen",
+              "translation": "Go",
+              "phonetic": "/ˈɡeːən/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-B1-mod5-lesson5-11",
+              "text": "Möchte",
+              "translation": "Would like",
+              "phonetic": "/ˈmœçtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson5-12",
+              "text": "Könnte",
+              "translation": "Could",
+              "phonetic": "/ˈkœn.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson5-13",
+              "text": "Sollte",
+              "translation": "Should",
+              "phonetic": "/ˈzɔl.tə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson5-14",
+              "text": "Könnte sein",
+              "translation": "Might",
+              "phonetic": "/ˈkœn.tə zaɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-B1-mod5-lesson5-15",
+              "text": "Muss",
+              "translation": "Must",
+              "phonetic": "/mʊs/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3749 @@
+{
+  "language": "tr",
+  "level": "C2",
+  "name": "Turkce C2 - Yakin Anlatim",
+  "description": "Neredeyse yerel: gelismis ifadeler, kulturel referanslar",
+  "estimatedHours": 60,
+  "modules": [
+    {
+      "id": "modul-1",
+      "title": "Module 1",
+      "description": "Module 1 for curriculum",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "ders-1-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "tr-C2-mod1-lesson1-1",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-2",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-3",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-4",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-5",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-6",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-7",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-8",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-9",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-10",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-11",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-12",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-13",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-14",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-15",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-16",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-17",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-18",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-19",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson1-20",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-1-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "tr-C2-mod1-lesson2-1",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-2",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-3",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-4",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-5",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-6",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-7",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-8",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-9",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-10",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-11",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-12",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-13",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-14",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-15",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-16",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-17",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-18",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-19",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson2-20",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-1-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "tr-C2-mod1-lesson3-1",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-2",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-3",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-4",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-5",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-6",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-7",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-8",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-9",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-10",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-11",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-12",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-13",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-14",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-15",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-16",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-17",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-18",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-19",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson3-20",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-1-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "tr-C2-mod1-lesson4-1",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-2",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-3",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-4",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-5",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-6",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-7",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-8",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-9",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-10",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-11",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-12",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-13",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-14",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-15",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-16",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-17",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-18",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-19",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson4-20",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-1-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "tr-C2-mod1-lesson5-1",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-2",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-3",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-4",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-5",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-6",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-7",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-8",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-9",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-10",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-11",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-12",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-13",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-14",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-15",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-16",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-17",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-18",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-19",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod1-lesson5-20",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-2",
+      "title": "Module 2",
+      "description": "Module 2 for curriculum",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "ders-2-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "tr-C2-mod2-lesson1-1",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-2",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-3",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-4",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-5",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-6",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-7",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-8",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-9",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-10",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-11",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-12",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-13",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-14",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-15",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-16",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-17",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-18",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-19",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson1-20",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-2-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "tr-C2-mod2-lesson2-1",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-2",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-3",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-4",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-5",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-6",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-7",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-8",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-9",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-10",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-11",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-12",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-13",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-14",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-15",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-16",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-17",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-18",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-19",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson2-20",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-2-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "tr-C2-mod2-lesson3-1",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-2",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-3",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-4",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-5",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-6",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-7",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-8",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-9",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-10",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-11",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-12",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-13",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-14",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-15",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-16",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-17",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-18",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-19",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson3-20",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-2-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "tr-C2-mod2-lesson4-1",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-2",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-3",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-4",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-5",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-6",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-7",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-8",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-9",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-10",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-11",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-12",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-13",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-14",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-15",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-16",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-17",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-18",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-19",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson4-20",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-2-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "tr-C2-mod2-lesson5-1",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-2",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-3",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-4",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-5",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-6",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-7",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-8",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-9",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-10",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-11",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-12",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-13",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-14",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-15",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-16",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-17",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-18",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-19",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod2-lesson5-20",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-3",
+      "title": "Module 3",
+      "description": "Module 3 for curriculum",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "ders-3-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "tr-C2-mod3-lesson1-1",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-2",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-3",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-4",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-5",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-6",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-7",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-8",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-9",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-10",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-11",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-12",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-13",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-14",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-15",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-16",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-17",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-18",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-19",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson1-20",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-3-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "tr-C2-mod3-lesson2-1",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-2",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-3",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-4",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-5",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-6",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-7",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-8",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-9",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-10",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-11",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-12",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-13",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-14",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-15",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-16",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-17",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-18",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-19",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson2-20",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-3-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "tr-C2-mod3-lesson3-1",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-2",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-3",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-4",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-5",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-6",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-7",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-8",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-9",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-10",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-11",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-12",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-13",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-14",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-15",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-16",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-17",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-18",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-19",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson3-20",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-3-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "tr-C2-mod3-lesson4-1",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-2",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-3",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-4",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-5",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-6",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-7",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-8",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-9",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-10",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-11",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-12",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-13",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-14",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-15",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-16",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-17",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-18",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-19",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson4-20",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-3-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "tr-C2-mod3-lesson5-1",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-2",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-3",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-4",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-5",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-6",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-7",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-8",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-9",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-10",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-11",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-12",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-13",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-14",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-15",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-16",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-17",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-18",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-19",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod3-lesson5-20",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-4",
+      "title": "Module 4",
+      "description": "Module 4 for curriculum",
+      "order": 4,
+      "lessons": [
+        {
+          "id": "ders-4-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "tr-C2-mod4-lesson1-1",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-2",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-3",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-4",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-5",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-6",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-7",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-8",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-9",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-10",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-11",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-12",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-13",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-14",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-15",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-16",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-17",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-18",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-19",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson1-20",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-4-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "tr-C2-mod4-lesson2-1",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-2",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-3",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-4",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-5",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-6",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-7",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-8",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-9",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-10",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-11",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-12",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-13",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-14",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-15",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-16",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-17",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-18",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-19",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson2-20",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-4-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "tr-C2-mod4-lesson3-1",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-2",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-3",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-4",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-5",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-6",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-7",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-8",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-9",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-10",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-11",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-12",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-13",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-14",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-15",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-16",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-17",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-18",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-19",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson3-20",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-4-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "tr-C2-mod4-lesson4-1",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-2",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-3",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-4",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-5",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-6",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-7",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-8",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-9",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-10",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-11",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-12",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-13",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-14",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-15",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-16",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-17",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-18",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-19",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson4-20",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-4-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "tr-C2-mod4-lesson5-1",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-2",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-3",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-4",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-5",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-6",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-7",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-8",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-9",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-10",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-11",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-12",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-13",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-14",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-15",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-16",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-17",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-18",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-19",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod4-lesson5-20",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-5",
+      "title": "Module 5",
+      "description": "Module 5 for curriculum",
+      "order": 5,
+      "lessons": [
+        {
+          "id": "ders-5-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "tr-C2-mod5-lesson1-1",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-2",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-3",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-4",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-5",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-6",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-7",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-8",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-9",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-10",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-11",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-12",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-13",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-14",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-15",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-16",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-17",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-18",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-19",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson1-20",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-5-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "tr-C2-mod5-lesson2-1",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-2",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-3",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-4",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-5",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-6",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-7",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-8",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-9",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-10",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-11",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-12",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-13",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-14",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-15",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-16",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-17",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-18",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-19",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson2-20",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-5-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "tr-C2-mod5-lesson3-1",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-2",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-3",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-4",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-5",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-6",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-7",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-8",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-9",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-10",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-11",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-12",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-13",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-14",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-15",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-16",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-17",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-18",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-19",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson3-20",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-5-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "tr-C2-mod5-lesson4-1",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-2",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-3",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-4",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-5",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-6",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-7",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-8",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-9",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-10",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-11",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-12",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-13",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-14",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-15",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-16",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-17",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-18",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-19",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson4-20",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-5-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "tr-C2-mod5-lesson5-1",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-2",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-3",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-4",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-5",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-6",
+              "text": "Nuanță",
+              "translation": "Nuance",
+              "phonetic": "/nu.an.tsa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-7",
+              "text": "Gelişmiş",
+              "translation": "Sophisticated",
+              "phonetic": "/ɟe.liʃˈmɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-8",
+              "text": "Akıcı",
+              "translation": "Eloquent",
+              "phonetic": "/a.ci.dʒi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-9",
+              "text": "Belirsiz",
+              "translation": "Ambiguous",
+              "phonetic": "/be.liɾˈsiz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-10",
+              "text": "Bağlamda",
+              "translation": "Contextual",
+              "phonetic": "/baɫ.lamˈda/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-11",
+              "text": "Hafif",
+              "translation": "Subtle",
+              "phonetic": "/ha.ˈfif/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-12",
+              "text": "Karışık",
+              "translation": "Complex",
+              "phonetic": "/ka.ɾɯˈʃɯk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-13",
+              "text": "Yayın",
+              "translation": "Refined",
+              "phonetic": "/ja.ˈjin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-14",
+              "text": "Algı",
+              "translation": "Perceptive",
+              "phonetic": "/aɫˈɣɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-15",
+              "text": "İnce",
+              "translation": "Delicate",
+              "phonetic": "/inˈd͡ʒe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-16",
+              "text": "Derin",
+              "translation": "Profound",
+              "phonetic": "/de.ˈɾin/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-17",
+              "text": "Sofistike",
+              "translation": "Sophisticated",
+              "phonetic": "/so.fis.ti.ke/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-18",
+              "text": "Zarafet",
+              "translation": "Elegance",
+              "phonetic": "/za.ɾa.ˈfet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-19",
+              "text": "İnkıraz",
+              "translation": "Subtlety",
+              "phonetic": "/in.ˈkɯ.ɾaz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-C2-mod5-lesson5-20",
+              "text": "İrfan",
+              "translation": "Erudition",
+              "phonetic": "/iɾ.ˈfan/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

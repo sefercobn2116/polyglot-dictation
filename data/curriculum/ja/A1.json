@@ -1,0 +1,1705 @@
+{
+  "language": "ja",
+  "level": "A1",
+  "name": "Nihongo A1 - Shokyuu",
+  "description": "Kihon bun-gata, genkei, nichi-jō rūtiin",
+  "estimatedHours": 8,
+  "modules": [
+    {
+      "id": "modul-1",
+      "title": "Module 1",
+      "description": "Module 1 for curriculum",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "ders-1-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-A1-mod1-lesson1-1",
+              "text": "いくら",
+              "translation": "Kaç para",
+              "phonetic": "/i.ku.ɾa/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikura"
+            },
+            {
+              "id": "ja-A1-mod1-lesson1-2",
+              "text": "どこ",
+              "translation": "Nerede",
+              "phonetic": "/do.ko/",
+              "audio_only_checkpoint": false,
+              "romaji": "doko"
+            },
+            {
+              "id": "ja-A1-mod1-lesson1-3",
+              "text": "はい",
+              "translation": "Evet",
+              "phonetic": "/hai/",
+              "audio_only_checkpoint": false,
+              "romaji": "hai"
+            },
+            {
+              "id": "ja-A1-mod1-lesson1-4",
+              "text": "いいえ",
+              "translation": "Hayır",
+              "phonetic": "/iːe/",
+              "audio_only_checkpoint": false,
+              "romaji": "iie"
+            },
+            {
+              "id": "ja-A1-mod1-lesson1-5",
+              "text": "お願いします",
+              "translation": "Lütfen",
+              "phonetic": "/o.ne.ɡa.i.ɕi.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "onegaishimasu"
+            },
+            {
+              "id": "ja-A1-mod1-lesson1-6",
+              "text": "良い",
+              "translation": "İyi",
+              "phonetic": "/jo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "yoi"
+            },
+            {
+              "id": "ja-A1-mod1-lesson1-7",
+              "text": "悪い",
+              "translation": "Kötü",
+              "phonetic": "/wa.ɾu.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "warui"
+            },
+            {
+              "id": "ja-A1-mod1-lesson1-8",
+              "text": "水",
+              "translation": "Su",
+              "phonetic": "/mi.dzu/",
+              "audio_only_checkpoint": false,
+              "romaji": "mizu"
+            },
+            {
+              "id": "ja-A1-mod1-lesson1-9",
+              "text": "食べ物",
+              "translation": "Yemek",
+              "phonetic": "/ta.βe.mo.no/",
+              "audio_only_checkpoint": false,
+              "romaji": "tabemono"
+            },
+            {
+              "id": "ja-A1-mod1-lesson1-10",
+              "text": "家",
+              "translation": "Ev",
+              "phonetic": "/i.e/",
+              "audio_only_checkpoint": true,
+              "romaji": "ie"
+            },
+            {
+              "id": "ja-A1-mod1-lesson1-11",
+              "text": "仕事",
+              "translation": "İş",
+              "phonetic": "/ɕi.go.to/",
+              "audio_only_checkpoint": false,
+              "romaji": "shigoto"
+            },
+            {
+              "id": "ja-A1-mod1-lesson1-12",
+              "text": "ありがとう",
+              "translation": "Teşekkürler",
+              "phonetic": "/a.ɾi.ɡa.toː/",
+              "audio_only_checkpoint": false,
+              "romaji": "arigatou"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-A1-mod1-lesson2-1",
+              "text": "仕事",
+              "translation": "İş",
+              "phonetic": "/ɕi.go.to/",
+              "audio_only_checkpoint": false,
+              "romaji": "shigoto"
+            },
+            {
+              "id": "ja-A1-mod1-lesson2-2",
+              "text": "ありがとう",
+              "translation": "Teşekkürler",
+              "phonetic": "/a.ɾi.ɡa.toː/",
+              "audio_only_checkpoint": false,
+              "romaji": "arigatou"
+            },
+            {
+              "id": "ja-A1-mod1-lesson2-3",
+              "text": "元気です",
+              "translation": "İyiyim",
+              "phonetic": "/ɡe.ɴ.ki de.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "genki desu"
+            },
+            {
+              "id": "ja-A1-mod1-lesson2-4",
+              "text": "これは何",
+              "translation": "Bu ne",
+              "phonetic": "/ko.ɾe wa na.ni/",
+              "audio_only_checkpoint": false,
+              "romaji": "kore wa nani"
+            },
+            {
+              "id": "ja-A1-mod1-lesson2-5",
+              "text": "いくら",
+              "translation": "Kaç para",
+              "phonetic": "/i.ku.ɾa/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikura"
+            },
+            {
+              "id": "ja-A1-mod1-lesson2-6",
+              "text": "どこ",
+              "translation": "Nerede",
+              "phonetic": "/do.ko/",
+              "audio_only_checkpoint": false,
+              "romaji": "doko"
+            },
+            {
+              "id": "ja-A1-mod1-lesson2-7",
+              "text": "はい",
+              "translation": "Evet",
+              "phonetic": "/hai/",
+              "audio_only_checkpoint": false,
+              "romaji": "hai"
+            },
+            {
+              "id": "ja-A1-mod1-lesson2-8",
+              "text": "いいえ",
+              "translation": "Hayır",
+              "phonetic": "/iːe/",
+              "audio_only_checkpoint": true,
+              "romaji": "iie"
+            },
+            {
+              "id": "ja-A1-mod1-lesson2-9",
+              "text": "お願いします",
+              "translation": "Lütfen",
+              "phonetic": "/o.ne.ɡa.i.ɕi.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "onegaishimasu"
+            },
+            {
+              "id": "ja-A1-mod1-lesson2-10",
+              "text": "良い",
+              "translation": "İyi",
+              "phonetic": "/jo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "yoi"
+            },
+            {
+              "id": "ja-A1-mod1-lesson2-11",
+              "text": "悪い",
+              "translation": "Kötü",
+              "phonetic": "/wa.ɾu.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "warui"
+            },
+            {
+              "id": "ja-A1-mod1-lesson2-12",
+              "text": "水",
+              "translation": "Su",
+              "phonetic": "/mi.dzu/",
+              "audio_only_checkpoint": false,
+              "romaji": "mizu"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-A1-mod1-lesson3-1",
+              "text": "悪い",
+              "translation": "Kötü",
+              "phonetic": "/wa.ɾu.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "warui"
+            },
+            {
+              "id": "ja-A1-mod1-lesson3-2",
+              "text": "水",
+              "translation": "Su",
+              "phonetic": "/mi.dzu/",
+              "audio_only_checkpoint": false,
+              "romaji": "mizu"
+            },
+            {
+              "id": "ja-A1-mod1-lesson3-3",
+              "text": "食べ物",
+              "translation": "Yemek",
+              "phonetic": "/ta.βe.mo.no/",
+              "audio_only_checkpoint": false,
+              "romaji": "tabemono"
+            },
+            {
+              "id": "ja-A1-mod1-lesson3-4",
+              "text": "家",
+              "translation": "Ev",
+              "phonetic": "/i.e/",
+              "audio_only_checkpoint": false,
+              "romaji": "ie"
+            },
+            {
+              "id": "ja-A1-mod1-lesson3-5",
+              "text": "仕事",
+              "translation": "İş",
+              "phonetic": "/ɕi.go.to/",
+              "audio_only_checkpoint": false,
+              "romaji": "shigoto"
+            },
+            {
+              "id": "ja-A1-mod1-lesson3-6",
+              "text": "ありがとう",
+              "translation": "Teşekkürler",
+              "phonetic": "/a.ɾi.ɡa.toː/",
+              "audio_only_checkpoint": true,
+              "romaji": "arigatou"
+            },
+            {
+              "id": "ja-A1-mod1-lesson3-7",
+              "text": "元気です",
+              "translation": "İyiyim",
+              "phonetic": "/ɡe.ɴ.ki de.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "genki desu"
+            },
+            {
+              "id": "ja-A1-mod1-lesson3-8",
+              "text": "これは何",
+              "translation": "Bu ne",
+              "phonetic": "/ko.ɾe wa na.ni/",
+              "audio_only_checkpoint": false,
+              "romaji": "kore wa nani"
+            },
+            {
+              "id": "ja-A1-mod1-lesson3-9",
+              "text": "いくら",
+              "translation": "Kaç para",
+              "phonetic": "/i.ku.ɾa/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikura"
+            },
+            {
+              "id": "ja-A1-mod1-lesson3-10",
+              "text": "どこ",
+              "translation": "Nerede",
+              "phonetic": "/do.ko/",
+              "audio_only_checkpoint": false,
+              "romaji": "doko"
+            },
+            {
+              "id": "ja-A1-mod1-lesson3-11",
+              "text": "はい",
+              "translation": "Evet",
+              "phonetic": "/hai/",
+              "audio_only_checkpoint": false,
+              "romaji": "hai"
+            },
+            {
+              "id": "ja-A1-mod1-lesson3-12",
+              "text": "いいえ",
+              "translation": "Hayır",
+              "phonetic": "/iːe/",
+              "audio_only_checkpoint": false,
+              "romaji": "iie"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-A1-mod1-lesson4-1",
+              "text": "はい",
+              "translation": "Evet",
+              "phonetic": "/hai/",
+              "audio_only_checkpoint": false,
+              "romaji": "hai"
+            },
+            {
+              "id": "ja-A1-mod1-lesson4-2",
+              "text": "いいえ",
+              "translation": "Hayır",
+              "phonetic": "/iːe/",
+              "audio_only_checkpoint": false,
+              "romaji": "iie"
+            },
+            {
+              "id": "ja-A1-mod1-lesson4-3",
+              "text": "お願いします",
+              "translation": "Lütfen",
+              "phonetic": "/o.ne.ɡa.i.ɕi.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "onegaishimasu"
+            },
+            {
+              "id": "ja-A1-mod1-lesson4-4",
+              "text": "良い",
+              "translation": "İyi",
+              "phonetic": "/jo.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "yoi"
+            },
+            {
+              "id": "ja-A1-mod1-lesson4-5",
+              "text": "悪い",
+              "translation": "Kötü",
+              "phonetic": "/wa.ɾu.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "warui"
+            },
+            {
+              "id": "ja-A1-mod1-lesson4-6",
+              "text": "水",
+              "translation": "Su",
+              "phonetic": "/mi.dzu/",
+              "audio_only_checkpoint": false,
+              "romaji": "mizu"
+            },
+            {
+              "id": "ja-A1-mod1-lesson4-7",
+              "text": "食べ物",
+              "translation": "Yemek",
+              "phonetic": "/ta.βe.mo.no/",
+              "audio_only_checkpoint": false,
+              "romaji": "tabemono"
+            },
+            {
+              "id": "ja-A1-mod1-lesson4-8",
+              "text": "家",
+              "translation": "Ev",
+              "phonetic": "/i.e/",
+              "audio_only_checkpoint": false,
+              "romaji": "ie"
+            },
+            {
+              "id": "ja-A1-mod1-lesson4-9",
+              "text": "仕事",
+              "translation": "İş",
+              "phonetic": "/ɕi.go.to/",
+              "audio_only_checkpoint": false,
+              "romaji": "shigoto"
+            },
+            {
+              "id": "ja-A1-mod1-lesson4-10",
+              "text": "ありがとう",
+              "translation": "Teşekkürler",
+              "phonetic": "/a.ɾi.ɡa.toː/",
+              "audio_only_checkpoint": false,
+              "romaji": "arigatou"
+            },
+            {
+              "id": "ja-A1-mod1-lesson4-11",
+              "text": "元気です",
+              "translation": "İyiyim",
+              "phonetic": "/ɡe.ɴ.ki de.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "genki desu"
+            },
+            {
+              "id": "ja-A1-mod1-lesson4-12",
+              "text": "これは何",
+              "translation": "Bu ne",
+              "phonetic": "/ko.ɾe wa na.ni/",
+              "audio_only_checkpoint": false,
+              "romaji": "kore wa nani"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-2",
+      "title": "Module 2",
+      "description": "Module 2 for curriculum",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "ders-2-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-A1-mod2-lesson1-1",
+              "text": "はい",
+              "translation": "Evet",
+              "phonetic": "/hai/",
+              "audio_only_checkpoint": false,
+              "romaji": "hai"
+            },
+            {
+              "id": "ja-A1-mod2-lesson1-2",
+              "text": "いいえ",
+              "translation": "Hayır",
+              "phonetic": "/iːe/",
+              "audio_only_checkpoint": true,
+              "romaji": "iie"
+            },
+            {
+              "id": "ja-A1-mod2-lesson1-3",
+              "text": "お願いします",
+              "translation": "Lütfen",
+              "phonetic": "/o.ne.ɡa.i.ɕi.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "onegaishimasu"
+            },
+            {
+              "id": "ja-A1-mod2-lesson1-4",
+              "text": "良い",
+              "translation": "İyi",
+              "phonetic": "/jo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "yoi"
+            },
+            {
+              "id": "ja-A1-mod2-lesson1-5",
+              "text": "悪い",
+              "translation": "Kötü",
+              "phonetic": "/wa.ɾu.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "warui"
+            },
+            {
+              "id": "ja-A1-mod2-lesson1-6",
+              "text": "水",
+              "translation": "Su",
+              "phonetic": "/mi.dzu/",
+              "audio_only_checkpoint": false,
+              "romaji": "mizu"
+            },
+            {
+              "id": "ja-A1-mod2-lesson1-7",
+              "text": "食べ物",
+              "translation": "Yemek",
+              "phonetic": "/ta.βe.mo.no/",
+              "audio_only_checkpoint": false,
+              "romaji": "tabemono"
+            },
+            {
+              "id": "ja-A1-mod2-lesson1-8",
+              "text": "家",
+              "translation": "Ev",
+              "phonetic": "/i.e/",
+              "audio_only_checkpoint": false,
+              "romaji": "ie"
+            },
+            {
+              "id": "ja-A1-mod2-lesson1-9",
+              "text": "仕事",
+              "translation": "İş",
+              "phonetic": "/ɕi.go.to/",
+              "audio_only_checkpoint": false,
+              "romaji": "shigoto"
+            },
+            {
+              "id": "ja-A1-mod2-lesson1-10",
+              "text": "ありがとう",
+              "translation": "Teşekkürler",
+              "phonetic": "/a.ɾi.ɡa.toː/",
+              "audio_only_checkpoint": false,
+              "romaji": "arigatou"
+            },
+            {
+              "id": "ja-A1-mod2-lesson1-11",
+              "text": "元気です",
+              "translation": "İyiyim",
+              "phonetic": "/ɡe.ɴ.ki de.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "genki desu"
+            },
+            {
+              "id": "ja-A1-mod2-lesson1-12",
+              "text": "これは何",
+              "translation": "Bu ne",
+              "phonetic": "/ko.ɾe wa na.ni/",
+              "audio_only_checkpoint": true,
+              "romaji": "kore wa nani"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-A1-mod2-lesson2-1",
+              "text": "元気です",
+              "translation": "İyiyim",
+              "phonetic": "/ɡe.ɴ.ki de.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "genki desu"
+            },
+            {
+              "id": "ja-A1-mod2-lesson2-2",
+              "text": "これは何",
+              "translation": "Bu ne",
+              "phonetic": "/ko.ɾe wa na.ni/",
+              "audio_only_checkpoint": false,
+              "romaji": "kore wa nani"
+            },
+            {
+              "id": "ja-A1-mod2-lesson2-3",
+              "text": "いくら",
+              "translation": "Kaç para",
+              "phonetic": "/i.ku.ɾa/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikura"
+            },
+            {
+              "id": "ja-A1-mod2-lesson2-4",
+              "text": "どこ",
+              "translation": "Nerede",
+              "phonetic": "/do.ko/",
+              "audio_only_checkpoint": false,
+              "romaji": "doko"
+            },
+            {
+              "id": "ja-A1-mod2-lesson2-5",
+              "text": "はい",
+              "translation": "Evet",
+              "phonetic": "/hai/",
+              "audio_only_checkpoint": false,
+              "romaji": "hai"
+            },
+            {
+              "id": "ja-A1-mod2-lesson2-6",
+              "text": "いいえ",
+              "translation": "Hayır",
+              "phonetic": "/iːe/",
+              "audio_only_checkpoint": false,
+              "romaji": "iie"
+            },
+            {
+              "id": "ja-A1-mod2-lesson2-7",
+              "text": "お願いします",
+              "translation": "Lütfen",
+              "phonetic": "/o.ne.ɡa.i.ɕi.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "onegaishimasu"
+            },
+            {
+              "id": "ja-A1-mod2-lesson2-8",
+              "text": "良い",
+              "translation": "İyi",
+              "phonetic": "/jo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "yoi"
+            },
+            {
+              "id": "ja-A1-mod2-lesson2-9",
+              "text": "悪い",
+              "translation": "Kötü",
+              "phonetic": "/wa.ɾu.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "warui"
+            },
+            {
+              "id": "ja-A1-mod2-lesson2-10",
+              "text": "水",
+              "translation": "Su",
+              "phonetic": "/mi.dzu/",
+              "audio_only_checkpoint": true,
+              "romaji": "mizu"
+            },
+            {
+              "id": "ja-A1-mod2-lesson2-11",
+              "text": "食べ物",
+              "translation": "Yemek",
+              "phonetic": "/ta.βe.mo.no/",
+              "audio_only_checkpoint": false,
+              "romaji": "tabemono"
+            },
+            {
+              "id": "ja-A1-mod2-lesson2-12",
+              "text": "家",
+              "translation": "Ev",
+              "phonetic": "/i.e/",
+              "audio_only_checkpoint": false,
+              "romaji": "ie"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-A1-mod2-lesson3-1",
+              "text": "食べ物",
+              "translation": "Yemek",
+              "phonetic": "/ta.βe.mo.no/",
+              "audio_only_checkpoint": false,
+              "romaji": "tabemono"
+            },
+            {
+              "id": "ja-A1-mod2-lesson3-2",
+              "text": "家",
+              "translation": "Ev",
+              "phonetic": "/i.e/",
+              "audio_only_checkpoint": false,
+              "romaji": "ie"
+            },
+            {
+              "id": "ja-A1-mod2-lesson3-3",
+              "text": "仕事",
+              "translation": "İş",
+              "phonetic": "/ɕi.go.to/",
+              "audio_only_checkpoint": false,
+              "romaji": "shigoto"
+            },
+            {
+              "id": "ja-A1-mod2-lesson3-4",
+              "text": "ありがとう",
+              "translation": "Teşekkürler",
+              "phonetic": "/a.ɾi.ɡa.toː/",
+              "audio_only_checkpoint": false,
+              "romaji": "arigatou"
+            },
+            {
+              "id": "ja-A1-mod2-lesson3-5",
+              "text": "元気です",
+              "translation": "İyiyim",
+              "phonetic": "/ɡe.ɴ.ki de.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "genki desu"
+            },
+            {
+              "id": "ja-A1-mod2-lesson3-6",
+              "text": "これは何",
+              "translation": "Bu ne",
+              "phonetic": "/ko.ɾe wa na.ni/",
+              "audio_only_checkpoint": false,
+              "romaji": "kore wa nani"
+            },
+            {
+              "id": "ja-A1-mod2-lesson3-7",
+              "text": "いくら",
+              "translation": "Kaç para",
+              "phonetic": "/i.ku.ɾa/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikura"
+            },
+            {
+              "id": "ja-A1-mod2-lesson3-8",
+              "text": "どこ",
+              "translation": "Nerede",
+              "phonetic": "/do.ko/",
+              "audio_only_checkpoint": true,
+              "romaji": "doko"
+            },
+            {
+              "id": "ja-A1-mod2-lesson3-9",
+              "text": "はい",
+              "translation": "Evet",
+              "phonetic": "/hai/",
+              "audio_only_checkpoint": false,
+              "romaji": "hai"
+            },
+            {
+              "id": "ja-A1-mod2-lesson3-10",
+              "text": "いいえ",
+              "translation": "Hayır",
+              "phonetic": "/iːe/",
+              "audio_only_checkpoint": false,
+              "romaji": "iie"
+            },
+            {
+              "id": "ja-A1-mod2-lesson3-11",
+              "text": "お願いします",
+              "translation": "Lütfen",
+              "phonetic": "/o.ne.ɡa.i.ɕi.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "onegaishimasu"
+            },
+            {
+              "id": "ja-A1-mod2-lesson3-12",
+              "text": "良い",
+              "translation": "İyi",
+              "phonetic": "/jo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "yoi"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-A1-mod2-lesson4-1",
+              "text": "お願いします",
+              "translation": "Lütfen",
+              "phonetic": "/o.ne.ɡa.i.ɕi.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "onegaishimasu"
+            },
+            {
+              "id": "ja-A1-mod2-lesson4-2",
+              "text": "良い",
+              "translation": "İyi",
+              "phonetic": "/jo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "yoi"
+            },
+            {
+              "id": "ja-A1-mod2-lesson4-3",
+              "text": "悪い",
+              "translation": "Kötü",
+              "phonetic": "/wa.ɾu.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "warui"
+            },
+            {
+              "id": "ja-A1-mod2-lesson4-4",
+              "text": "水",
+              "translation": "Su",
+              "phonetic": "/mi.dzu/",
+              "audio_only_checkpoint": false,
+              "romaji": "mizu"
+            },
+            {
+              "id": "ja-A1-mod2-lesson4-5",
+              "text": "食べ物",
+              "translation": "Yemek",
+              "phonetic": "/ta.βe.mo.no/",
+              "audio_only_checkpoint": false,
+              "romaji": "tabemono"
+            },
+            {
+              "id": "ja-A1-mod2-lesson4-6",
+              "text": "家",
+              "translation": "Ev",
+              "phonetic": "/i.e/",
+              "audio_only_checkpoint": true,
+              "romaji": "ie"
+            },
+            {
+              "id": "ja-A1-mod2-lesson4-7",
+              "text": "仕事",
+              "translation": "İş",
+              "phonetic": "/ɕi.go.to/",
+              "audio_only_checkpoint": false,
+              "romaji": "shigoto"
+            },
+            {
+              "id": "ja-A1-mod2-lesson4-8",
+              "text": "ありがとう",
+              "translation": "Teşekkürler",
+              "phonetic": "/a.ɾi.ɡa.toː/",
+              "audio_only_checkpoint": false,
+              "romaji": "arigatou"
+            },
+            {
+              "id": "ja-A1-mod2-lesson4-9",
+              "text": "元気です",
+              "translation": "İyiyim",
+              "phonetic": "/ɡe.ɴ.ki de.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "genki desu"
+            },
+            {
+              "id": "ja-A1-mod2-lesson4-10",
+              "text": "これは何",
+              "translation": "Bu ne",
+              "phonetic": "/ko.ɾe wa na.ni/",
+              "audio_only_checkpoint": false,
+              "romaji": "kore wa nani"
+            },
+            {
+              "id": "ja-A1-mod2-lesson4-11",
+              "text": "いくら",
+              "translation": "Kaç para",
+              "phonetic": "/i.ku.ɾa/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikura"
+            },
+            {
+              "id": "ja-A1-mod2-lesson4-12",
+              "text": "どこ",
+              "translation": "Nerede",
+              "phonetic": "/do.ko/",
+              "audio_only_checkpoint": false,
+              "romaji": "doko"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-3",
+      "title": "Module 3",
+      "description": "Module 3 for curriculum",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "ders-3-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-A1-mod3-lesson1-1",
+              "text": "お願いします",
+              "translation": "Lütfen",
+              "phonetic": "/o.ne.ɡa.i.ɕi.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "onegaishimasu"
+            },
+            {
+              "id": "ja-A1-mod3-lesson1-2",
+              "text": "良い",
+              "translation": "İyi",
+              "phonetic": "/jo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "yoi"
+            },
+            {
+              "id": "ja-A1-mod3-lesson1-3",
+              "text": "悪い",
+              "translation": "Kötü",
+              "phonetic": "/wa.ɾu.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "warui"
+            },
+            {
+              "id": "ja-A1-mod3-lesson1-4",
+              "text": "水",
+              "translation": "Su",
+              "phonetic": "/mi.dzu/",
+              "audio_only_checkpoint": true,
+              "romaji": "mizu"
+            },
+            {
+              "id": "ja-A1-mod3-lesson1-5",
+              "text": "食べ物",
+              "translation": "Yemek",
+              "phonetic": "/ta.βe.mo.no/",
+              "audio_only_checkpoint": false,
+              "romaji": "tabemono"
+            },
+            {
+              "id": "ja-A1-mod3-lesson1-6",
+              "text": "家",
+              "translation": "Ev",
+              "phonetic": "/i.e/",
+              "audio_only_checkpoint": false,
+              "romaji": "ie"
+            },
+            {
+              "id": "ja-A1-mod3-lesson1-7",
+              "text": "仕事",
+              "translation": "İş",
+              "phonetic": "/ɕi.go.to/",
+              "audio_only_checkpoint": false,
+              "romaji": "shigoto"
+            },
+            {
+              "id": "ja-A1-mod3-lesson1-8",
+              "text": "ありがとう",
+              "translation": "Teşekkürler",
+              "phonetic": "/a.ɾi.ɡa.toː/",
+              "audio_only_checkpoint": false,
+              "romaji": "arigatou"
+            },
+            {
+              "id": "ja-A1-mod3-lesson1-9",
+              "text": "元気です",
+              "translation": "İyiyim",
+              "phonetic": "/ɡe.ɴ.ki de.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "genki desu"
+            },
+            {
+              "id": "ja-A1-mod3-lesson1-10",
+              "text": "これは何",
+              "translation": "Bu ne",
+              "phonetic": "/ko.ɾe wa na.ni/",
+              "audio_only_checkpoint": false,
+              "romaji": "kore wa nani"
+            },
+            {
+              "id": "ja-A1-mod3-lesson1-11",
+              "text": "いくら",
+              "translation": "Kaç para",
+              "phonetic": "/i.ku.ɾa/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikura"
+            },
+            {
+              "id": "ja-A1-mod3-lesson1-12",
+              "text": "どこ",
+              "translation": "Nerede",
+              "phonetic": "/do.ko/",
+              "audio_only_checkpoint": false,
+              "romaji": "doko"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-A1-mod3-lesson2-1",
+              "text": "いくら",
+              "translation": "Kaç para",
+              "phonetic": "/i.ku.ɾa/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikura"
+            },
+            {
+              "id": "ja-A1-mod3-lesson2-2",
+              "text": "どこ",
+              "translation": "Nerede",
+              "phonetic": "/do.ko/",
+              "audio_only_checkpoint": true,
+              "romaji": "doko"
+            },
+            {
+              "id": "ja-A1-mod3-lesson2-3",
+              "text": "はい",
+              "translation": "Evet",
+              "phonetic": "/hai/",
+              "audio_only_checkpoint": false,
+              "romaji": "hai"
+            },
+            {
+              "id": "ja-A1-mod3-lesson2-4",
+              "text": "いいえ",
+              "translation": "Hayır",
+              "phonetic": "/iːe/",
+              "audio_only_checkpoint": false,
+              "romaji": "iie"
+            },
+            {
+              "id": "ja-A1-mod3-lesson2-5",
+              "text": "お願いします",
+              "translation": "Lütfen",
+              "phonetic": "/o.ne.ɡa.i.ɕi.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "onegaishimasu"
+            },
+            {
+              "id": "ja-A1-mod3-lesson2-6",
+              "text": "良い",
+              "translation": "İyi",
+              "phonetic": "/jo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "yoi"
+            },
+            {
+              "id": "ja-A1-mod3-lesson2-7",
+              "text": "悪い",
+              "translation": "Kötü",
+              "phonetic": "/wa.ɾu.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "warui"
+            },
+            {
+              "id": "ja-A1-mod3-lesson2-8",
+              "text": "水",
+              "translation": "Su",
+              "phonetic": "/mi.dzu/",
+              "audio_only_checkpoint": false,
+              "romaji": "mizu"
+            },
+            {
+              "id": "ja-A1-mod3-lesson2-9",
+              "text": "食べ物",
+              "translation": "Yemek",
+              "phonetic": "/ta.βe.mo.no/",
+              "audio_only_checkpoint": false,
+              "romaji": "tabemono"
+            },
+            {
+              "id": "ja-A1-mod3-lesson2-10",
+              "text": "家",
+              "translation": "Ev",
+              "phonetic": "/i.e/",
+              "audio_only_checkpoint": false,
+              "romaji": "ie"
+            },
+            {
+              "id": "ja-A1-mod3-lesson2-11",
+              "text": "仕事",
+              "translation": "İş",
+              "phonetic": "/ɕi.go.to/",
+              "audio_only_checkpoint": false,
+              "romaji": "shigoto"
+            },
+            {
+              "id": "ja-A1-mod3-lesson2-12",
+              "text": "ありがとう",
+              "translation": "Teşekkürler",
+              "phonetic": "/a.ɾi.ɡa.toː/",
+              "audio_only_checkpoint": true,
+              "romaji": "arigatou"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-A1-mod3-lesson3-1",
+              "text": "仕事",
+              "translation": "İş",
+              "phonetic": "/ɕi.go.to/",
+              "audio_only_checkpoint": false,
+              "romaji": "shigoto"
+            },
+            {
+              "id": "ja-A1-mod3-lesson3-2",
+              "text": "ありがとう",
+              "translation": "Teşekkürler",
+              "phonetic": "/a.ɾi.ɡa.toː/",
+              "audio_only_checkpoint": false,
+              "romaji": "arigatou"
+            },
+            {
+              "id": "ja-A1-mod3-lesson3-3",
+              "text": "元気です",
+              "translation": "İyiyim",
+              "phonetic": "/ɡe.ɴ.ki de.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "genki desu"
+            },
+            {
+              "id": "ja-A1-mod3-lesson3-4",
+              "text": "これは何",
+              "translation": "Bu ne",
+              "phonetic": "/ko.ɾe wa na.ni/",
+              "audio_only_checkpoint": false,
+              "romaji": "kore wa nani"
+            },
+            {
+              "id": "ja-A1-mod3-lesson3-5",
+              "text": "いくら",
+              "translation": "Kaç para",
+              "phonetic": "/i.ku.ɾa/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikura"
+            },
+            {
+              "id": "ja-A1-mod3-lesson3-6",
+              "text": "どこ",
+              "translation": "Nerede",
+              "phonetic": "/do.ko/",
+              "audio_only_checkpoint": false,
+              "romaji": "doko"
+            },
+            {
+              "id": "ja-A1-mod3-lesson3-7",
+              "text": "はい",
+              "translation": "Evet",
+              "phonetic": "/hai/",
+              "audio_only_checkpoint": false,
+              "romaji": "hai"
+            },
+            {
+              "id": "ja-A1-mod3-lesson3-8",
+              "text": "いいえ",
+              "translation": "Hayır",
+              "phonetic": "/iːe/",
+              "audio_only_checkpoint": false,
+              "romaji": "iie"
+            },
+            {
+              "id": "ja-A1-mod3-lesson3-9",
+              "text": "お願いします",
+              "translation": "Lütfen",
+              "phonetic": "/o.ne.ɡa.i.ɕi.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "onegaishimasu"
+            },
+            {
+              "id": "ja-A1-mod3-lesson3-10",
+              "text": "良い",
+              "translation": "İyi",
+              "phonetic": "/jo.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "yoi"
+            },
+            {
+              "id": "ja-A1-mod3-lesson3-11",
+              "text": "悪い",
+              "translation": "Kötü",
+              "phonetic": "/wa.ɾu.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "warui"
+            },
+            {
+              "id": "ja-A1-mod3-lesson3-12",
+              "text": "水",
+              "translation": "Su",
+              "phonetic": "/mi.dzu/",
+              "audio_only_checkpoint": false,
+              "romaji": "mizu"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-A1-mod3-lesson4-1",
+              "text": "悪い",
+              "translation": "Kötü",
+              "phonetic": "/wa.ɾu.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "warui"
+            },
+            {
+              "id": "ja-A1-mod3-lesson4-2",
+              "text": "水",
+              "translation": "Su",
+              "phonetic": "/mi.dzu/",
+              "audio_only_checkpoint": false,
+              "romaji": "mizu"
+            },
+            {
+              "id": "ja-A1-mod3-lesson4-3",
+              "text": "食べ物",
+              "translation": "Yemek",
+              "phonetic": "/ta.βe.mo.no/",
+              "audio_only_checkpoint": false,
+              "romaji": "tabemono"
+            },
+            {
+              "id": "ja-A1-mod3-lesson4-4",
+              "text": "家",
+              "translation": "Ev",
+              "phonetic": "/i.e/",
+              "audio_only_checkpoint": false,
+              "romaji": "ie"
+            },
+            {
+              "id": "ja-A1-mod3-lesson4-5",
+              "text": "仕事",
+              "translation": "İş",
+              "phonetic": "/ɕi.go.to/",
+              "audio_only_checkpoint": false,
+              "romaji": "shigoto"
+            },
+            {
+              "id": "ja-A1-mod3-lesson4-6",
+              "text": "ありがとう",
+              "translation": "Teşekkürler",
+              "phonetic": "/a.ɾi.ɡa.toː/",
+              "audio_only_checkpoint": false,
+              "romaji": "arigatou"
+            },
+            {
+              "id": "ja-A1-mod3-lesson4-7",
+              "text": "元気です",
+              "translation": "İyiyim",
+              "phonetic": "/ɡe.ɴ.ki de.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "genki desu"
+            },
+            {
+              "id": "ja-A1-mod3-lesson4-8",
+              "text": "これは何",
+              "translation": "Bu ne",
+              "phonetic": "/ko.ɾe wa na.ni/",
+              "audio_only_checkpoint": true,
+              "romaji": "kore wa nani"
+            },
+            {
+              "id": "ja-A1-mod3-lesson4-9",
+              "text": "いくら",
+              "translation": "Kaç para",
+              "phonetic": "/i.ku.ɾa/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikura"
+            },
+            {
+              "id": "ja-A1-mod3-lesson4-10",
+              "text": "どこ",
+              "translation": "Nerede",
+              "phonetic": "/do.ko/",
+              "audio_only_checkpoint": false,
+              "romaji": "doko"
+            },
+            {
+              "id": "ja-A1-mod3-lesson4-11",
+              "text": "はい",
+              "translation": "Evet",
+              "phonetic": "/hai/",
+              "audio_only_checkpoint": false,
+              "romaji": "hai"
+            },
+            {
+              "id": "ja-A1-mod3-lesson4-12",
+              "text": "いいえ",
+              "translation": "Hayır",
+              "phonetic": "/iːe/",
+              "audio_only_checkpoint": false,
+              "romaji": "iie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-4",
+      "title": "Module 4",
+      "description": "Module 4 for curriculum",
+      "order": 4,
+      "lessons": [
+        {
+          "id": "ders-4-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-A1-mod4-lesson1-1",
+              "text": "悪い",
+              "translation": "Kötü",
+              "phonetic": "/wa.ɾu.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "warui"
+            },
+            {
+              "id": "ja-A1-mod4-lesson1-2",
+              "text": "水",
+              "translation": "Su",
+              "phonetic": "/mi.dzu/",
+              "audio_only_checkpoint": false,
+              "romaji": "mizu"
+            },
+            {
+              "id": "ja-A1-mod4-lesson1-3",
+              "text": "食べ物",
+              "translation": "Yemek",
+              "phonetic": "/ta.βe.mo.no/",
+              "audio_only_checkpoint": false,
+              "romaji": "tabemono"
+            },
+            {
+              "id": "ja-A1-mod4-lesson1-4",
+              "text": "家",
+              "translation": "Ev",
+              "phonetic": "/i.e/",
+              "audio_only_checkpoint": false,
+              "romaji": "ie"
+            },
+            {
+              "id": "ja-A1-mod4-lesson1-5",
+              "text": "仕事",
+              "translation": "İş",
+              "phonetic": "/ɕi.go.to/",
+              "audio_only_checkpoint": false,
+              "romaji": "shigoto"
+            },
+            {
+              "id": "ja-A1-mod4-lesson1-6",
+              "text": "ありがとう",
+              "translation": "Teşekkürler",
+              "phonetic": "/a.ɾi.ɡa.toː/",
+              "audio_only_checkpoint": true,
+              "romaji": "arigatou"
+            },
+            {
+              "id": "ja-A1-mod4-lesson1-7",
+              "text": "元気です",
+              "translation": "İyiyim",
+              "phonetic": "/ɡe.ɴ.ki de.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "genki desu"
+            },
+            {
+              "id": "ja-A1-mod4-lesson1-8",
+              "text": "これは何",
+              "translation": "Bu ne",
+              "phonetic": "/ko.ɾe wa na.ni/",
+              "audio_only_checkpoint": false,
+              "romaji": "kore wa nani"
+            },
+            {
+              "id": "ja-A1-mod4-lesson1-9",
+              "text": "いくら",
+              "translation": "Kaç para",
+              "phonetic": "/i.ku.ɾa/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikura"
+            },
+            {
+              "id": "ja-A1-mod4-lesson1-10",
+              "text": "どこ",
+              "translation": "Nerede",
+              "phonetic": "/do.ko/",
+              "audio_only_checkpoint": false,
+              "romaji": "doko"
+            },
+            {
+              "id": "ja-A1-mod4-lesson1-11",
+              "text": "はい",
+              "translation": "Evet",
+              "phonetic": "/hai/",
+              "audio_only_checkpoint": false,
+              "romaji": "hai"
+            },
+            {
+              "id": "ja-A1-mod4-lesson1-12",
+              "text": "いいえ",
+              "translation": "Hayır",
+              "phonetic": "/iːe/",
+              "audio_only_checkpoint": false,
+              "romaji": "iie"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-A1-mod4-lesson2-1",
+              "text": "はい",
+              "translation": "Evet",
+              "phonetic": "/hai/",
+              "audio_only_checkpoint": false,
+              "romaji": "hai"
+            },
+            {
+              "id": "ja-A1-mod4-lesson2-2",
+              "text": "いいえ",
+              "translation": "Hayır",
+              "phonetic": "/iːe/",
+              "audio_only_checkpoint": false,
+              "romaji": "iie"
+            },
+            {
+              "id": "ja-A1-mod4-lesson2-3",
+              "text": "お願いします",
+              "translation": "Lütfen",
+              "phonetic": "/o.ne.ɡa.i.ɕi.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "onegaishimasu"
+            },
+            {
+              "id": "ja-A1-mod4-lesson2-4",
+              "text": "良い",
+              "translation": "İyi",
+              "phonetic": "/jo.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "yoi"
+            },
+            {
+              "id": "ja-A1-mod4-lesson2-5",
+              "text": "悪い",
+              "translation": "Kötü",
+              "phonetic": "/wa.ɾu.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "warui"
+            },
+            {
+              "id": "ja-A1-mod4-lesson2-6",
+              "text": "水",
+              "translation": "Su",
+              "phonetic": "/mi.dzu/",
+              "audio_only_checkpoint": false,
+              "romaji": "mizu"
+            },
+            {
+              "id": "ja-A1-mod4-lesson2-7",
+              "text": "食べ物",
+              "translation": "Yemek",
+              "phonetic": "/ta.βe.mo.no/",
+              "audio_only_checkpoint": false,
+              "romaji": "tabemono"
+            },
+            {
+              "id": "ja-A1-mod4-lesson2-8",
+              "text": "家",
+              "translation": "Ev",
+              "phonetic": "/i.e/",
+              "audio_only_checkpoint": false,
+              "romaji": "ie"
+            },
+            {
+              "id": "ja-A1-mod4-lesson2-9",
+              "text": "仕事",
+              "translation": "İş",
+              "phonetic": "/ɕi.go.to/",
+              "audio_only_checkpoint": false,
+              "romaji": "shigoto"
+            },
+            {
+              "id": "ja-A1-mod4-lesson2-10",
+              "text": "ありがとう",
+              "translation": "Teşekkürler",
+              "phonetic": "/a.ɾi.ɡa.toː/",
+              "audio_only_checkpoint": false,
+              "romaji": "arigatou"
+            },
+            {
+              "id": "ja-A1-mod4-lesson2-11",
+              "text": "元気です",
+              "translation": "İyiyim",
+              "phonetic": "/ɡe.ɴ.ki de.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "genki desu"
+            },
+            {
+              "id": "ja-A1-mod4-lesson2-12",
+              "text": "これは何",
+              "translation": "Bu ne",
+              "phonetic": "/ko.ɾe wa na.ni/",
+              "audio_only_checkpoint": false,
+              "romaji": "kore wa nani"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-A1-mod4-lesson3-1",
+              "text": "元気です",
+              "translation": "İyiyim",
+              "phonetic": "/ɡe.ɴ.ki de.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "genki desu"
+            },
+            {
+              "id": "ja-A1-mod4-lesson3-2",
+              "text": "これは何",
+              "translation": "Bu ne",
+              "phonetic": "/ko.ɾe wa na.ni/",
+              "audio_only_checkpoint": true,
+              "romaji": "kore wa nani"
+            },
+            {
+              "id": "ja-A1-mod4-lesson3-3",
+              "text": "いくら",
+              "translation": "Kaç para",
+              "phonetic": "/i.ku.ɾa/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikura"
+            },
+            {
+              "id": "ja-A1-mod4-lesson3-4",
+              "text": "どこ",
+              "translation": "Nerede",
+              "phonetic": "/do.ko/",
+              "audio_only_checkpoint": false,
+              "romaji": "doko"
+            },
+            {
+              "id": "ja-A1-mod4-lesson3-5",
+              "text": "はい",
+              "translation": "Evet",
+              "phonetic": "/hai/",
+              "audio_only_checkpoint": false,
+              "romaji": "hai"
+            },
+            {
+              "id": "ja-A1-mod4-lesson3-6",
+              "text": "いいえ",
+              "translation": "Hayır",
+              "phonetic": "/iːe/",
+              "audio_only_checkpoint": false,
+              "romaji": "iie"
+            },
+            {
+              "id": "ja-A1-mod4-lesson3-7",
+              "text": "お願いします",
+              "translation": "Lütfen",
+              "phonetic": "/o.ne.ɡa.i.ɕi.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "onegaishimasu"
+            },
+            {
+              "id": "ja-A1-mod4-lesson3-8",
+              "text": "良い",
+              "translation": "İyi",
+              "phonetic": "/jo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "yoi"
+            },
+            {
+              "id": "ja-A1-mod4-lesson3-9",
+              "text": "悪い",
+              "translation": "Kötü",
+              "phonetic": "/wa.ɾu.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "warui"
+            },
+            {
+              "id": "ja-A1-mod4-lesson3-10",
+              "text": "水",
+              "translation": "Su",
+              "phonetic": "/mi.dzu/",
+              "audio_only_checkpoint": false,
+              "romaji": "mizu"
+            },
+            {
+              "id": "ja-A1-mod4-lesson3-11",
+              "text": "食べ物",
+              "translation": "Yemek",
+              "phonetic": "/ta.βe.mo.no/",
+              "audio_only_checkpoint": false,
+              "romaji": "tabemono"
+            },
+            {
+              "id": "ja-A1-mod4-lesson3-12",
+              "text": "家",
+              "translation": "Ev",
+              "phonetic": "/i.e/",
+              "audio_only_checkpoint": true,
+              "romaji": "ie"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-A1-mod4-lesson4-1",
+              "text": "食べ物",
+              "translation": "Yemek",
+              "phonetic": "/ta.βe.mo.no/",
+              "audio_only_checkpoint": false,
+              "romaji": "tabemono"
+            },
+            {
+              "id": "ja-A1-mod4-lesson4-2",
+              "text": "家",
+              "translation": "Ev",
+              "phonetic": "/i.e/",
+              "audio_only_checkpoint": false,
+              "romaji": "ie"
+            },
+            {
+              "id": "ja-A1-mod4-lesson4-3",
+              "text": "仕事",
+              "translation": "İş",
+              "phonetic": "/ɕi.go.to/",
+              "audio_only_checkpoint": false,
+              "romaji": "shigoto"
+            },
+            {
+              "id": "ja-A1-mod4-lesson4-4",
+              "text": "ありがとう",
+              "translation": "Teşekkürler",
+              "phonetic": "/a.ɾi.ɡa.toː/",
+              "audio_only_checkpoint": false,
+              "romaji": "arigatou"
+            },
+            {
+              "id": "ja-A1-mod4-lesson4-5",
+              "text": "元気です",
+              "translation": "İyiyim",
+              "phonetic": "/ɡe.ɴ.ki de.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "genki desu"
+            },
+            {
+              "id": "ja-A1-mod4-lesson4-6",
+              "text": "これは何",
+              "translation": "Bu ne",
+              "phonetic": "/ko.ɾe wa na.ni/",
+              "audio_only_checkpoint": false,
+              "romaji": "kore wa nani"
+            },
+            {
+              "id": "ja-A1-mod4-lesson4-7",
+              "text": "いくら",
+              "translation": "Kaç para",
+              "phonetic": "/i.ku.ɾa/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikura"
+            },
+            {
+              "id": "ja-A1-mod4-lesson4-8",
+              "text": "どこ",
+              "translation": "Nerede",
+              "phonetic": "/do.ko/",
+              "audio_only_checkpoint": false,
+              "romaji": "doko"
+            },
+            {
+              "id": "ja-A1-mod4-lesson4-9",
+              "text": "はい",
+              "translation": "Evet",
+              "phonetic": "/hai/",
+              "audio_only_checkpoint": false,
+              "romaji": "hai"
+            },
+            {
+              "id": "ja-A1-mod4-lesson4-10",
+              "text": "いいえ",
+              "translation": "Hayır",
+              "phonetic": "/iːe/",
+              "audio_only_checkpoint": true,
+              "romaji": "iie"
+            },
+            {
+              "id": "ja-A1-mod4-lesson4-11",
+              "text": "お願いします",
+              "translation": "Lütfen",
+              "phonetic": "/o.ne.ɡa.i.ɕi.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "onegaishimasu"
+            },
+            {
+              "id": "ja-A1-mod4-lesson4-12",
+              "text": "良い",
+              "translation": "İyi",
+              "phonetic": "/jo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "yoi"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

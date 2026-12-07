@@ -1,0 +1,2874 @@
+{
+  "language": "en",
+  "level": "B2",
+  "name": "English B2 - Upper Intermediate",
+  "description": "Complex grammar, abstract topics, formal register, 4000+ words",
+  "estimatedHours": 30,
+  "modules": [
+    {
+      "id": "modul-1",
+      "title": "Module 1",
+      "description": "Module 1 for curriculum",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "ders-1-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "en-B2-mod1-lesson1-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson1-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson1-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson1-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson1-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson1-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson1-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson1-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson1-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson1-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod1-lesson1-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson1-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson1-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson1-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson1-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-1-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "en-B2-mod1-lesson2-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson2-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson2-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson2-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson2-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod1-lesson2-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson2-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson2-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson2-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson2-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson2-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson2-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson2-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson2-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson2-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-1-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "en-B2-mod1-lesson3-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson3-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson3-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson3-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson3-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson3-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson3-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson3-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson3-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson3-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod1-lesson3-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson3-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson3-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson3-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson3-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-1-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "en-B2-mod1-lesson4-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson4-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson4-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson4-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson4-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod1-lesson4-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson4-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson4-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson4-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson4-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson4-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson4-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson4-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson4-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson4-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-1-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "en-B2-mod1-lesson5-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson5-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson5-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson5-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson5-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson5-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson5-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson5-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson5-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson5-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod1-lesson5-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson5-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson5-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson5-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod1-lesson5-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-2",
+      "title": "Module 2",
+      "description": "Module 2 for curriculum",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "ders-2-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "en-B2-mod2-lesson1-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson1-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson1-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson1-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson1-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod2-lesson1-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson1-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson1-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson1-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson1-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson1-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson1-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson1-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson1-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson1-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-2-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "en-B2-mod2-lesson2-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson2-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson2-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson2-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson2-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson2-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson2-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson2-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson2-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson2-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod2-lesson2-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson2-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson2-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson2-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson2-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-2-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "en-B2-mod2-lesson3-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson3-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson3-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson3-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson3-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod2-lesson3-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson3-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson3-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson3-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson3-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson3-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson3-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson3-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson3-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson3-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-2-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "en-B2-mod2-lesson4-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson4-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson4-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson4-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson4-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson4-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson4-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson4-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson4-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson4-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod2-lesson4-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson4-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson4-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson4-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson4-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-2-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "en-B2-mod2-lesson5-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson5-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson5-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson5-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson5-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod2-lesson5-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson5-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson5-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson5-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson5-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson5-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson5-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson5-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson5-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod2-lesson5-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-3",
+      "title": "Module 3",
+      "description": "Module 3 for curriculum",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "ders-3-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "en-B2-mod3-lesson1-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson1-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson1-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson1-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson1-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson1-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson1-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson1-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson1-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson1-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod3-lesson1-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson1-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson1-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson1-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson1-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-3-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "en-B2-mod3-lesson2-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson2-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson2-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson2-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson2-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod3-lesson2-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson2-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson2-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson2-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson2-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson2-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson2-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson2-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson2-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson2-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-3-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "en-B2-mod3-lesson3-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson3-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson3-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson3-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson3-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson3-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson3-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson3-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson3-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson3-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod3-lesson3-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson3-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson3-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson3-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson3-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-3-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "en-B2-mod3-lesson4-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson4-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson4-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson4-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson4-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod3-lesson4-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson4-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson4-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson4-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson4-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson4-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson4-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson4-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson4-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson4-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-3-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "en-B2-mod3-lesson5-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson5-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson5-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson5-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson5-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson5-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson5-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson5-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson5-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson5-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod3-lesson5-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson5-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson5-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson5-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod3-lesson5-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-4",
+      "title": "Module 4",
+      "description": "Module 4 for curriculum",
+      "order": 4,
+      "lessons": [
+        {
+          "id": "ders-4-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "en-B2-mod4-lesson1-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson1-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson1-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson1-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson1-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod4-lesson1-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson1-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson1-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson1-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson1-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson1-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson1-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson1-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson1-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson1-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-4-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "en-B2-mod4-lesson2-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson2-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson2-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson2-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson2-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson2-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson2-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson2-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson2-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson2-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod4-lesson2-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson2-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson2-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson2-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson2-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-4-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "en-B2-mod4-lesson3-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson3-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson3-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson3-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson3-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod4-lesson3-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson3-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson3-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson3-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson3-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson3-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson3-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson3-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson3-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson3-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-4-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "en-B2-mod4-lesson4-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson4-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson4-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson4-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson4-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson4-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson4-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson4-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson4-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson4-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod4-lesson4-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson4-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson4-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson4-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson4-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-4-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "en-B2-mod4-lesson5-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson5-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson5-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson5-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson5-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod4-lesson5-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson5-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson5-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson5-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson5-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson5-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson5-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson5-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson5-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod4-lesson5-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-5",
+      "title": "Module 5",
+      "description": "Module 5 for curriculum",
+      "order": 5,
+      "lessons": [
+        {
+          "id": "ders-5-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "en-B2-mod5-lesson1-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson1-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson1-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson1-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson1-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson1-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson1-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson1-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson1-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson1-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod5-lesson1-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson1-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson1-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson1-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson1-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-5-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "en-B2-mod5-lesson2-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson2-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson2-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson2-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson2-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod5-lesson2-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson2-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson2-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson2-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson2-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson2-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson2-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson2-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson2-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson2-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-5-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "en-B2-mod5-lesson3-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson3-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson3-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson3-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson3-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson3-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson3-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson3-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson3-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson3-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod5-lesson3-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson3-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson3-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson3-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson3-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-5-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "en-B2-mod5-lesson4-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson4-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson4-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson4-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson4-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod5-lesson4-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson4-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson4-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson4-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson4-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson4-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson4-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson4-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson4-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson4-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-5-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "en-B2-mod5-lesson5-1",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson5-2",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson5-3",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson5-4",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson5-5",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson5-6",
+              "text": "Necessary",
+              "translation": "Gerekli",
+              "phonetic": "/ˈnɛsəsəri/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson5-7",
+              "text": "Possible",
+              "translation": "Mümkün",
+              "phonetic": "/ˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson5-8",
+              "text": "Certain",
+              "translation": "Elbette",
+              "phonetic": "/ˈsɜːtn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson5-9",
+              "text": "Usual",
+              "translation": "Sürekli",
+              "phonetic": "/ˈjuːʒuəl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson5-10",
+              "text": "Important",
+              "translation": "Önemli",
+              "phonetic": "/ɪmˈpɔːrtənt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "en-B2-mod5-lesson5-11",
+              "text": "Sincerely",
+              "translation": "Saygılarımla",
+              "phonetic": "/sɪnˈsɪərli/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson5-12",
+              "text": "Apologize",
+              "translation": "Özür dilemek",
+              "phonetic": "/əˈpɑːlədʌɪz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson5-13",
+              "text": "Interesting",
+              "translation": "İlginç",
+              "phonetic": "/ˈɪntrəstɪŋ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson5-14",
+              "text": "Difficult",
+              "translation": "Zor",
+              "phonetic": "/ˈdɪfɪkəlt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "en-B2-mod5-lesson5-15",
+              "text": "Impossible",
+              "translation": "Mümkün olamaz",
+              "phonetic": "/ɪmˈpɒsəbl/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1513 @@
+{
+  "language": "de",
+  "level": "A1",
+  "name": "Deutsch A1 - Anfang",
+  "description": "Sätze, Präsens, Tagesabläufe, Grundwortschatz",
+  "estimatedHours": 8,
+  "modules": [
+    {
+      "id": "modul-1",
+      "title": "Module 1",
+      "description": "Module 1 for curriculum",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "ders-1-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "de-A1-mod1-lesson1-1",
+              "text": "Wieviel",
+              "translation": "Kaç para",
+              "phonetic": "/ˈviːfiːl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson1-2",
+              "text": "Wo",
+              "translation": "Nerede",
+              "phonetic": "/voː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson1-3",
+              "text": "Ja",
+              "translation": "Evet",
+              "phonetic": "/jaː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson1-4",
+              "text": "Nein",
+              "translation": "Hayır",
+              "phonetic": "/naɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson1-5",
+              "text": "Bitte",
+              "translation": "Lütfen",
+              "phonetic": "/ˈbɪtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson1-6",
+              "text": "Gut",
+              "translation": "İyi",
+              "phonetic": "/ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson1-7",
+              "text": "Schlecht",
+              "translation": "Kötü",
+              "phonetic": "/ʃlɛçt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson1-8",
+              "text": "Wasser",
+              "translation": "Su",
+              "phonetic": "/ˈvasɐ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson1-9",
+              "text": "Essen",
+              "translation": "Yemek",
+              "phonetic": "/ˈɛsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson1-10",
+              "text": "Haus",
+              "translation": "Ev",
+              "phonetic": "/haʊ̯s/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod1-lesson1-11",
+              "text": "Arbeit",
+              "translation": "İş",
+              "phonetic": "/ˈaʁbaɪ̯t/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson1-12",
+              "text": "Danke",
+              "translation": "Teşekkürler",
+              "phonetic": "/ˈdankə/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-1-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "de-A1-mod1-lesson2-1",
+              "text": "Arbeit",
+              "translation": "İş",
+              "phonetic": "/ˈaʁbaɪ̯t/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson2-2",
+              "text": "Danke",
+              "translation": "Teşekkürler",
+              "phonetic": "/ˈdankə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson2-3",
+              "text": "Mir geht es gut",
+              "translation": "İyiyim",
+              "phonetic": "/miːɐ̯ ɡeːt ɛs ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson2-4",
+              "text": "Was ist das",
+              "translation": "Bu ne",
+              "phonetic": "/vas ɪst das/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson2-5",
+              "text": "Wieviel",
+              "translation": "Kaç para",
+              "phonetic": "/ˈviːfiːl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson2-6",
+              "text": "Wo",
+              "translation": "Nerede",
+              "phonetic": "/voː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson2-7",
+              "text": "Ja",
+              "translation": "Evet",
+              "phonetic": "/jaː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson2-8",
+              "text": "Nein",
+              "translation": "Hayır",
+              "phonetic": "/naɪ̯n/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod1-lesson2-9",
+              "text": "Bitte",
+              "translation": "Lütfen",
+              "phonetic": "/ˈbɪtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson2-10",
+              "text": "Gut",
+              "translation": "İyi",
+              "phonetic": "/ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson2-11",
+              "text": "Schlecht",
+              "translation": "Kötü",
+              "phonetic": "/ʃlɛçt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson2-12",
+              "text": "Wasser",
+              "translation": "Su",
+              "phonetic": "/ˈvasɐ/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-1-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "de-A1-mod1-lesson3-1",
+              "text": "Schlecht",
+              "translation": "Kötü",
+              "phonetic": "/ʃlɛçt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson3-2",
+              "text": "Wasser",
+              "translation": "Su",
+              "phonetic": "/ˈvasɐ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson3-3",
+              "text": "Essen",
+              "translation": "Yemek",
+              "phonetic": "/ˈɛsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson3-4",
+              "text": "Haus",
+              "translation": "Ev",
+              "phonetic": "/haʊ̯s/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson3-5",
+              "text": "Arbeit",
+              "translation": "İş",
+              "phonetic": "/ˈaʁbaɪ̯t/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson3-6",
+              "text": "Danke",
+              "translation": "Teşekkürler",
+              "phonetic": "/ˈdankə/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod1-lesson3-7",
+              "text": "Mir geht es gut",
+              "translation": "İyiyim",
+              "phonetic": "/miːɐ̯ ɡeːt ɛs ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson3-8",
+              "text": "Was ist das",
+              "translation": "Bu ne",
+              "phonetic": "/vas ɪst das/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson3-9",
+              "text": "Wieviel",
+              "translation": "Kaç para",
+              "phonetic": "/ˈviːfiːl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson3-10",
+              "text": "Wo",
+              "translation": "Nerede",
+              "phonetic": "/voː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson3-11",
+              "text": "Ja",
+              "translation": "Evet",
+              "phonetic": "/jaː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson3-12",
+              "text": "Nein",
+              "translation": "Hayır",
+              "phonetic": "/naɪ̯n/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-1-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "de-A1-mod1-lesson4-1",
+              "text": "Ja",
+              "translation": "Evet",
+              "phonetic": "/jaː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson4-2",
+              "text": "Nein",
+              "translation": "Hayır",
+              "phonetic": "/naɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson4-3",
+              "text": "Bitte",
+              "translation": "Lütfen",
+              "phonetic": "/ˈbɪtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson4-4",
+              "text": "Gut",
+              "translation": "İyi",
+              "phonetic": "/ɡuːt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod1-lesson4-5",
+              "text": "Schlecht",
+              "translation": "Kötü",
+              "phonetic": "/ʃlɛçt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson4-6",
+              "text": "Wasser",
+              "translation": "Su",
+              "phonetic": "/ˈvasɐ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson4-7",
+              "text": "Essen",
+              "translation": "Yemek",
+              "phonetic": "/ˈɛsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson4-8",
+              "text": "Haus",
+              "translation": "Ev",
+              "phonetic": "/haʊ̯s/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson4-9",
+              "text": "Arbeit",
+              "translation": "İş",
+              "phonetic": "/ˈaʁbaɪ̯t/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson4-10",
+              "text": "Danke",
+              "translation": "Teşekkürler",
+              "phonetic": "/ˈdankə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson4-11",
+              "text": "Mir geht es gut",
+              "translation": "İyiyim",
+              "phonetic": "/miːɐ̯ ɡeːt ɛs ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod1-lesson4-12",
+              "text": "Was ist das",
+              "translation": "Bu ne",
+              "phonetic": "/vas ɪst das/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-2",
+      "title": "Module 2",
+      "description": "Module 2 for curriculum",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "ders-2-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "de-A1-mod2-lesson1-1",
+              "text": "Ja",
+              "translation": "Evet",
+              "phonetic": "/jaː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson1-2",
+              "text": "Nein",
+              "translation": "Hayır",
+              "phonetic": "/naɪ̯n/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod2-lesson1-3",
+              "text": "Bitte",
+              "translation": "Lütfen",
+              "phonetic": "/ˈbɪtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson1-4",
+              "text": "Gut",
+              "translation": "İyi",
+              "phonetic": "/ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson1-5",
+              "text": "Schlecht",
+              "translation": "Kötü",
+              "phonetic": "/ʃlɛçt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson1-6",
+              "text": "Wasser",
+              "translation": "Su",
+              "phonetic": "/ˈvasɐ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson1-7",
+              "text": "Essen",
+              "translation": "Yemek",
+              "phonetic": "/ˈɛsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson1-8",
+              "text": "Haus",
+              "translation": "Ev",
+              "phonetic": "/haʊ̯s/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson1-9",
+              "text": "Arbeit",
+              "translation": "İş",
+              "phonetic": "/ˈaʁbaɪ̯t/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson1-10",
+              "text": "Danke",
+              "translation": "Teşekkürler",
+              "phonetic": "/ˈdankə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson1-11",
+              "text": "Mir geht es gut",
+              "translation": "İyiyim",
+              "phonetic": "/miːɐ̯ ɡeːt ɛs ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson1-12",
+              "text": "Was ist das",
+              "translation": "Bu ne",
+              "phonetic": "/vas ɪst das/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-2-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "de-A1-mod2-lesson2-1",
+              "text": "Mir geht es gut",
+              "translation": "İyiyim",
+              "phonetic": "/miːɐ̯ ɡeːt ɛs ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson2-2",
+              "text": "Was ist das",
+              "translation": "Bu ne",
+              "phonetic": "/vas ɪst das/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson2-3",
+              "text": "Wieviel",
+              "translation": "Kaç para",
+              "phonetic": "/ˈviːfiːl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson2-4",
+              "text": "Wo",
+              "translation": "Nerede",
+              "phonetic": "/voː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson2-5",
+              "text": "Ja",
+              "translation": "Evet",
+              "phonetic": "/jaː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson2-6",
+              "text": "Nein",
+              "translation": "Hayır",
+              "phonetic": "/naɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson2-7",
+              "text": "Bitte",
+              "translation": "Lütfen",
+              "phonetic": "/ˈbɪtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson2-8",
+              "text": "Gut",
+              "translation": "İyi",
+              "phonetic": "/ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson2-9",
+              "text": "Schlecht",
+              "translation": "Kötü",
+              "phonetic": "/ʃlɛçt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson2-10",
+              "text": "Wasser",
+              "translation": "Su",
+              "phonetic": "/ˈvasɐ/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod2-lesson2-11",
+              "text": "Essen",
+              "translation": "Yemek",
+              "phonetic": "/ˈɛsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson2-12",
+              "text": "Haus",
+              "translation": "Ev",
+              "phonetic": "/haʊ̯s/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-2-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "de-A1-mod2-lesson3-1",
+              "text": "Essen",
+              "translation": "Yemek",
+              "phonetic": "/ˈɛsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson3-2",
+              "text": "Haus",
+              "translation": "Ev",
+              "phonetic": "/haʊ̯s/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson3-3",
+              "text": "Arbeit",
+              "translation": "İş",
+              "phonetic": "/ˈaʁbaɪ̯t/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson3-4",
+              "text": "Danke",
+              "translation": "Teşekkürler",
+              "phonetic": "/ˈdankə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson3-5",
+              "text": "Mir geht es gut",
+              "translation": "İyiyim",
+              "phonetic": "/miːɐ̯ ɡeːt ɛs ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson3-6",
+              "text": "Was ist das",
+              "translation": "Bu ne",
+              "phonetic": "/vas ɪst das/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson3-7",
+              "text": "Wieviel",
+              "translation": "Kaç para",
+              "phonetic": "/ˈviːfiːl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson3-8",
+              "text": "Wo",
+              "translation": "Nerede",
+              "phonetic": "/voː/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod2-lesson3-9",
+              "text": "Ja",
+              "translation": "Evet",
+              "phonetic": "/jaː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson3-10",
+              "text": "Nein",
+              "translation": "Hayır",
+              "phonetic": "/naɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson3-11",
+              "text": "Bitte",
+              "translation": "Lütfen",
+              "phonetic": "/ˈbɪtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson3-12",
+              "text": "Gut",
+              "translation": "İyi",
+              "phonetic": "/ɡuːt/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-2-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "de-A1-mod2-lesson4-1",
+              "text": "Bitte",
+              "translation": "Lütfen",
+              "phonetic": "/ˈbɪtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson4-2",
+              "text": "Gut",
+              "translation": "İyi",
+              "phonetic": "/ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson4-3",
+              "text": "Schlecht",
+              "translation": "Kötü",
+              "phonetic": "/ʃlɛçt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson4-4",
+              "text": "Wasser",
+              "translation": "Su",
+              "phonetic": "/ˈvasɐ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson4-5",
+              "text": "Essen",
+              "translation": "Yemek",
+              "phonetic": "/ˈɛsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson4-6",
+              "text": "Haus",
+              "translation": "Ev",
+              "phonetic": "/haʊ̯s/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod2-lesson4-7",
+              "text": "Arbeit",
+              "translation": "İş",
+              "phonetic": "/ˈaʁbaɪ̯t/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson4-8",
+              "text": "Danke",
+              "translation": "Teşekkürler",
+              "phonetic": "/ˈdankə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson4-9",
+              "text": "Mir geht es gut",
+              "translation": "İyiyim",
+              "phonetic": "/miːɐ̯ ɡeːt ɛs ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson4-10",
+              "text": "Was ist das",
+              "translation": "Bu ne",
+              "phonetic": "/vas ɪst das/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson4-11",
+              "text": "Wieviel",
+              "translation": "Kaç para",
+              "phonetic": "/ˈviːfiːl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod2-lesson4-12",
+              "text": "Wo",
+              "translation": "Nerede",
+              "phonetic": "/voː/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-3",
+      "title": "Module 3",
+      "description": "Module 3 for curriculum",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "ders-3-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "de-A1-mod3-lesson1-1",
+              "text": "Bitte",
+              "translation": "Lütfen",
+              "phonetic": "/ˈbɪtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson1-2",
+              "text": "Gut",
+              "translation": "İyi",
+              "phonetic": "/ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson1-3",
+              "text": "Schlecht",
+              "translation": "Kötü",
+              "phonetic": "/ʃlɛçt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson1-4",
+              "text": "Wasser",
+              "translation": "Su",
+              "phonetic": "/ˈvasɐ/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod3-lesson1-5",
+              "text": "Essen",
+              "translation": "Yemek",
+              "phonetic": "/ˈɛsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson1-6",
+              "text": "Haus",
+              "translation": "Ev",
+              "phonetic": "/haʊ̯s/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson1-7",
+              "text": "Arbeit",
+              "translation": "İş",
+              "phonetic": "/ˈaʁbaɪ̯t/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson1-8",
+              "text": "Danke",
+              "translation": "Teşekkürler",
+              "phonetic": "/ˈdankə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson1-9",
+              "text": "Mir geht es gut",
+              "translation": "İyiyim",
+              "phonetic": "/miːɐ̯ ɡeːt ɛs ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson1-10",
+              "text": "Was ist das",
+              "translation": "Bu ne",
+              "phonetic": "/vas ɪst das/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson1-11",
+              "text": "Wieviel",
+              "translation": "Kaç para",
+              "phonetic": "/ˈviːfiːl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson1-12",
+              "text": "Wo",
+              "translation": "Nerede",
+              "phonetic": "/voː/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-3-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "de-A1-mod3-lesson2-1",
+              "text": "Wieviel",
+              "translation": "Kaç para",
+              "phonetic": "/ˈviːfiːl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson2-2",
+              "text": "Wo",
+              "translation": "Nerede",
+              "phonetic": "/voː/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod3-lesson2-3",
+              "text": "Ja",
+              "translation": "Evet",
+              "phonetic": "/jaː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson2-4",
+              "text": "Nein",
+              "translation": "Hayır",
+              "phonetic": "/naɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson2-5",
+              "text": "Bitte",
+              "translation": "Lütfen",
+              "phonetic": "/ˈbɪtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson2-6",
+              "text": "Gut",
+              "translation": "İyi",
+              "phonetic": "/ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson2-7",
+              "text": "Schlecht",
+              "translation": "Kötü",
+              "phonetic": "/ʃlɛçt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson2-8",
+              "text": "Wasser",
+              "translation": "Su",
+              "phonetic": "/ˈvasɐ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson2-9",
+              "text": "Essen",
+              "translation": "Yemek",
+              "phonetic": "/ˈɛsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson2-10",
+              "text": "Haus",
+              "translation": "Ev",
+              "phonetic": "/haʊ̯s/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson2-11",
+              "text": "Arbeit",
+              "translation": "İş",
+              "phonetic": "/ˈaʁbaɪ̯t/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson2-12",
+              "text": "Danke",
+              "translation": "Teşekkürler",
+              "phonetic": "/ˈdankə/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-3-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "de-A1-mod3-lesson3-1",
+              "text": "Arbeit",
+              "translation": "İş",
+              "phonetic": "/ˈaʁbaɪ̯t/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson3-2",
+              "text": "Danke",
+              "translation": "Teşekkürler",
+              "phonetic": "/ˈdankə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson3-3",
+              "text": "Mir geht es gut",
+              "translation": "İyiyim",
+              "phonetic": "/miːɐ̯ ɡeːt ɛs ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson3-4",
+              "text": "Was ist das",
+              "translation": "Bu ne",
+              "phonetic": "/vas ɪst das/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson3-5",
+              "text": "Wieviel",
+              "translation": "Kaç para",
+              "phonetic": "/ˈviːfiːl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson3-6",
+              "text": "Wo",
+              "translation": "Nerede",
+              "phonetic": "/voː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson3-7",
+              "text": "Ja",
+              "translation": "Evet",
+              "phonetic": "/jaː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson3-8",
+              "text": "Nein",
+              "translation": "Hayır",
+              "phonetic": "/naɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson3-9",
+              "text": "Bitte",
+              "translation": "Lütfen",
+              "phonetic": "/ˈbɪtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson3-10",
+              "text": "Gut",
+              "translation": "İyi",
+              "phonetic": "/ɡuːt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod3-lesson3-11",
+              "text": "Schlecht",
+              "translation": "Kötü",
+              "phonetic": "/ʃlɛçt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson3-12",
+              "text": "Wasser",
+              "translation": "Su",
+              "phonetic": "/ˈvasɐ/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-3-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "de-A1-mod3-lesson4-1",
+              "text": "Schlecht",
+              "translation": "Kötü",
+              "phonetic": "/ʃlɛçt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson4-2",
+              "text": "Wasser",
+              "translation": "Su",
+              "phonetic": "/ˈvasɐ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson4-3",
+              "text": "Essen",
+              "translation": "Yemek",
+              "phonetic": "/ˈɛsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson4-4",
+              "text": "Haus",
+              "translation": "Ev",
+              "phonetic": "/haʊ̯s/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson4-5",
+              "text": "Arbeit",
+              "translation": "İş",
+              "phonetic": "/ˈaʁbaɪ̯t/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson4-6",
+              "text": "Danke",
+              "translation": "Teşekkürler",
+              "phonetic": "/ˈdankə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson4-7",
+              "text": "Mir geht es gut",
+              "translation": "İyiyim",
+              "phonetic": "/miːɐ̯ ɡeːt ɛs ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson4-8",
+              "text": "Was ist das",
+              "translation": "Bu ne",
+              "phonetic": "/vas ɪst das/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod3-lesson4-9",
+              "text": "Wieviel",
+              "translation": "Kaç para",
+              "phonetic": "/ˈviːfiːl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson4-10",
+              "text": "Wo",
+              "translation": "Nerede",
+              "phonetic": "/voː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson4-11",
+              "text": "Ja",
+              "translation": "Evet",
+              "phonetic": "/jaː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod3-lesson4-12",
+              "text": "Nein",
+              "translation": "Hayır",
+              "phonetic": "/naɪ̯n/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-4",
+      "title": "Module 4",
+      "description": "Module 4 for curriculum",
+      "order": 4,
+      "lessons": [
+        {
+          "id": "ders-4-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "de-A1-mod4-lesson1-1",
+              "text": "Schlecht",
+              "translation": "Kötü",
+              "phonetic": "/ʃlɛçt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson1-2",
+              "text": "Wasser",
+              "translation": "Su",
+              "phonetic": "/ˈvasɐ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson1-3",
+              "text": "Essen",
+              "translation": "Yemek",
+              "phonetic": "/ˈɛsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson1-4",
+              "text": "Haus",
+              "translation": "Ev",
+              "phonetic": "/haʊ̯s/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson1-5",
+              "text": "Arbeit",
+              "translation": "İş",
+              "phonetic": "/ˈaʁbaɪ̯t/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson1-6",
+              "text": "Danke",
+              "translation": "Teşekkürler",
+              "phonetic": "/ˈdankə/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod4-lesson1-7",
+              "text": "Mir geht es gut",
+              "translation": "İyiyim",
+              "phonetic": "/miːɐ̯ ɡeːt ɛs ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson1-8",
+              "text": "Was ist das",
+              "translation": "Bu ne",
+              "phonetic": "/vas ɪst das/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson1-9",
+              "text": "Wieviel",
+              "translation": "Kaç para",
+              "phonetic": "/ˈviːfiːl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson1-10",
+              "text": "Wo",
+              "translation": "Nerede",
+              "phonetic": "/voː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson1-11",
+              "text": "Ja",
+              "translation": "Evet",
+              "phonetic": "/jaː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson1-12",
+              "text": "Nein",
+              "translation": "Hayır",
+              "phonetic": "/naɪ̯n/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-4-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "de-A1-mod4-lesson2-1",
+              "text": "Ja",
+              "translation": "Evet",
+              "phonetic": "/jaː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson2-2",
+              "text": "Nein",
+              "translation": "Hayır",
+              "phonetic": "/naɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson2-3",
+              "text": "Bitte",
+              "translation": "Lütfen",
+              "phonetic": "/ˈbɪtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson2-4",
+              "text": "Gut",
+              "translation": "İyi",
+              "phonetic": "/ɡuːt/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod4-lesson2-5",
+              "text": "Schlecht",
+              "translation": "Kötü",
+              "phonetic": "/ʃlɛçt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson2-6",
+              "text": "Wasser",
+              "translation": "Su",
+              "phonetic": "/ˈvasɐ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson2-7",
+              "text": "Essen",
+              "translation": "Yemek",
+              "phonetic": "/ˈɛsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson2-8",
+              "text": "Haus",
+              "translation": "Ev",
+              "phonetic": "/haʊ̯s/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson2-9",
+              "text": "Arbeit",
+              "translation": "İş",
+              "phonetic": "/ˈaʁbaɪ̯t/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson2-10",
+              "text": "Danke",
+              "translation": "Teşekkürler",
+              "phonetic": "/ˈdankə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson2-11",
+              "text": "Mir geht es gut",
+              "translation": "İyiyim",
+              "phonetic": "/miːɐ̯ ɡeːt ɛs ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson2-12",
+              "text": "Was ist das",
+              "translation": "Bu ne",
+              "phonetic": "/vas ɪst das/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-4-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "de-A1-mod4-lesson3-1",
+              "text": "Mir geht es gut",
+              "translation": "İyiyim",
+              "phonetic": "/miːɐ̯ ɡeːt ɛs ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson3-2",
+              "text": "Was ist das",
+              "translation": "Bu ne",
+              "phonetic": "/vas ɪst das/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod4-lesson3-3",
+              "text": "Wieviel",
+              "translation": "Kaç para",
+              "phonetic": "/ˈviːfiːl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson3-4",
+              "text": "Wo",
+              "translation": "Nerede",
+              "phonetic": "/voː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson3-5",
+              "text": "Ja",
+              "translation": "Evet",
+              "phonetic": "/jaː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson3-6",
+              "text": "Nein",
+              "translation": "Hayır",
+              "phonetic": "/naɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson3-7",
+              "text": "Bitte",
+              "translation": "Lütfen",
+              "phonetic": "/ˈbɪtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson3-8",
+              "text": "Gut",
+              "translation": "İyi",
+              "phonetic": "/ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson3-9",
+              "text": "Schlecht",
+              "translation": "Kötü",
+              "phonetic": "/ʃlɛçt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson3-10",
+              "text": "Wasser",
+              "translation": "Su",
+              "phonetic": "/ˈvasɐ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson3-11",
+              "text": "Essen",
+              "translation": "Yemek",
+              "phonetic": "/ˈɛsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson3-12",
+              "text": "Haus",
+              "translation": "Ev",
+              "phonetic": "/haʊ̯s/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-4-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "de-A1-mod4-lesson4-1",
+              "text": "Essen",
+              "translation": "Yemek",
+              "phonetic": "/ˈɛsn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson4-2",
+              "text": "Haus",
+              "translation": "Ev",
+              "phonetic": "/haʊ̯s/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson4-3",
+              "text": "Arbeit",
+              "translation": "İş",
+              "phonetic": "/ˈaʁbaɪ̯t/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson4-4",
+              "text": "Danke",
+              "translation": "Teşekkürler",
+              "phonetic": "/ˈdankə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson4-5",
+              "text": "Mir geht es gut",
+              "translation": "İyiyim",
+              "phonetic": "/miːɐ̯ ɡeːt ɛs ɡuːt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson4-6",
+              "text": "Was ist das",
+              "translation": "Bu ne",
+              "phonetic": "/vas ɪst das/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson4-7",
+              "text": "Wieviel",
+              "translation": "Kaç para",
+              "phonetic": "/ˈviːfiːl/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson4-8",
+              "text": "Wo",
+              "translation": "Nerede",
+              "phonetic": "/voː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson4-9",
+              "text": "Ja",
+              "translation": "Evet",
+              "phonetic": "/jaː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson4-10",
+              "text": "Nein",
+              "translation": "Hayır",
+              "phonetic": "/naɪ̯n/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "de-A1-mod4-lesson4-11",
+              "text": "Bitte",
+              "translation": "Lütfen",
+              "phonetic": "/ˈbɪtə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-A1-mod4-lesson4-12",
+              "text": "Gut",
+              "translation": "İyi",
+              "phonetic": "/ɡuːt/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

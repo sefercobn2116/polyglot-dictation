@@ -1,0 +1,1705 @@
+{
+  "language": "ja",
+  "level": "A2",
+  "name": "Nihongo A2 - Chuukyuu",
+  "description": "Kako/mirai, setsumei, 1000+ go",
+  "estimatedHours": 12,
+  "modules": [
+    {
+      "id": "modul-1",
+      "title": "Module 1",
+      "description": "Module 1 for curriculum",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "ders-1-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-A2-mod1-lesson1-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod1-lesson1-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod1-lesson1-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod1-lesson1-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod1-lesson1-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod1-lesson1-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod1-lesson1-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod1-lesson1-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod1-lesson1-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod1-lesson1-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod1-lesson1-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod1-lesson1-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-A2-mod1-lesson2-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod1-lesson2-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod1-lesson2-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod1-lesson2-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod1-lesson2-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod1-lesson2-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod1-lesson2-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod1-lesson2-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod1-lesson2-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod1-lesson2-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod1-lesson2-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod1-lesson2-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-A2-mod1-lesson3-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod1-lesson3-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod1-lesson3-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod1-lesson3-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod1-lesson3-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod1-lesson3-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": true,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod1-lesson3-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod1-lesson3-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod1-lesson3-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod1-lesson3-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod1-lesson3-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod1-lesson3-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-A2-mod1-lesson4-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod1-lesson4-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod1-lesson4-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod1-lesson4-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": true,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod1-lesson4-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod1-lesson4-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod1-lesson4-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod1-lesson4-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod1-lesson4-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod1-lesson4-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod1-lesson4-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod1-lesson4-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-2",
+      "title": "Module 2",
+      "description": "Module 2 for curriculum",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "ders-2-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-A2-mod2-lesson1-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod2-lesson1-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": true,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod2-lesson1-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod2-lesson1-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod2-lesson1-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod2-lesson1-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod2-lesson1-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod2-lesson1-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod2-lesson1-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod2-lesson1-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod2-lesson1-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod2-lesson1-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": true,
+              "romaji": "shikashi"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-A2-mod2-lesson2-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod2-lesson2-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod2-lesson2-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod2-lesson2-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod2-lesson2-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod2-lesson2-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod2-lesson2-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod2-lesson2-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod2-lesson2-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod2-lesson2-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod2-lesson2-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod2-lesson2-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-A2-mod2-lesson3-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod2-lesson3-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod2-lesson3-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod2-lesson3-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod2-lesson3-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod2-lesson3-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod2-lesson3-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod2-lesson3-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod2-lesson3-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod2-lesson3-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod2-lesson3-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod2-lesson3-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-A2-mod2-lesson4-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod2-lesson4-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod2-lesson4-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod2-lesson4-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod2-lesson4-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod2-lesson4-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": true,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod2-lesson4-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod2-lesson4-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod2-lesson4-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod2-lesson4-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod2-lesson4-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod2-lesson4-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-3",
+      "title": "Module 3",
+      "description": "Module 3 for curriculum",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "ders-3-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-A2-mod3-lesson1-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod3-lesson1-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod3-lesson1-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod3-lesson1-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": true,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod3-lesson1-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod3-lesson1-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod3-lesson1-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod3-lesson1-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod3-lesson1-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod3-lesson1-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod3-lesson1-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod3-lesson1-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-A2-mod3-lesson2-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod3-lesson2-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": true,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod3-lesson2-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod3-lesson2-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod3-lesson2-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod3-lesson2-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod3-lesson2-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod3-lesson2-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod3-lesson2-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod3-lesson2-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod3-lesson2-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod3-lesson2-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": true,
+              "romaji": "shikashi"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-A2-mod3-lesson3-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod3-lesson3-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod3-lesson3-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod3-lesson3-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod3-lesson3-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod3-lesson3-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod3-lesson3-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod3-lesson3-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod3-lesson3-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod3-lesson3-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod3-lesson3-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod3-lesson3-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-A2-mod3-lesson4-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod3-lesson4-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod3-lesson4-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod3-lesson4-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod3-lesson4-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod3-lesson4-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod3-lesson4-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod3-lesson4-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod3-lesson4-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod3-lesson4-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod3-lesson4-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod3-lesson4-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-4",
+      "title": "Module 4",
+      "description": "Module 4 for curriculum",
+      "order": 4,
+      "lessons": [
+        {
+          "id": "ders-4-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-A2-mod4-lesson1-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod4-lesson1-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod4-lesson1-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod4-lesson1-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod4-lesson1-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod4-lesson1-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": true,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod4-lesson1-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod4-lesson1-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod4-lesson1-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod4-lesson1-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod4-lesson1-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod4-lesson1-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-A2-mod4-lesson2-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod4-lesson2-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod4-lesson2-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod4-lesson2-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": true,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod4-lesson2-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod4-lesson2-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod4-lesson2-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod4-lesson2-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod4-lesson2-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod4-lesson2-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod4-lesson2-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod4-lesson2-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-A2-mod4-lesson3-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod4-lesson3-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": true,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod4-lesson3-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod4-lesson3-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod4-lesson3-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod4-lesson3-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod4-lesson3-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod4-lesson3-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod4-lesson3-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod4-lesson3-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod4-lesson3-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod4-lesson3-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": true,
+              "romaji": "shikashi"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-A2-mod4-lesson4-1",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod4-lesson4-2",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            },
+            {
+              "id": "ja-A2-mod4-lesson4-3",
+              "text": "今日",
+              "translation": "Bugün",
+              "phonetic": "/kjoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kyou"
+            },
+            {
+              "id": "ja-A2-mod4-lesson4-4",
+              "text": "昨日",
+              "translation": "Dün",
+              "phonetic": "/ki.noː/",
+              "audio_only_checkpoint": false,
+              "romaji": "kinou"
+            },
+            {
+              "id": "ja-A2-mod4-lesson4-5",
+              "text": "明日",
+              "translation": "Yarın",
+              "phonetic": "/a.ɕi.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "ashita"
+            },
+            {
+              "id": "ja-A2-mod4-lesson4-6",
+              "text": "来た",
+              "translation": "Geldi",
+              "phonetic": "/ki.ta/",
+              "audio_only_checkpoint": false,
+              "romaji": "kita"
+            },
+            {
+              "id": "ja-A2-mod4-lesson4-7",
+              "text": "行きます",
+              "translation": "Gidecek",
+              "phonetic": "/i.ki.ma.su/",
+              "audio_only_checkpoint": false,
+              "romaji": "ikimasu"
+            },
+            {
+              "id": "ja-A2-mod4-lesson4-8",
+              "text": "大きい",
+              "translation": "Büyük",
+              "phonetic": "/o.o.ki.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "ookii"
+            },
+            {
+              "id": "ja-A2-mod4-lesson4-9",
+              "text": "小さい",
+              "translation": "Küçük",
+              "phonetic": "/t͡ɕi.sa.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "chiisai"
+            },
+            {
+              "id": "ja-A2-mod4-lesson4-10",
+              "text": "速い",
+              "translation": "Hızlı",
+              "phonetic": "/ha.ja.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "hayai"
+            },
+            {
+              "id": "ja-A2-mod4-lesson4-11",
+              "text": "なぜなら",
+              "translation": "Çünkü",
+              "phonetic": "/na.ze.na.ra/",
+              "audio_only_checkpoint": false,
+              "romaji": "nazenara"
+            },
+            {
+              "id": "ja-A2-mod4-lesson4-12",
+              "text": "しかし",
+              "translation": "Ama",
+              "phonetic": "/ʃi.ka.ɕi/",
+              "audio_only_checkpoint": false,
+              "romaji": "shikashi"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

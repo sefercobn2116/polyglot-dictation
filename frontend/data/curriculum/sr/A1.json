@@ -1,0 +1,1513 @@
+{
+  "language": "sr",
+  "level": "A1",
+  "name": "Srpski A1 - Početnik",
+  "description": "Sadržajni poglavlji, Present Tense, rutini",
+  "estimatedHours": 8,
+  "modules": [
+    {
+      "id": "modul-1",
+      "title": "Module 1",
+      "description": "Module 1 for curriculum",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "ders-1-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "sr-A1-mod1-lesson1-1",
+              "text": "Koliko",
+              "translation": "Kaç para",
+              "phonetic": "/kôliko/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson1-2",
+              "text": "Gde",
+              "translation": "Nerede",
+              "phonetic": "/ɡdê/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson1-3",
+              "text": "Da",
+              "translation": "Evet",
+              "phonetic": "/da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson1-4",
+              "text": "Ne",
+              "translation": "Hayır",
+              "phonetic": "/ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson1-5",
+              "text": "Molim",
+              "translation": "Lütfen",
+              "phonetic": "/môlim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson1-6",
+              "text": "Dobar",
+              "translation": "İyi",
+              "phonetic": "/dôbar/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson1-7",
+              "text": "Loš",
+              "translation": "Kötü",
+              "phonetic": "/lôʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson1-8",
+              "text": "Voda",
+              "translation": "Su",
+              "phonetic": "/vôda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson1-9",
+              "text": "Hrana",
+              "translation": "Yemek",
+              "phonetic": "/hrâna/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson1-10",
+              "text": "Kuća",
+              "translation": "Ev",
+              "phonetic": "/kû.tɕa/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod1-lesson1-11",
+              "text": "Posao",
+              "translation": "İş",
+              "phonetic": "/pôsao/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson1-12",
+              "text": "Hvala",
+              "translation": "Teşekkürler",
+              "phonetic": "/xvála/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-1-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "sr-A1-mod1-lesson2-1",
+              "text": "Posao",
+              "translation": "İş",
+              "phonetic": "/pôsao/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson2-2",
+              "text": "Hvala",
+              "translation": "Teşekkürler",
+              "phonetic": "/xvála/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson2-3",
+              "text": "Dobro sam",
+              "translation": "İyiyim",
+              "phonetic": "/dôbro sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson2-4",
+              "text": "Šta je to",
+              "translation": "Bu ne",
+              "phonetic": "/ʃtâ je tô/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson2-5",
+              "text": "Koliko",
+              "translation": "Kaç para",
+              "phonetic": "/kôliko/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson2-6",
+              "text": "Gde",
+              "translation": "Nerede",
+              "phonetic": "/ɡdê/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson2-7",
+              "text": "Da",
+              "translation": "Evet",
+              "phonetic": "/da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson2-8",
+              "text": "Ne",
+              "translation": "Hayır",
+              "phonetic": "/ne/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod1-lesson2-9",
+              "text": "Molim",
+              "translation": "Lütfen",
+              "phonetic": "/môlim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson2-10",
+              "text": "Dobar",
+              "translation": "İyi",
+              "phonetic": "/dôbar/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson2-11",
+              "text": "Loš",
+              "translation": "Kötü",
+              "phonetic": "/lôʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson2-12",
+              "text": "Voda",
+              "translation": "Su",
+              "phonetic": "/vôda/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-1-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "sr-A1-mod1-lesson3-1",
+              "text": "Loš",
+              "translation": "Kötü",
+              "phonetic": "/lôʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson3-2",
+              "text": "Voda",
+              "translation": "Su",
+              "phonetic": "/vôda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson3-3",
+              "text": "Hrana",
+              "translation": "Yemek",
+              "phonetic": "/hrâna/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson3-4",
+              "text": "Kuća",
+              "translation": "Ev",
+              "phonetic": "/kû.tɕa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson3-5",
+              "text": "Posao",
+              "translation": "İş",
+              "phonetic": "/pôsao/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson3-6",
+              "text": "Hvala",
+              "translation": "Teşekkürler",
+              "phonetic": "/xvála/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod1-lesson3-7",
+              "text": "Dobro sam",
+              "translation": "İyiyim",
+              "phonetic": "/dôbro sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson3-8",
+              "text": "Šta je to",
+              "translation": "Bu ne",
+              "phonetic": "/ʃtâ je tô/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson3-9",
+              "text": "Koliko",
+              "translation": "Kaç para",
+              "phonetic": "/kôliko/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson3-10",
+              "text": "Gde",
+              "translation": "Nerede",
+              "phonetic": "/ɡdê/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson3-11",
+              "text": "Da",
+              "translation": "Evet",
+              "phonetic": "/da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson3-12",
+              "text": "Ne",
+              "translation": "Hayır",
+              "phonetic": "/ne/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-1-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "sr-A1-mod1-lesson4-1",
+              "text": "Da",
+              "translation": "Evet",
+              "phonetic": "/da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson4-2",
+              "text": "Ne",
+              "translation": "Hayır",
+              "phonetic": "/ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson4-3",
+              "text": "Molim",
+              "translation": "Lütfen",
+              "phonetic": "/môlim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson4-4",
+              "text": "Dobar",
+              "translation": "İyi",
+              "phonetic": "/dôbar/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod1-lesson4-5",
+              "text": "Loš",
+              "translation": "Kötü",
+              "phonetic": "/lôʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson4-6",
+              "text": "Voda",
+              "translation": "Su",
+              "phonetic": "/vôda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson4-7",
+              "text": "Hrana",
+              "translation": "Yemek",
+              "phonetic": "/hrâna/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson4-8",
+              "text": "Kuća",
+              "translation": "Ev",
+              "phonetic": "/kû.tɕa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson4-9",
+              "text": "Posao",
+              "translation": "İş",
+              "phonetic": "/pôsao/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson4-10",
+              "text": "Hvala",
+              "translation": "Teşekkürler",
+              "phonetic": "/xvála/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson4-11",
+              "text": "Dobro sam",
+              "translation": "İyiyim",
+              "phonetic": "/dôbro sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod1-lesson4-12",
+              "text": "Šta je to",
+              "translation": "Bu ne",
+              "phonetic": "/ʃtâ je tô/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-2",
+      "title": "Module 2",
+      "description": "Module 2 for curriculum",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "ders-2-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "sr-A1-mod2-lesson1-1",
+              "text": "Da",
+              "translation": "Evet",
+              "phonetic": "/da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson1-2",
+              "text": "Ne",
+              "translation": "Hayır",
+              "phonetic": "/ne/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod2-lesson1-3",
+              "text": "Molim",
+              "translation": "Lütfen",
+              "phonetic": "/môlim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson1-4",
+              "text": "Dobar",
+              "translation": "İyi",
+              "phonetic": "/dôbar/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson1-5",
+              "text": "Loš",
+              "translation": "Kötü",
+              "phonetic": "/lôʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson1-6",
+              "text": "Voda",
+              "translation": "Su",
+              "phonetic": "/vôda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson1-7",
+              "text": "Hrana",
+              "translation": "Yemek",
+              "phonetic": "/hrâna/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson1-8",
+              "text": "Kuća",
+              "translation": "Ev",
+              "phonetic": "/kû.tɕa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson1-9",
+              "text": "Posao",
+              "translation": "İş",
+              "phonetic": "/pôsao/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson1-10",
+              "text": "Hvala",
+              "translation": "Teşekkürler",
+              "phonetic": "/xvála/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson1-11",
+              "text": "Dobro sam",
+              "translation": "İyiyim",
+              "phonetic": "/dôbro sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson1-12",
+              "text": "Šta je to",
+              "translation": "Bu ne",
+              "phonetic": "/ʃtâ je tô/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-2-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "sr-A1-mod2-lesson2-1",
+              "text": "Dobro sam",
+              "translation": "İyiyim",
+              "phonetic": "/dôbro sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson2-2",
+              "text": "Šta je to",
+              "translation": "Bu ne",
+              "phonetic": "/ʃtâ je tô/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson2-3",
+              "text": "Koliko",
+              "translation": "Kaç para",
+              "phonetic": "/kôliko/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson2-4",
+              "text": "Gde",
+              "translation": "Nerede",
+              "phonetic": "/ɡdê/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson2-5",
+              "text": "Da",
+              "translation": "Evet",
+              "phonetic": "/da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson2-6",
+              "text": "Ne",
+              "translation": "Hayır",
+              "phonetic": "/ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson2-7",
+              "text": "Molim",
+              "translation": "Lütfen",
+              "phonetic": "/môlim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson2-8",
+              "text": "Dobar",
+              "translation": "İyi",
+              "phonetic": "/dôbar/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson2-9",
+              "text": "Loš",
+              "translation": "Kötü",
+              "phonetic": "/lôʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson2-10",
+              "text": "Voda",
+              "translation": "Su",
+              "phonetic": "/vôda/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod2-lesson2-11",
+              "text": "Hrana",
+              "translation": "Yemek",
+              "phonetic": "/hrâna/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson2-12",
+              "text": "Kuća",
+              "translation": "Ev",
+              "phonetic": "/kû.tɕa/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-2-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "sr-A1-mod2-lesson3-1",
+              "text": "Hrana",
+              "translation": "Yemek",
+              "phonetic": "/hrâna/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson3-2",
+              "text": "Kuća",
+              "translation": "Ev",
+              "phonetic": "/kû.tɕa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson3-3",
+              "text": "Posao",
+              "translation": "İş",
+              "phonetic": "/pôsao/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson3-4",
+              "text": "Hvala",
+              "translation": "Teşekkürler",
+              "phonetic": "/xvála/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson3-5",
+              "text": "Dobro sam",
+              "translation": "İyiyim",
+              "phonetic": "/dôbro sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson3-6",
+              "text": "Šta je to",
+              "translation": "Bu ne",
+              "phonetic": "/ʃtâ je tô/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson3-7",
+              "text": "Koliko",
+              "translation": "Kaç para",
+              "phonetic": "/kôliko/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson3-8",
+              "text": "Gde",
+              "translation": "Nerede",
+              "phonetic": "/ɡdê/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod2-lesson3-9",
+              "text": "Da",
+              "translation": "Evet",
+              "phonetic": "/da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson3-10",
+              "text": "Ne",
+              "translation": "Hayır",
+              "phonetic": "/ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson3-11",
+              "text": "Molim",
+              "translation": "Lütfen",
+              "phonetic": "/môlim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson3-12",
+              "text": "Dobar",
+              "translation": "İyi",
+              "phonetic": "/dôbar/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-2-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "sr-A1-mod2-lesson4-1",
+              "text": "Molim",
+              "translation": "Lütfen",
+              "phonetic": "/môlim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson4-2",
+              "text": "Dobar",
+              "translation": "İyi",
+              "phonetic": "/dôbar/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson4-3",
+              "text": "Loš",
+              "translation": "Kötü",
+              "phonetic": "/lôʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson4-4",
+              "text": "Voda",
+              "translation": "Su",
+              "phonetic": "/vôda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson4-5",
+              "text": "Hrana",
+              "translation": "Yemek",
+              "phonetic": "/hrâna/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson4-6",
+              "text": "Kuća",
+              "translation": "Ev",
+              "phonetic": "/kû.tɕa/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod2-lesson4-7",
+              "text": "Posao",
+              "translation": "İş",
+              "phonetic": "/pôsao/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson4-8",
+              "text": "Hvala",
+              "translation": "Teşekkürler",
+              "phonetic": "/xvála/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson4-9",
+              "text": "Dobro sam",
+              "translation": "İyiyim",
+              "phonetic": "/dôbro sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson4-10",
+              "text": "Šta je to",
+              "translation": "Bu ne",
+              "phonetic": "/ʃtâ je tô/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson4-11",
+              "text": "Koliko",
+              "translation": "Kaç para",
+              "phonetic": "/kôliko/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod2-lesson4-12",
+              "text": "Gde",
+              "translation": "Nerede",
+              "phonetic": "/ɡdê/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-3",
+      "title": "Module 3",
+      "description": "Module 3 for curriculum",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "ders-3-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "sr-A1-mod3-lesson1-1",
+              "text": "Molim",
+              "translation": "Lütfen",
+              "phonetic": "/môlim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson1-2",
+              "text": "Dobar",
+              "translation": "İyi",
+              "phonetic": "/dôbar/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson1-3",
+              "text": "Loš",
+              "translation": "Kötü",
+              "phonetic": "/lôʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson1-4",
+              "text": "Voda",
+              "translation": "Su",
+              "phonetic": "/vôda/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod3-lesson1-5",
+              "text": "Hrana",
+              "translation": "Yemek",
+              "phonetic": "/hrâna/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson1-6",
+              "text": "Kuća",
+              "translation": "Ev",
+              "phonetic": "/kû.tɕa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson1-7",
+              "text": "Posao",
+              "translation": "İş",
+              "phonetic": "/pôsao/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson1-8",
+              "text": "Hvala",
+              "translation": "Teşekkürler",
+              "phonetic": "/xvála/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson1-9",
+              "text": "Dobro sam",
+              "translation": "İyiyim",
+              "phonetic": "/dôbro sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson1-10",
+              "text": "Šta je to",
+              "translation": "Bu ne",
+              "phonetic": "/ʃtâ je tô/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson1-11",
+              "text": "Koliko",
+              "translation": "Kaç para",
+              "phonetic": "/kôliko/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson1-12",
+              "text": "Gde",
+              "translation": "Nerede",
+              "phonetic": "/ɡdê/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-3-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "sr-A1-mod3-lesson2-1",
+              "text": "Koliko",
+              "translation": "Kaç para",
+              "phonetic": "/kôliko/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson2-2",
+              "text": "Gde",
+              "translation": "Nerede",
+              "phonetic": "/ɡdê/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod3-lesson2-3",
+              "text": "Da",
+              "translation": "Evet",
+              "phonetic": "/da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson2-4",
+              "text": "Ne",
+              "translation": "Hayır",
+              "phonetic": "/ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson2-5",
+              "text": "Molim",
+              "translation": "Lütfen",
+              "phonetic": "/môlim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson2-6",
+              "text": "Dobar",
+              "translation": "İyi",
+              "phonetic": "/dôbar/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson2-7",
+              "text": "Loš",
+              "translation": "Kötü",
+              "phonetic": "/lôʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson2-8",
+              "text": "Voda",
+              "translation": "Su",
+              "phonetic": "/vôda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson2-9",
+              "text": "Hrana",
+              "translation": "Yemek",
+              "phonetic": "/hrâna/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson2-10",
+              "text": "Kuća",
+              "translation": "Ev",
+              "phonetic": "/kû.tɕa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson2-11",
+              "text": "Posao",
+              "translation": "İş",
+              "phonetic": "/pôsao/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson2-12",
+              "text": "Hvala",
+              "translation": "Teşekkürler",
+              "phonetic": "/xvála/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-3-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "sr-A1-mod3-lesson3-1",
+              "text": "Posao",
+              "translation": "İş",
+              "phonetic": "/pôsao/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson3-2",
+              "text": "Hvala",
+              "translation": "Teşekkürler",
+              "phonetic": "/xvála/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson3-3",
+              "text": "Dobro sam",
+              "translation": "İyiyim",
+              "phonetic": "/dôbro sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson3-4",
+              "text": "Šta je to",
+              "translation": "Bu ne",
+              "phonetic": "/ʃtâ je tô/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson3-5",
+              "text": "Koliko",
+              "translation": "Kaç para",
+              "phonetic": "/kôliko/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson3-6",
+              "text": "Gde",
+              "translation": "Nerede",
+              "phonetic": "/ɡdê/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson3-7",
+              "text": "Da",
+              "translation": "Evet",
+              "phonetic": "/da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson3-8",
+              "text": "Ne",
+              "translation": "Hayır",
+              "phonetic": "/ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson3-9",
+              "text": "Molim",
+              "translation": "Lütfen",
+              "phonetic": "/môlim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson3-10",
+              "text": "Dobar",
+              "translation": "İyi",
+              "phonetic": "/dôbar/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod3-lesson3-11",
+              "text": "Loš",
+              "translation": "Kötü",
+              "phonetic": "/lôʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson3-12",
+              "text": "Voda",
+              "translation": "Su",
+              "phonetic": "/vôda/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-3-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "sr-A1-mod3-lesson4-1",
+              "text": "Loš",
+              "translation": "Kötü",
+              "phonetic": "/lôʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson4-2",
+              "text": "Voda",
+              "translation": "Su",
+              "phonetic": "/vôda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson4-3",
+              "text": "Hrana",
+              "translation": "Yemek",
+              "phonetic": "/hrâna/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson4-4",
+              "text": "Kuća",
+              "translation": "Ev",
+              "phonetic": "/kû.tɕa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson4-5",
+              "text": "Posao",
+              "translation": "İş",
+              "phonetic": "/pôsao/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson4-6",
+              "text": "Hvala",
+              "translation": "Teşekkürler",
+              "phonetic": "/xvála/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson4-7",
+              "text": "Dobro sam",
+              "translation": "İyiyim",
+              "phonetic": "/dôbro sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson4-8",
+              "text": "Šta je to",
+              "translation": "Bu ne",
+              "phonetic": "/ʃtâ je tô/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod3-lesson4-9",
+              "text": "Koliko",
+              "translation": "Kaç para",
+              "phonetic": "/kôliko/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson4-10",
+              "text": "Gde",
+              "translation": "Nerede",
+              "phonetic": "/ɡdê/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson4-11",
+              "text": "Da",
+              "translation": "Evet",
+              "phonetic": "/da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod3-lesson4-12",
+              "text": "Ne",
+              "translation": "Hayır",
+              "phonetic": "/ne/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-4",
+      "title": "Module 4",
+      "description": "Module 4 for curriculum",
+      "order": 4,
+      "lessons": [
+        {
+          "id": "ders-4-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "sr-A1-mod4-lesson1-1",
+              "text": "Loš",
+              "translation": "Kötü",
+              "phonetic": "/lôʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson1-2",
+              "text": "Voda",
+              "translation": "Su",
+              "phonetic": "/vôda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson1-3",
+              "text": "Hrana",
+              "translation": "Yemek",
+              "phonetic": "/hrâna/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson1-4",
+              "text": "Kuća",
+              "translation": "Ev",
+              "phonetic": "/kû.tɕa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson1-5",
+              "text": "Posao",
+              "translation": "İş",
+              "phonetic": "/pôsao/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson1-6",
+              "text": "Hvala",
+              "translation": "Teşekkürler",
+              "phonetic": "/xvála/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod4-lesson1-7",
+              "text": "Dobro sam",
+              "translation": "İyiyim",
+              "phonetic": "/dôbro sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson1-8",
+              "text": "Šta je to",
+              "translation": "Bu ne",
+              "phonetic": "/ʃtâ je tô/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson1-9",
+              "text": "Koliko",
+              "translation": "Kaç para",
+              "phonetic": "/kôliko/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson1-10",
+              "text": "Gde",
+              "translation": "Nerede",
+              "phonetic": "/ɡdê/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson1-11",
+              "text": "Da",
+              "translation": "Evet",
+              "phonetic": "/da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson1-12",
+              "text": "Ne",
+              "translation": "Hayır",
+              "phonetic": "/ne/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-4-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "sr-A1-mod4-lesson2-1",
+              "text": "Da",
+              "translation": "Evet",
+              "phonetic": "/da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson2-2",
+              "text": "Ne",
+              "translation": "Hayır",
+              "phonetic": "/ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson2-3",
+              "text": "Molim",
+              "translation": "Lütfen",
+              "phonetic": "/môlim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson2-4",
+              "text": "Dobar",
+              "translation": "İyi",
+              "phonetic": "/dôbar/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod4-lesson2-5",
+              "text": "Loš",
+              "translation": "Kötü",
+              "phonetic": "/lôʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson2-6",
+              "text": "Voda",
+              "translation": "Su",
+              "phonetic": "/vôda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson2-7",
+              "text": "Hrana",
+              "translation": "Yemek",
+              "phonetic": "/hrâna/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson2-8",
+              "text": "Kuća",
+              "translation": "Ev",
+              "phonetic": "/kû.tɕa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson2-9",
+              "text": "Posao",
+              "translation": "İş",
+              "phonetic": "/pôsao/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson2-10",
+              "text": "Hvala",
+              "translation": "Teşekkürler",
+              "phonetic": "/xvála/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson2-11",
+              "text": "Dobro sam",
+              "translation": "İyiyim",
+              "phonetic": "/dôbro sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson2-12",
+              "text": "Šta je to",
+              "translation": "Bu ne",
+              "phonetic": "/ʃtâ je tô/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-4-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "sr-A1-mod4-lesson3-1",
+              "text": "Dobro sam",
+              "translation": "İyiyim",
+              "phonetic": "/dôbro sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson3-2",
+              "text": "Šta je to",
+              "translation": "Bu ne",
+              "phonetic": "/ʃtâ je tô/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod4-lesson3-3",
+              "text": "Koliko",
+              "translation": "Kaç para",
+              "phonetic": "/kôliko/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson3-4",
+              "text": "Gde",
+              "translation": "Nerede",
+              "phonetic": "/ɡdê/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson3-5",
+              "text": "Da",
+              "translation": "Evet",
+              "phonetic": "/da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson3-6",
+              "text": "Ne",
+              "translation": "Hayır",
+              "phonetic": "/ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson3-7",
+              "text": "Molim",
+              "translation": "Lütfen",
+              "phonetic": "/môlim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson3-8",
+              "text": "Dobar",
+              "translation": "İyi",
+              "phonetic": "/dôbar/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson3-9",
+              "text": "Loš",
+              "translation": "Kötü",
+              "phonetic": "/lôʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson3-10",
+              "text": "Voda",
+              "translation": "Su",
+              "phonetic": "/vôda/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson3-11",
+              "text": "Hrana",
+              "translation": "Yemek",
+              "phonetic": "/hrâna/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson3-12",
+              "text": "Kuća",
+              "translation": "Ev",
+              "phonetic": "/kû.tɕa/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-4-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "sr-A1-mod4-lesson4-1",
+              "text": "Hrana",
+              "translation": "Yemek",
+              "phonetic": "/hrâna/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson4-2",
+              "text": "Kuća",
+              "translation": "Ev",
+              "phonetic": "/kû.tɕa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson4-3",
+              "text": "Posao",
+              "translation": "İş",
+              "phonetic": "/pôsao/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson4-4",
+              "text": "Hvala",
+              "translation": "Teşekkürler",
+              "phonetic": "/xvála/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson4-5",
+              "text": "Dobro sam",
+              "translation": "İyiyim",
+              "phonetic": "/dôbro sam/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson4-6",
+              "text": "Šta je to",
+              "translation": "Bu ne",
+              "phonetic": "/ʃtâ je tô/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson4-7",
+              "text": "Koliko",
+              "translation": "Kaç para",
+              "phonetic": "/kôliko/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson4-8",
+              "text": "Gde",
+              "translation": "Nerede",
+              "phonetic": "/ɡdê/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson4-9",
+              "text": "Da",
+              "translation": "Evet",
+              "phonetic": "/da/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson4-10",
+              "text": "Ne",
+              "translation": "Hayır",
+              "phonetic": "/ne/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "sr-A1-mod4-lesson4-11",
+              "text": "Molim",
+              "translation": "Lütfen",
+              "phonetic": "/môlim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "sr-A1-mod4-lesson4-12",
+              "text": "Dobar",
+              "translation": "İyi",
+              "phonetic": "/dôbar/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

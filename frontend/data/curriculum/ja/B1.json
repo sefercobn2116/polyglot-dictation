@@ -1,0 +1,3249 @@
+{
+  "language": "ja",
+  "level": "B1",
+  "name": "Nihongo B1 - Chuujoukyuu",
+  "description": "Gimon-hō, ikenn, narratives, 2000+ go",
+  "estimatedHours": 20,
+  "modules": [
+    {
+      "id": "modul-1",
+      "title": "Module 1",
+      "description": "Module 1 for curriculum",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "ders-1-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-B1-mod1-lesson1-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson1-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson1-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod1-lesson1-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson1-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson1-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson1-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod1-lesson1-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod1-lesson1-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson1-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": true,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod1-lesson1-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson1-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson1-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod1-lesson1-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson1-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-B1-mod1-lesson2-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson2-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson2-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod1-lesson2-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson2-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson2-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson2-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod1-lesson2-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod1-lesson2-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson2-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": false,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod1-lesson2-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson2-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson2-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod1-lesson2-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson2-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-B1-mod1-lesson3-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson3-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson3-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod1-lesson3-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson3-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson3-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson3-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod1-lesson3-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod1-lesson3-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson3-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": true,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod1-lesson3-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson3-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson3-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod1-lesson3-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson3-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-B1-mod1-lesson4-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson4-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson4-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod1-lesson4-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson4-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson4-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson4-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod1-lesson4-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod1-lesson4-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson4-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": false,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod1-lesson4-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson4-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson4-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod1-lesson4-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson4-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "ja-B1-mod1-lesson5-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson5-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson5-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod1-lesson5-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson5-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson5-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson5-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod1-lesson5-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod1-lesson5-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson5-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": true,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod1-lesson5-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson5-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod1-lesson5-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod1-lesson5-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod1-lesson5-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-2",
+      "title": "Module 2",
+      "description": "Module 2 for curriculum",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "ders-2-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-B1-mod2-lesson1-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson1-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson1-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod2-lesson1-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson1-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson1-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson1-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod2-lesson1-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod2-lesson1-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson1-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": false,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod2-lesson1-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson1-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson1-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod2-lesson1-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson1-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-B1-mod2-lesson2-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson2-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson2-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod2-lesson2-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson2-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson2-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson2-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod2-lesson2-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod2-lesson2-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson2-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": true,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod2-lesson2-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson2-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson2-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod2-lesson2-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson2-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-B1-mod2-lesson3-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson3-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson3-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod2-lesson3-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson3-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson3-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson3-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod2-lesson3-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod2-lesson3-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson3-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": false,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod2-lesson3-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson3-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson3-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod2-lesson3-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson3-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-B1-mod2-lesson4-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson4-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson4-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod2-lesson4-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson4-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson4-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson4-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod2-lesson4-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod2-lesson4-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson4-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": true,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod2-lesson4-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson4-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson4-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod2-lesson4-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson4-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "ja-B1-mod2-lesson5-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson5-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson5-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod2-lesson5-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson5-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson5-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson5-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod2-lesson5-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod2-lesson5-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson5-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": false,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod2-lesson5-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson5-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod2-lesson5-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod2-lesson5-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod2-lesson5-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-3",
+      "title": "Module 3",
+      "description": "Module 3 for curriculum",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "ders-3-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-B1-mod3-lesson1-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson1-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson1-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod3-lesson1-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson1-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson1-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson1-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod3-lesson1-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod3-lesson1-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson1-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": true,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod3-lesson1-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson1-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson1-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod3-lesson1-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson1-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-B1-mod3-lesson2-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson2-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson2-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod3-lesson2-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson2-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson2-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson2-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod3-lesson2-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod3-lesson2-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson2-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": false,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod3-lesson2-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson2-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson2-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod3-lesson2-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson2-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-B1-mod3-lesson3-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson3-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson3-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod3-lesson3-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson3-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson3-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson3-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod3-lesson3-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod3-lesson3-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson3-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": true,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod3-lesson3-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson3-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson3-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod3-lesson3-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson3-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-B1-mod3-lesson4-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson4-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson4-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod3-lesson4-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson4-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson4-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson4-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod3-lesson4-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod3-lesson4-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson4-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": false,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod3-lesson4-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson4-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson4-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod3-lesson4-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson4-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "ja-B1-mod3-lesson5-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson5-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson5-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod3-lesson5-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson5-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson5-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson5-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod3-lesson5-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod3-lesson5-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson5-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": true,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod3-lesson5-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson5-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod3-lesson5-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod3-lesson5-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod3-lesson5-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-4",
+      "title": "Module 4",
+      "description": "Module 4 for curriculum",
+      "order": 4,
+      "lessons": [
+        {
+          "id": "ders-4-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-B1-mod4-lesson1-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson1-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson1-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod4-lesson1-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson1-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson1-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson1-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod4-lesson1-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod4-lesson1-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson1-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": false,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod4-lesson1-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson1-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson1-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod4-lesson1-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson1-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-B1-mod4-lesson2-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson2-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson2-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod4-lesson2-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson2-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson2-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson2-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod4-lesson2-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod4-lesson2-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson2-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": true,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod4-lesson2-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson2-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson2-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod4-lesson2-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson2-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-B1-mod4-lesson3-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson3-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson3-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod4-lesson3-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson3-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson3-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson3-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod4-lesson3-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod4-lesson3-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson3-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": false,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod4-lesson3-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson3-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson3-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod4-lesson3-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson3-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-B1-mod4-lesson4-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson4-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson4-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod4-lesson4-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson4-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson4-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson4-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod4-lesson4-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod4-lesson4-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson4-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": true,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod4-lesson4-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson4-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson4-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod4-lesson4-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson4-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "ja-B1-mod4-lesson5-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson5-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson5-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod4-lesson5-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson5-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson5-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson5-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod4-lesson5-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod4-lesson5-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson5-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": false,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod4-lesson5-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson5-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod4-lesson5-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod4-lesson5-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod4-lesson5-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-5",
+      "title": "Module 5",
+      "description": "Module 5 for curriculum",
+      "order": 5,
+      "lessons": [
+        {
+          "id": "ders-5-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-B1-mod5-lesson1-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson1-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson1-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod5-lesson1-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson1-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson1-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson1-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod5-lesson1-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod5-lesson1-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson1-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": true,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod5-lesson1-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson1-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson1-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod5-lesson1-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson1-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-5-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-B1-mod5-lesson2-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson2-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson2-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod5-lesson2-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson2-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson2-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson2-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod5-lesson2-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod5-lesson2-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson2-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": false,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod5-lesson2-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson2-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson2-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod5-lesson2-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson2-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-5-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-B1-mod5-lesson3-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson3-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson3-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod5-lesson3-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson3-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson3-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson3-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod5-lesson3-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod5-lesson3-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson3-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": true,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod5-lesson3-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson3-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson3-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod5-lesson3-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson3-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-5-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-B1-mod5-lesson4-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson4-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson4-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod5-lesson4-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson4-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson4-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson4-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod5-lesson4-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod5-lesson4-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson4-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": false,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod5-lesson4-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson4-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson4-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod5-lesson4-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson4-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": true,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        },
+        {
+          "id": "ders-5-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "ja-B1-mod5-lesson5-1",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson5-2",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson5-3",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod5-lesson5-4",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson5-5",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson5-6",
+              "text": "見る",
+              "translation": "See",
+              "phonetic": "/mi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "miru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson5-7",
+              "text": "思う",
+              "translation": "Think",
+              "phonetic": "/o.mo.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "omou"
+            },
+            {
+              "id": "ja-B1-mod5-lesson5-8",
+              "text": "言う",
+              "translation": "Say",
+              "phonetic": "/i.u/",
+              "audio_only_checkpoint": false,
+              "romaji": "iu"
+            },
+            {
+              "id": "ja-B1-mod5-lesson5-9",
+              "text": "知る",
+              "translation": "Know",
+              "phonetic": "/ɕi.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "shiru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson5-10",
+              "text": "行く",
+              "translation": "Go",
+              "phonetic": "/i.ku/",
+              "audio_only_checkpoint": true,
+              "romaji": "iku"
+            },
+            {
+              "id": "ja-B1-mod5-lesson5-11",
+              "text": "したい",
+              "translation": "Would like",
+              "phonetic": "/ɕi.ta.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "shitai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson5-12",
+              "text": "できる",
+              "translation": "Could",
+              "phonetic": "/de.ki.ɾu/",
+              "audio_only_checkpoint": false,
+              "romaji": "dekiru"
+            },
+            {
+              "id": "ja-B1-mod5-lesson5-13",
+              "text": "すべき",
+              "translation": "Should",
+              "phonetic": "/su.be.ki/",
+              "audio_only_checkpoint": false,
+              "romaji": "subeki"
+            },
+            {
+              "id": "ja-B1-mod5-lesson5-14",
+              "text": "かもしれない",
+              "translation": "Might",
+              "phonetic": "/ka.mo.ʃi.ɾe.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "kamoshirenai"
+            },
+            {
+              "id": "ja-B1-mod5-lesson5-15",
+              "text": "なければならない",
+              "translation": "Must",
+              "phonetic": "/na.ke.ɾe.ba.na.ɾa.na.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "nakerebanaranai"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

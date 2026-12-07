@@ -1,0 +1,3249 @@
+{
+  "language": "ja",
+  "level": "B2",
+  "name": "Nihongo B2 - Jyoukyuu",
+  "description": "Fukutsu na bun-go, chū-tekina tōpikku, 4000+ go",
+  "estimatedHours": 30,
+  "modules": [
+    {
+      "id": "modul-1",
+      "title": "Module 1",
+      "description": "Module 1 for curriculum",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "ders-1-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-B2-mod1-lesson1-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod1-lesson1-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod1-lesson1-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod1-lesson1-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod1-lesson1-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson1-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson1-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson1-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod1-lesson1-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod1-lesson1-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": true,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson1-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod1-lesson1-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod1-lesson1-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod1-lesson1-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod1-lesson1-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-B2-mod1-lesson2-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod1-lesson2-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod1-lesson2-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod1-lesson2-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod1-lesson2-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson2-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson2-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson2-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod1-lesson2-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod1-lesson2-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson2-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod1-lesson2-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod1-lesson2-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod1-lesson2-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod1-lesson2-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-B2-mod1-lesson3-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod1-lesson3-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod1-lesson3-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod1-lesson3-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod1-lesson3-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson3-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson3-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson3-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod1-lesson3-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod1-lesson3-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": true,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson3-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod1-lesson3-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod1-lesson3-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod1-lesson3-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod1-lesson3-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-B2-mod1-lesson4-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod1-lesson4-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod1-lesson4-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod1-lesson4-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod1-lesson4-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson4-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson4-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson4-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod1-lesson4-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod1-lesson4-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson4-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod1-lesson4-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod1-lesson4-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod1-lesson4-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod1-lesson4-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-1-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "ja-B2-mod1-lesson5-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod1-lesson5-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod1-lesson5-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod1-lesson5-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod1-lesson5-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson5-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson5-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson5-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod1-lesson5-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod1-lesson5-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": true,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod1-lesson5-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod1-lesson5-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod1-lesson5-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod1-lesson5-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod1-lesson5-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-2",
+      "title": "Module 2",
+      "description": "Module 2 for curriculum",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "ders-2-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-B2-mod2-lesson1-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod2-lesson1-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod2-lesson1-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod2-lesson1-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod2-lesson1-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson1-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson1-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson1-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod2-lesson1-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod2-lesson1-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson1-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod2-lesson1-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod2-lesson1-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod2-lesson1-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod2-lesson1-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-B2-mod2-lesson2-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod2-lesson2-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod2-lesson2-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod2-lesson2-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod2-lesson2-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson2-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson2-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson2-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod2-lesson2-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod2-lesson2-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": true,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson2-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod2-lesson2-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod2-lesson2-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod2-lesson2-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod2-lesson2-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-B2-mod2-lesson3-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod2-lesson3-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod2-lesson3-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod2-lesson3-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod2-lesson3-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson3-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson3-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson3-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod2-lesson3-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod2-lesson3-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson3-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod2-lesson3-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod2-lesson3-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod2-lesson3-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod2-lesson3-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-B2-mod2-lesson4-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod2-lesson4-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod2-lesson4-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod2-lesson4-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod2-lesson4-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson4-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson4-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson4-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod2-lesson4-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod2-lesson4-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": true,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson4-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod2-lesson4-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod2-lesson4-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod2-lesson4-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod2-lesson4-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-2-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "ja-B2-mod2-lesson5-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod2-lesson5-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod2-lesson5-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod2-lesson5-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod2-lesson5-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson5-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson5-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson5-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod2-lesson5-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod2-lesson5-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod2-lesson5-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod2-lesson5-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod2-lesson5-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod2-lesson5-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod2-lesson5-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-3",
+      "title": "Module 3",
+      "description": "Module 3 for curriculum",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "ders-3-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-B2-mod3-lesson1-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod3-lesson1-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod3-lesson1-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod3-lesson1-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod3-lesson1-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson1-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson1-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson1-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod3-lesson1-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod3-lesson1-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": true,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson1-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod3-lesson1-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod3-lesson1-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod3-lesson1-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod3-lesson1-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-B2-mod3-lesson2-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod3-lesson2-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod3-lesson2-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod3-lesson2-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod3-lesson2-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson2-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson2-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson2-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod3-lesson2-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod3-lesson2-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson2-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod3-lesson2-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod3-lesson2-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod3-lesson2-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod3-lesson2-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-B2-mod3-lesson3-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod3-lesson3-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod3-lesson3-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod3-lesson3-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod3-lesson3-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson3-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson3-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson3-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod3-lesson3-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod3-lesson3-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": true,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson3-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod3-lesson3-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod3-lesson3-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod3-lesson3-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod3-lesson3-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-B2-mod3-lesson4-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod3-lesson4-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod3-lesson4-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod3-lesson4-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod3-lesson4-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson4-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson4-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson4-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod3-lesson4-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod3-lesson4-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson4-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod3-lesson4-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod3-lesson4-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod3-lesson4-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod3-lesson4-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-3-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "ja-B2-mod3-lesson5-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod3-lesson5-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod3-lesson5-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod3-lesson5-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod3-lesson5-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson5-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson5-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson5-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod3-lesson5-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod3-lesson5-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": true,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod3-lesson5-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod3-lesson5-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod3-lesson5-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod3-lesson5-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod3-lesson5-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-4",
+      "title": "Module 4",
+      "description": "Module 4 for curriculum",
+      "order": 4,
+      "lessons": [
+        {
+          "id": "ders-4-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-B2-mod4-lesson1-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod4-lesson1-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod4-lesson1-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod4-lesson1-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod4-lesson1-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson1-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson1-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson1-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod4-lesson1-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod4-lesson1-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson1-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod4-lesson1-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod4-lesson1-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod4-lesson1-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod4-lesson1-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-B2-mod4-lesson2-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod4-lesson2-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod4-lesson2-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod4-lesson2-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod4-lesson2-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson2-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson2-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson2-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod4-lesson2-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod4-lesson2-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": true,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson2-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod4-lesson2-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod4-lesson2-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod4-lesson2-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod4-lesson2-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-B2-mod4-lesson3-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod4-lesson3-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod4-lesson3-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod4-lesson3-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod4-lesson3-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson3-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson3-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson3-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod4-lesson3-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod4-lesson3-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson3-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod4-lesson3-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod4-lesson3-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod4-lesson3-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod4-lesson3-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-B2-mod4-lesson4-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod4-lesson4-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod4-lesson4-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod4-lesson4-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod4-lesson4-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson4-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson4-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson4-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod4-lesson4-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod4-lesson4-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": true,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson4-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod4-lesson4-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod4-lesson4-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod4-lesson4-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod4-lesson4-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-4-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "ja-B2-mod4-lesson5-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod4-lesson5-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod4-lesson5-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod4-lesson5-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod4-lesson5-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson5-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson5-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson5-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod4-lesson5-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod4-lesson5-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod4-lesson5-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod4-lesson5-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod4-lesson5-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod4-lesson5-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod4-lesson5-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-5",
+      "title": "Module 5",
+      "description": "Module 5 for curriculum",
+      "order": 5,
+      "lessons": [
+        {
+          "id": "ders-5-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "ja-B2-mod5-lesson1-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod5-lesson1-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod5-lesson1-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod5-lesson1-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod5-lesson1-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson1-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson1-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson1-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod5-lesson1-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod5-lesson1-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": true,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson1-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod5-lesson1-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod5-lesson1-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod5-lesson1-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod5-lesson1-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-5-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "ja-B2-mod5-lesson2-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod5-lesson2-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod5-lesson2-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod5-lesson2-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod5-lesson2-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson2-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson2-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson2-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod5-lesson2-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod5-lesson2-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson2-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod5-lesson2-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod5-lesson2-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod5-lesson2-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod5-lesson2-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-5-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "ja-B2-mod5-lesson3-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod5-lesson3-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod5-lesson3-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod5-lesson3-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod5-lesson3-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson3-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson3-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson3-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod5-lesson3-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod5-lesson3-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": true,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson3-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod5-lesson3-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod5-lesson3-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod5-lesson3-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod5-lesson3-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-5-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "ja-B2-mod5-lesson4-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod5-lesson4-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod5-lesson4-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod5-lesson4-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod5-lesson4-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson4-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson4-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson4-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod5-lesson4-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod5-lesson4-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson4-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod5-lesson4-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod5-lesson4-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod5-lesson4-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod5-lesson4-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": true,
+              "romaji": "fukanou"
+            }
+          ]
+        },
+        {
+          "id": "ders-5-5",
+          "title": "Lesson 5",
+          "type": "mixed",
+          "order": 5,
+          "items": [
+            {
+              "id": "ja-B2-mod5-lesson5-1",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod5-lesson5-2",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod5-lesson5-3",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod5-lesson5-4",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod5-lesson5-5",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson5-6",
+              "text": "必要",
+              "translation": "Necessary",
+              "phonetic": "/hi.tu.joː/",
+              "audio_only_checkpoint": false,
+              "romaji": "hitsuyou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson5-7",
+              "text": "可能",
+              "translation": "Possible",
+              "phonetic": "/ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "kanou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson5-8",
+              "text": "確実",
+              "translation": "Certain",
+              "phonetic": "/ka.ku.ʑi.ɯ/",
+              "audio_only_checkpoint": false,
+              "romaji": "kakujitsu"
+            },
+            {
+              "id": "ja-B2-mod5-lesson5-9",
+              "text": "通常",
+              "translation": "Usual",
+              "phonetic": "/t͡ɕuː.ʑoː/",
+              "audio_only_checkpoint": false,
+              "romaji": "tsuujo"
+            },
+            {
+              "id": "ja-B2-mod5-lesson5-10",
+              "text": "重要",
+              "translation": "Important",
+              "phonetic": "/dʑuː.joː/",
+              "audio_only_checkpoint": true,
+              "romaji": "juuyou"
+            },
+            {
+              "id": "ja-B2-mod5-lesson5-11",
+              "text": "敬具",
+              "translation": "Sincerely",
+              "phonetic": "/kei.gu/",
+              "audio_only_checkpoint": false,
+              "romaji": "keigu"
+            },
+            {
+              "id": "ja-B2-mod5-lesson5-12",
+              "text": "謝る",
+              "translation": "Apologize",
+              "phonetic": "/a.ya.ma.ru/",
+              "audio_only_checkpoint": false,
+              "romaji": "ayamaru"
+            },
+            {
+              "id": "ja-B2-mod5-lesson5-13",
+              "text": "面白い",
+              "translation": "Interesting",
+              "phonetic": "/o.mo.ʃi.ɾo.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "omoshiroi"
+            },
+            {
+              "id": "ja-B2-mod5-lesson5-14",
+              "text": "難しい",
+              "translation": "Difficult",
+              "phonetic": "/mu.d͡ʑu.ka.ɕi.i/",
+              "audio_only_checkpoint": false,
+              "romaji": "muzukashii"
+            },
+            {
+              "id": "ja-B2-mod5-lesson5-15",
+              "text": "不可能",
+              "translation": "Impossible",
+              "phonetic": "/fu.ka.ɾo.o/",
+              "audio_only_checkpoint": false,
+              "romaji": "fukanou"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

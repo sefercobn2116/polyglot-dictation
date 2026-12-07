@@ -1,0 +1,1513 @@
+{
+  "language": "tr",
+  "level": "A1",
+  "name": "Turkce A1 - Baslangic",
+  "description": "Temel zamanlar, gunluk rutin, basit gorusmeler",
+  "estimatedHours": 8,
+  "modules": [
+    {
+      "id": "modul-1",
+      "title": "Module 1",
+      "description": "Module 1 for curriculum",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "ders-1-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "tr-A1-mod1-lesson1-1",
+              "text": "Kaç para",
+              "translation": "How much",
+              "phonetic": "/katʃ paˈɾa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson1-2",
+              "text": "Nerede",
+              "translation": "Where",
+              "phonetic": "/neɾeˈde/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson1-3",
+              "text": "Evet",
+              "translation": "Yes",
+              "phonetic": "/eˈvet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson1-4",
+              "text": "Hayır",
+              "translation": "No",
+              "phonetic": "/haˈjɯɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson1-5",
+              "text": "Lütfen",
+              "translation": "Please",
+              "phonetic": "/lytˈfen/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson1-6",
+              "text": "İyi",
+              "translation": "Good",
+              "phonetic": "/iji/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson1-7",
+              "text": "Kötü",
+              "translation": "Bad",
+              "phonetic": "/kœty/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson1-8",
+              "text": "Su",
+              "translation": "Water",
+              "phonetic": "/su/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson1-9",
+              "text": "Yemek",
+              "translation": "Food",
+              "phonetic": "/jeˈmek/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson1-10",
+              "text": "Ev",
+              "translation": "Home",
+              "phonetic": "/ev/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod1-lesson1-11",
+              "text": "İş",
+              "translation": "Work",
+              "phonetic": "/iʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson1-12",
+              "text": "Teşekkürler",
+              "translation": "Thank you",
+              "phonetic": "/teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-1-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "tr-A1-mod1-lesson2-1",
+              "text": "İş",
+              "translation": "Work",
+              "phonetic": "/iʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson2-2",
+              "text": "Teşekkürler",
+              "translation": "Thank you",
+              "phonetic": "/teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson2-3",
+              "text": "İyiyim",
+              "translation": "I am fine",
+              "phonetic": "/ijiˈjim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson2-4",
+              "text": "Bu ne",
+              "translation": "What is this",
+              "phonetic": "/bu ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson2-5",
+              "text": "Kaç para",
+              "translation": "How much",
+              "phonetic": "/katʃ paˈɾa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson2-6",
+              "text": "Nerede",
+              "translation": "Where",
+              "phonetic": "/neɾeˈde/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson2-7",
+              "text": "Evet",
+              "translation": "Yes",
+              "phonetic": "/eˈvet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson2-8",
+              "text": "Hayır",
+              "translation": "No",
+              "phonetic": "/haˈjɯɾ/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod1-lesson2-9",
+              "text": "Lütfen",
+              "translation": "Please",
+              "phonetic": "/lytˈfen/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson2-10",
+              "text": "İyi",
+              "translation": "Good",
+              "phonetic": "/iji/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson2-11",
+              "text": "Kötü",
+              "translation": "Bad",
+              "phonetic": "/kœty/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson2-12",
+              "text": "Su",
+              "translation": "Water",
+              "phonetic": "/su/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-1-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "tr-A1-mod1-lesson3-1",
+              "text": "Kötü",
+              "translation": "Bad",
+              "phonetic": "/kœty/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson3-2",
+              "text": "Su",
+              "translation": "Water",
+              "phonetic": "/su/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson3-3",
+              "text": "Yemek",
+              "translation": "Food",
+              "phonetic": "/jeˈmek/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson3-4",
+              "text": "Ev",
+              "translation": "Home",
+              "phonetic": "/ev/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson3-5",
+              "text": "İş",
+              "translation": "Work",
+              "phonetic": "/iʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson3-6",
+              "text": "Teşekkürler",
+              "translation": "Thank you",
+              "phonetic": "/teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod1-lesson3-7",
+              "text": "İyiyim",
+              "translation": "I am fine",
+              "phonetic": "/ijiˈjim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson3-8",
+              "text": "Bu ne",
+              "translation": "What is this",
+              "phonetic": "/bu ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson3-9",
+              "text": "Kaç para",
+              "translation": "How much",
+              "phonetic": "/katʃ paˈɾa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson3-10",
+              "text": "Nerede",
+              "translation": "Where",
+              "phonetic": "/neɾeˈde/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson3-11",
+              "text": "Evet",
+              "translation": "Yes",
+              "phonetic": "/eˈvet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson3-12",
+              "text": "Hayır",
+              "translation": "No",
+              "phonetic": "/haˈjɯɾ/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-1-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "tr-A1-mod1-lesson4-1",
+              "text": "Evet",
+              "translation": "Yes",
+              "phonetic": "/eˈvet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson4-2",
+              "text": "Hayır",
+              "translation": "No",
+              "phonetic": "/haˈjɯɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson4-3",
+              "text": "Lütfen",
+              "translation": "Please",
+              "phonetic": "/lytˈfen/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson4-4",
+              "text": "İyi",
+              "translation": "Good",
+              "phonetic": "/iji/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod1-lesson4-5",
+              "text": "Kötü",
+              "translation": "Bad",
+              "phonetic": "/kœty/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson4-6",
+              "text": "Su",
+              "translation": "Water",
+              "phonetic": "/su/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson4-7",
+              "text": "Yemek",
+              "translation": "Food",
+              "phonetic": "/jeˈmek/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson4-8",
+              "text": "Ev",
+              "translation": "Home",
+              "phonetic": "/ev/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson4-9",
+              "text": "İş",
+              "translation": "Work",
+              "phonetic": "/iʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson4-10",
+              "text": "Teşekkürler",
+              "translation": "Thank you",
+              "phonetic": "/teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson4-11",
+              "text": "İyiyim",
+              "translation": "I am fine",
+              "phonetic": "/ijiˈjim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod1-lesson4-12",
+              "text": "Bu ne",
+              "translation": "What is this",
+              "phonetic": "/bu ne/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-2",
+      "title": "Module 2",
+      "description": "Module 2 for curriculum",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "ders-2-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "tr-A1-mod2-lesson1-1",
+              "text": "Evet",
+              "translation": "Yes",
+              "phonetic": "/eˈvet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson1-2",
+              "text": "Hayır",
+              "translation": "No",
+              "phonetic": "/haˈjɯɾ/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod2-lesson1-3",
+              "text": "Lütfen",
+              "translation": "Please",
+              "phonetic": "/lytˈfen/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson1-4",
+              "text": "İyi",
+              "translation": "Good",
+              "phonetic": "/iji/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson1-5",
+              "text": "Kötü",
+              "translation": "Bad",
+              "phonetic": "/kœty/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson1-6",
+              "text": "Su",
+              "translation": "Water",
+              "phonetic": "/su/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson1-7",
+              "text": "Yemek",
+              "translation": "Food",
+              "phonetic": "/jeˈmek/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson1-8",
+              "text": "Ev",
+              "translation": "Home",
+              "phonetic": "/ev/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson1-9",
+              "text": "İş",
+              "translation": "Work",
+              "phonetic": "/iʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson1-10",
+              "text": "Teşekkürler",
+              "translation": "Thank you",
+              "phonetic": "/teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson1-11",
+              "text": "İyiyim",
+              "translation": "I am fine",
+              "phonetic": "/ijiˈjim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson1-12",
+              "text": "Bu ne",
+              "translation": "What is this",
+              "phonetic": "/bu ne/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-2-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "tr-A1-mod2-lesson2-1",
+              "text": "İyiyim",
+              "translation": "I am fine",
+              "phonetic": "/ijiˈjim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson2-2",
+              "text": "Bu ne",
+              "translation": "What is this",
+              "phonetic": "/bu ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson2-3",
+              "text": "Kaç para",
+              "translation": "How much",
+              "phonetic": "/katʃ paˈɾa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson2-4",
+              "text": "Nerede",
+              "translation": "Where",
+              "phonetic": "/neɾeˈde/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson2-5",
+              "text": "Evet",
+              "translation": "Yes",
+              "phonetic": "/eˈvet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson2-6",
+              "text": "Hayır",
+              "translation": "No",
+              "phonetic": "/haˈjɯɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson2-7",
+              "text": "Lütfen",
+              "translation": "Please",
+              "phonetic": "/lytˈfen/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson2-8",
+              "text": "İyi",
+              "translation": "Good",
+              "phonetic": "/iji/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson2-9",
+              "text": "Kötü",
+              "translation": "Bad",
+              "phonetic": "/kœty/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson2-10",
+              "text": "Su",
+              "translation": "Water",
+              "phonetic": "/su/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod2-lesson2-11",
+              "text": "Yemek",
+              "translation": "Food",
+              "phonetic": "/jeˈmek/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson2-12",
+              "text": "Ev",
+              "translation": "Home",
+              "phonetic": "/ev/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-2-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "tr-A1-mod2-lesson3-1",
+              "text": "Yemek",
+              "translation": "Food",
+              "phonetic": "/jeˈmek/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson3-2",
+              "text": "Ev",
+              "translation": "Home",
+              "phonetic": "/ev/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson3-3",
+              "text": "İş",
+              "translation": "Work",
+              "phonetic": "/iʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson3-4",
+              "text": "Teşekkürler",
+              "translation": "Thank you",
+              "phonetic": "/teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson3-5",
+              "text": "İyiyim",
+              "translation": "I am fine",
+              "phonetic": "/ijiˈjim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson3-6",
+              "text": "Bu ne",
+              "translation": "What is this",
+              "phonetic": "/bu ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson3-7",
+              "text": "Kaç para",
+              "translation": "How much",
+              "phonetic": "/katʃ paˈɾa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson3-8",
+              "text": "Nerede",
+              "translation": "Where",
+              "phonetic": "/neɾeˈde/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod2-lesson3-9",
+              "text": "Evet",
+              "translation": "Yes",
+              "phonetic": "/eˈvet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson3-10",
+              "text": "Hayır",
+              "translation": "No",
+              "phonetic": "/haˈjɯɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson3-11",
+              "text": "Lütfen",
+              "translation": "Please",
+              "phonetic": "/lytˈfen/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson3-12",
+              "text": "İyi",
+              "translation": "Good",
+              "phonetic": "/iji/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-2-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "tr-A1-mod2-lesson4-1",
+              "text": "Lütfen",
+              "translation": "Please",
+              "phonetic": "/lytˈfen/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson4-2",
+              "text": "İyi",
+              "translation": "Good",
+              "phonetic": "/iji/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson4-3",
+              "text": "Kötü",
+              "translation": "Bad",
+              "phonetic": "/kœty/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson4-4",
+              "text": "Su",
+              "translation": "Water",
+              "phonetic": "/su/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson4-5",
+              "text": "Yemek",
+              "translation": "Food",
+              "phonetic": "/jeˈmek/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson4-6",
+              "text": "Ev",
+              "translation": "Home",
+              "phonetic": "/ev/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod2-lesson4-7",
+              "text": "İş",
+              "translation": "Work",
+              "phonetic": "/iʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson4-8",
+              "text": "Teşekkürler",
+              "translation": "Thank you",
+              "phonetic": "/teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson4-9",
+              "text": "İyiyim",
+              "translation": "I am fine",
+              "phonetic": "/ijiˈjim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson4-10",
+              "text": "Bu ne",
+              "translation": "What is this",
+              "phonetic": "/bu ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson4-11",
+              "text": "Kaç para",
+              "translation": "How much",
+              "phonetic": "/katʃ paˈɾa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod2-lesson4-12",
+              "text": "Nerede",
+              "translation": "Where",
+              "phonetic": "/neɾeˈde/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-3",
+      "title": "Module 3",
+      "description": "Module 3 for curriculum",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "ders-3-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "tr-A1-mod3-lesson1-1",
+              "text": "Lütfen",
+              "translation": "Please",
+              "phonetic": "/lytˈfen/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson1-2",
+              "text": "İyi",
+              "translation": "Good",
+              "phonetic": "/iji/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson1-3",
+              "text": "Kötü",
+              "translation": "Bad",
+              "phonetic": "/kœty/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson1-4",
+              "text": "Su",
+              "translation": "Water",
+              "phonetic": "/su/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod3-lesson1-5",
+              "text": "Yemek",
+              "translation": "Food",
+              "phonetic": "/jeˈmek/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson1-6",
+              "text": "Ev",
+              "translation": "Home",
+              "phonetic": "/ev/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson1-7",
+              "text": "İş",
+              "translation": "Work",
+              "phonetic": "/iʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson1-8",
+              "text": "Teşekkürler",
+              "translation": "Thank you",
+              "phonetic": "/teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson1-9",
+              "text": "İyiyim",
+              "translation": "I am fine",
+              "phonetic": "/ijiˈjim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson1-10",
+              "text": "Bu ne",
+              "translation": "What is this",
+              "phonetic": "/bu ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson1-11",
+              "text": "Kaç para",
+              "translation": "How much",
+              "phonetic": "/katʃ paˈɾa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson1-12",
+              "text": "Nerede",
+              "translation": "Where",
+              "phonetic": "/neɾeˈde/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-3-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "tr-A1-mod3-lesson2-1",
+              "text": "Kaç para",
+              "translation": "How much",
+              "phonetic": "/katʃ paˈɾa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson2-2",
+              "text": "Nerede",
+              "translation": "Where",
+              "phonetic": "/neɾeˈde/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod3-lesson2-3",
+              "text": "Evet",
+              "translation": "Yes",
+              "phonetic": "/eˈvet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson2-4",
+              "text": "Hayır",
+              "translation": "No",
+              "phonetic": "/haˈjɯɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson2-5",
+              "text": "Lütfen",
+              "translation": "Please",
+              "phonetic": "/lytˈfen/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson2-6",
+              "text": "İyi",
+              "translation": "Good",
+              "phonetic": "/iji/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson2-7",
+              "text": "Kötü",
+              "translation": "Bad",
+              "phonetic": "/kœty/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson2-8",
+              "text": "Su",
+              "translation": "Water",
+              "phonetic": "/su/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson2-9",
+              "text": "Yemek",
+              "translation": "Food",
+              "phonetic": "/jeˈmek/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson2-10",
+              "text": "Ev",
+              "translation": "Home",
+              "phonetic": "/ev/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson2-11",
+              "text": "İş",
+              "translation": "Work",
+              "phonetic": "/iʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson2-12",
+              "text": "Teşekkürler",
+              "translation": "Thank you",
+              "phonetic": "/teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-3-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "tr-A1-mod3-lesson3-1",
+              "text": "İş",
+              "translation": "Work",
+              "phonetic": "/iʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson3-2",
+              "text": "Teşekkürler",
+              "translation": "Thank you",
+              "phonetic": "/teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson3-3",
+              "text": "İyiyim",
+              "translation": "I am fine",
+              "phonetic": "/ijiˈjim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson3-4",
+              "text": "Bu ne",
+              "translation": "What is this",
+              "phonetic": "/bu ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson3-5",
+              "text": "Kaç para",
+              "translation": "How much",
+              "phonetic": "/katʃ paˈɾa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson3-6",
+              "text": "Nerede",
+              "translation": "Where",
+              "phonetic": "/neɾeˈde/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson3-7",
+              "text": "Evet",
+              "translation": "Yes",
+              "phonetic": "/eˈvet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson3-8",
+              "text": "Hayır",
+              "translation": "No",
+              "phonetic": "/haˈjɯɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson3-9",
+              "text": "Lütfen",
+              "translation": "Please",
+              "phonetic": "/lytˈfen/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson3-10",
+              "text": "İyi",
+              "translation": "Good",
+              "phonetic": "/iji/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod3-lesson3-11",
+              "text": "Kötü",
+              "translation": "Bad",
+              "phonetic": "/kœty/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson3-12",
+              "text": "Su",
+              "translation": "Water",
+              "phonetic": "/su/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-3-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "tr-A1-mod3-lesson4-1",
+              "text": "Kötü",
+              "translation": "Bad",
+              "phonetic": "/kœty/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson4-2",
+              "text": "Su",
+              "translation": "Water",
+              "phonetic": "/su/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson4-3",
+              "text": "Yemek",
+              "translation": "Food",
+              "phonetic": "/jeˈmek/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson4-4",
+              "text": "Ev",
+              "translation": "Home",
+              "phonetic": "/ev/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson4-5",
+              "text": "İş",
+              "translation": "Work",
+              "phonetic": "/iʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson4-6",
+              "text": "Teşekkürler",
+              "translation": "Thank you",
+              "phonetic": "/teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson4-7",
+              "text": "İyiyim",
+              "translation": "I am fine",
+              "phonetic": "/ijiˈjim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson4-8",
+              "text": "Bu ne",
+              "translation": "What is this",
+              "phonetic": "/bu ne/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod3-lesson4-9",
+              "text": "Kaç para",
+              "translation": "How much",
+              "phonetic": "/katʃ paˈɾa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson4-10",
+              "text": "Nerede",
+              "translation": "Where",
+              "phonetic": "/neɾeˈde/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson4-11",
+              "text": "Evet",
+              "translation": "Yes",
+              "phonetic": "/eˈvet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod3-lesson4-12",
+              "text": "Hayır",
+              "translation": "No",
+              "phonetic": "/haˈjɯɾ/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-4",
+      "title": "Module 4",
+      "description": "Module 4 for curriculum",
+      "order": 4,
+      "lessons": [
+        {
+          "id": "ders-4-1",
+          "title": "Lesson 1",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "tr-A1-mod4-lesson1-1",
+              "text": "Kötü",
+              "translation": "Bad",
+              "phonetic": "/kœty/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson1-2",
+              "text": "Su",
+              "translation": "Water",
+              "phonetic": "/su/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson1-3",
+              "text": "Yemek",
+              "translation": "Food",
+              "phonetic": "/jeˈmek/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson1-4",
+              "text": "Ev",
+              "translation": "Home",
+              "phonetic": "/ev/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson1-5",
+              "text": "İş",
+              "translation": "Work",
+              "phonetic": "/iʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson1-6",
+              "text": "Teşekkürler",
+              "translation": "Thank you",
+              "phonetic": "/teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod4-lesson1-7",
+              "text": "İyiyim",
+              "translation": "I am fine",
+              "phonetic": "/ijiˈjim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson1-8",
+              "text": "Bu ne",
+              "translation": "What is this",
+              "phonetic": "/bu ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson1-9",
+              "text": "Kaç para",
+              "translation": "How much",
+              "phonetic": "/katʃ paˈɾa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson1-10",
+              "text": "Nerede",
+              "translation": "Where",
+              "phonetic": "/neɾeˈde/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson1-11",
+              "text": "Evet",
+              "translation": "Yes",
+              "phonetic": "/eˈvet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson1-12",
+              "text": "Hayır",
+              "translation": "No",
+              "phonetic": "/haˈjɯɾ/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-4-2",
+          "title": "Lesson 2",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "tr-A1-mod4-lesson2-1",
+              "text": "Evet",
+              "translation": "Yes",
+              "phonetic": "/eˈvet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson2-2",
+              "text": "Hayır",
+              "translation": "No",
+              "phonetic": "/haˈjɯɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson2-3",
+              "text": "Lütfen",
+              "translation": "Please",
+              "phonetic": "/lytˈfen/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson2-4",
+              "text": "İyi",
+              "translation": "Good",
+              "phonetic": "/iji/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod4-lesson2-5",
+              "text": "Kötü",
+              "translation": "Bad",
+              "phonetic": "/kœty/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson2-6",
+              "text": "Su",
+              "translation": "Water",
+              "phonetic": "/su/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson2-7",
+              "text": "Yemek",
+              "translation": "Food",
+              "phonetic": "/jeˈmek/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson2-8",
+              "text": "Ev",
+              "translation": "Home",
+              "phonetic": "/ev/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson2-9",
+              "text": "İş",
+              "translation": "Work",
+              "phonetic": "/iʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson2-10",
+              "text": "Teşekkürler",
+              "translation": "Thank you",
+              "phonetic": "/teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson2-11",
+              "text": "İyiyim",
+              "translation": "I am fine",
+              "phonetic": "/ijiˈjim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson2-12",
+              "text": "Bu ne",
+              "translation": "What is this",
+              "phonetic": "/bu ne/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        },
+        {
+          "id": "ders-4-3",
+          "title": "Lesson 3",
+          "type": "mixed",
+          "order": 3,
+          "items": [
+            {
+              "id": "tr-A1-mod4-lesson3-1",
+              "text": "İyiyim",
+              "translation": "I am fine",
+              "phonetic": "/ijiˈjim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson3-2",
+              "text": "Bu ne",
+              "translation": "What is this",
+              "phonetic": "/bu ne/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod4-lesson3-3",
+              "text": "Kaç para",
+              "translation": "How much",
+              "phonetic": "/katʃ paˈɾa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson3-4",
+              "text": "Nerede",
+              "translation": "Where",
+              "phonetic": "/neɾeˈde/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson3-5",
+              "text": "Evet",
+              "translation": "Yes",
+              "phonetic": "/eˈvet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson3-6",
+              "text": "Hayır",
+              "translation": "No",
+              "phonetic": "/haˈjɯɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson3-7",
+              "text": "Lütfen",
+              "translation": "Please",
+              "phonetic": "/lytˈfen/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson3-8",
+              "text": "İyi",
+              "translation": "Good",
+              "phonetic": "/iji/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson3-9",
+              "text": "Kötü",
+              "translation": "Bad",
+              "phonetic": "/kœty/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson3-10",
+              "text": "Su",
+              "translation": "Water",
+              "phonetic": "/su/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson3-11",
+              "text": "Yemek",
+              "translation": "Food",
+              "phonetic": "/jeˈmek/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson3-12",
+              "text": "Ev",
+              "translation": "Home",
+              "phonetic": "/ev/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-4-4",
+          "title": "Lesson 4",
+          "type": "mixed",
+          "order": 4,
+          "items": [
+            {
+              "id": "tr-A1-mod4-lesson4-1",
+              "text": "Yemek",
+              "translation": "Food",
+              "phonetic": "/jeˈmek/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson4-2",
+              "text": "Ev",
+              "translation": "Home",
+              "phonetic": "/ev/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson4-3",
+              "text": "İş",
+              "translation": "Work",
+              "phonetic": "/iʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson4-4",
+              "text": "Teşekkürler",
+              "translation": "Thank you",
+              "phonetic": "/teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson4-5",
+              "text": "İyiyim",
+              "translation": "I am fine",
+              "phonetic": "/ijiˈjim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson4-6",
+              "text": "Bu ne",
+              "translation": "What is this",
+              "phonetic": "/bu ne/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson4-7",
+              "text": "Kaç para",
+              "translation": "How much",
+              "phonetic": "/katʃ paˈɾa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson4-8",
+              "text": "Nerede",
+              "translation": "Where",
+              "phonetic": "/neɾeˈde/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson4-9",
+              "text": "Evet",
+              "translation": "Yes",
+              "phonetic": "/eˈvet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson4-10",
+              "text": "Hayır",
+              "translation": "No",
+              "phonetic": "/haˈjɯɾ/",
+              "audio_only_checkpoint": true
+            },
+            {
+              "id": "tr-A1-mod4-lesson4-11",
+              "text": "Lütfen",
+              "translation": "Please",
+              "phonetic": "/lytˈfen/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-A1-mod4-lesson4-12",
+              "text": "İyi",
+              "translation": "Good",
+              "phonetic": "/iji/",
+              "audio_only_checkpoint": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
