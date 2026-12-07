@@ -1,18 +1,27 @@
 const CACHE_NAME = "polyglot-dictation-cache-v5";
-const OFFLINE_URL = "./offline";
+const OFFLINE_URL = "./index.html";
+
+const CACHE_ASSETS = [
+  "./",
+  "./index.html",
+  "./js/app.js",
+  "./css/style.css",
+  "./manifest.json",
+  "./data/languages.json",
+];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll([
-        "./",
-        "./index.html",
-        "./js/app.js",
-        "./css/style.css",
-        "./manifest.json",
-        OFFLINE_URL,
-      ]);
-    }),
+      // Add each asset individually with error handling
+      return Promise.all(
+        CACHE_ASSETS.map((asset) => {
+          return cache.add(asset).catch((err) => {
+            console.warn(`[SW] Failed to cache ${asset}:`, err);
+          });
+        })
+      );
+    })
   );
 });
 
