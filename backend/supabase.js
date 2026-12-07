@@ -1,3 +1,4 @@
+import "dotenv/config";
 /**
  * Supabase Client Configuration
  * Singleton pattern for Supabase client instances

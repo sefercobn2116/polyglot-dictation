@@ -185,10 +185,34 @@ const State = {
 		const indicator = document.getElementById("offline-indicator");
 		const update = () => {
 			indicator.hidden = navigator.onLine;
+			// Also check backend health when coming back online
+			if (navigator.onLine) {
+				this.checkBackendHealth();
+			}
 		};
 		window.addEventListener("online", update);
 		window.addEventListener("offline", update);
 		update();
+	},
+
+	// ============================================
+	// BACKEND HEALTH CHECK
+	// ============================================
+	checkBackendHealth() {
+		const apiBaseUrl = this.settings.apiBaseUrl ||
+			"https://mil-tuning-order-surrey.trycloudflare.com/api";
+		const indicator = document.getElementById("offline-indicator");
+		fetch(`${apiBaseUrl}/health`, { method: "GET", credentials: "omit" })
+			.then((res) => {
+				if (res.ok) {
+					// Backend is healthy - hide offline banner
+					indicator.hidden = true;
+				}
+			})
+			.catch(() => {
+				// Backend unreachable - show offline banner
+				indicator.hidden = false;
+			});
 	},
 
 	// ============================================
