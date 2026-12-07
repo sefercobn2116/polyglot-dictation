@@ -1,4 +1,4 @@
-const CACHE_NAME = "polyglot-dictation-cache-v4";
+const CACHE_NAME = "polyglot-dictation-cache-v5";
 const OFFLINE_URL = "./offline";
 
 self.addEventListener("install", (event) => {
