@@ -55,7 +55,7 @@ export class LanguageSelect {
 	 */
 	async loadLanguages() {
 		try {
-			const res = await fetch("/data/languages.json");
+			const res = await fetch("./data/languages.json");
 			this.languages = await res.json();
 		} catch (e) {
 			console.error("Failed to load languages:", e);

@@ -415,12 +415,12 @@ const State = {
 		// Check which levels are available
 		const availableLevels = new Set();
 		try {
-			await fetch(`/data/curriculum/${this.currentLang}/`);
+			await fetch(`./data/curriculum/${this.currentLang}/`);
 			// Since we can't list directory, check known files
 			for (const level of levels) {
 				try {
 					const check = await fetch(
-						`/data/curriculum/${this.currentLang}/${level.toLowerCase()}.json`,
+						`./data/curriculum/${this.currentLang}/${level.toLowerCase()}.json`,
 						{ method: "HEAD" },
 					);
 					if (check.ok) availableLevels.add(level);
