@@ -22,7 +22,8 @@ const State = {
 		nativeLang: "tr",
 		targetLang: "en",
 		dictationAutoAdvance: true,
-		apiBaseUrl: "", // Custom API base URL (e.g., cloudflared tunnel URL), persisted in localStorage
+		// API base URL - default to backend server, can be overridden via localStorage (e.g., cloudflared tunnel)
+		apiBaseUrl: "https://mil-tuning-order-surrey.trycloudflare.com/api", // Default local backend
 	},
 
 	// Language & Curriculum
