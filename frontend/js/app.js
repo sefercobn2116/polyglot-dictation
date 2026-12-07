@@ -412,23 +412,20 @@ const State = {
 			C2: { name: "C2", desc: "Uzman", icon: "🏆" },
 		};
 
-		// Check which levels are available
+		// Check which levels are available - test first level file (A1) as representative
 		const availableLevels = new Set();
 		try {
-			await fetch(`./data/curriculum/${this.currentLang}/`);
-			// Since we can't list directory, check known files
-			for (const level of levels) {
-				try {
-					const check = await fetch(
-						`./data/curriculum/${this.currentLang}/${level.toLowerCase()}.json`,
-						{ method: "HEAD" },
-					);
-					if (check.ok) availableLevels.add(level);
-				} catch {}
+			const check = await fetch(
+				`./data/curriculum/${this.currentLang}/a1.json`,
+				{ method: "HEAD" },
+			);
+			if (check.ok) {
+				// A1 exists, assume all levels present
+				levels.forEach((l) => availableLevels.add(l));
 			}
 		} catch {}
 
-		// For demo, assume A0 is available
+		// A0 always available
 		availableLevels.add("A0");
 
 		grid.innerHTML = levels
