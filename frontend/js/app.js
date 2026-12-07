@@ -102,7 +102,20 @@ const State = {
 		try {
 			const saved = localStorage.getItem("polyglot-settings");
 			if (saved) {
-				this.settings = { ...this.settings, ...JSON.parse(saved) };
+				const parsed = JSON.parse(saved);
+				// Ignore empty or localhost apiBaseUrl from localStorage, use default
+				const defaultApiUrl = "https://mil-tuning-order-surrey.trycloudflare.com/api";
+				const savedApiUrl = parsed.apiBaseUrl;
+				const isValidApiUrl = savedApiUrl &&
+					savedApiUrl.trim() !== "" &&
+					!savedApiUrl.includes("localhost") &&
+					!savedApiUrl.includes("127.0.0.1");
+
+				this.settings = {
+					...this.settings,
+					...parsed,
+					apiBaseUrl: isValidApiUrl ? savedApiUrl : defaultApiUrl
+				};
 			}
 			const savedLang = localStorage.getItem("polyglot-current-lang");
 			if (savedLang) this.currentLang = savedLang;
@@ -246,6 +259,19 @@ const State = {
 	// LANGUAGE & CURRICULUM LOADING
 	// ============================================
 	async loadLanguages() {
+		// Try API first, fallback to local
+		try {
+			const apiRes = await fetch(`${this.settings.apiBaseUrl}/languages`, { credentials: "omit" });
+			if (apiRes.ok) {
+				const data = await apiRes.json();
+				this.languages = data.languages || data;
+				this.renderLanguageSelector();
+				return;
+			}
+		} catch (e) {
+			console.debug("API languages unavailable, using local fallback:", e.message);
+		}
+		// Fallback to local file
 		try {
 			const res = await fetch("/data/languages.json");
 			this.languages = await res.json();
@@ -257,6 +283,16 @@ const State = {
 	},
 
 	async loadCurriculum(lang, level) {
+		// Try API first
+		try {
+			const apiRes = await fetch(`${this.settings.apiBaseUrl}/curriculum/${lang}/${level.toLowerCase()}`, { credentials: "omit" });
+			if (apiRes.ok) {
+				return await apiRes.json();
+			}
+		} catch (e) {
+			console.debug("API curriculum unavailable, using local fallback:", e.message);
+		}
+		// Fallback to local file
 		try {
 			const res = await fetch(
 				`/data/curriculum/${lang}/${level.toLowerCase()}.json`,

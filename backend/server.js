@@ -24,7 +24,7 @@ const PORT = process.env.PORT || 3000;
 const FRONTEND_DIR = path.join(__dirname, '../frontend');
 const DATA_DIR = path.join(__dirname, '../data');
 
-// CORS configuration - allow GitHub Pages and local development
+// CORS configuration - allow GitHub Pages, local development, and Cloudflare tunnel URLs
 const corsOptions = {
   origin: [
     'https://sefercobn2116.github.io',
@@ -32,7 +32,7 @@ const corsOptions = {
     'http://127.0.0.1:8080',
     'http://localhost:3000',
     'http://127.0.0.1:3000',
-    /\.trycloudflare\.com$/,  // Allow Cloudflare tunnel URLs
+    /\.trycloudflare\.com$/,  // Allow Cloudflare tunnel URLs (all sub-paths)
   ],
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
