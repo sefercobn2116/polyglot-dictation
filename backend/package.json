@@ -1,0 +1,21 @@
+{
+  "name": "polyglot-dictation-backend",
+  "version": "1.0.0",
+  "description": "Polyglot Dictation Backend Server - Express.js with Supabase integration",
+  "type": "module",
+  "scripts": {
+    "dev": "node --experimental-specifier-resolution=node server.js",
+    "start": "node server.js",
+    "pm2": "pm2 start ecosystem.config.js",
+    "stop": "pm2 stop polyglot-dictation",
+    "logs": "pm2 logs polyglot-dictation",
+    "reset": "pm2 delete polyglot-dictation"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "@supabase/supabase-js": "^2.39.7"
+  }
+}

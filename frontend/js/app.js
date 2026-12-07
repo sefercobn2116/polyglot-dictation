@@ -22,6 +22,7 @@ const State = {
 		nativeLang: "tr",
 		targetLang: "en",
 		dictationAutoAdvance: true,
+		apiBaseUrl: "", // Custom API base URL (e.g., cloudflared tunnel URL), persisted in localStorage
 	},
 
 	// Language & Curriculum

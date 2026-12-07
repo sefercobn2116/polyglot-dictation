@@ -9,8 +9,12 @@ import { fileURLToPath } from 'url';
 import { dirname } from 'path';
 import cors from 'cors';
 import compression from 'compression';
+import dotenv from 'dotenv';
 import { authRequired, optionalAuth, guestOnly } from './middleware/auth.js';
 import { supabaseAdmin, createUserClient, verifyToken, upsertUserProfile } from './supabase.js';
+
+// Load environment variables
+dotenv.config();
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -20,9 +24,24 @@ const PORT = process.env.PORT || 3000;
 const FRONTEND_DIR = path.join(__dirname, '../frontend');
 const DATA_DIR = path.join(__dirname, '../data');
 
+// CORS configuration - allow GitHub Pages and local development
+const corsOptions = {
+  origin: [
+    'https://sefercobn2116.github.io',
+    'http://localhost:8080',
+    'http://127.0.0.1:8080',
+    'http://localhost:3000',
+    'http://127.0.0.1:3000',
+    /\.trycloudflare\.com$/,  // Allow Cloudflare tunnel URLs
+  ],
+  credentials: true,
+  methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With'],
+};
+
 // Middleware
 app.use(compression());
-app.use(cors());
+app.use(cors(corsOptions));
 app.use(express.json({ limit: '10mb' }));
 app.use(express.urlencoded({ extended: true }));
 
