@@ -7,6 +7,7 @@ import { initDictation } from "./dictation.js";
 import { LanguageSelect } from "./language-select.js";
 import { initPronunciation } from "./pronunciation.js";
 import { getLangCode, TTS_SPEEDS } from "./speech.js";
+import { DataLoader } from "./data-loader.js";
 
 // ============================================
 // STATE MANAGEMENT
@@ -260,49 +261,17 @@ const State = {
 	// LANGUAGE & CURRICULUM LOADING
 	// ============================================
 	async loadLanguages() {
-		// Try API first, fallback to local
-		try {
-			const apiRes = await fetch(`${this.settings.apiBaseUrl}/languages`, { credentials: "omit" });
-			if (apiRes.ok) {
-				const data = await apiRes.json();
-				this.languages = data.languages || data;
-				this.renderLanguageSelector();
-				return;
-			}
-		} catch (e) {
-			console.debug("API languages unavailable, using local fallback:", e.message);
-		}
-		// Fallback to local file (relative path for GitHub Pages)
-		try {
-			const res = await fetch("./data/languages.json", { credentials: "omit" });
-			this.languages = await res.json();
-			this.renderLanguageSelector();
-		} catch (e) {
-			console.error("Languages load failed:", e);
-			this.showToast("Diller yüklenemedi", "error");
-		}
+		this.languages = await this.dataLoader.loadLanguages();
+		this.renderLanguageSelector();
 	},
 
 	async loadCurriculum(lang, level) {
-		// Try API first
-		try {
-			const apiRes = await fetch(`${this.settings.apiBaseUrl}/curriculum/${lang}/${level.toLowerCase()}`, { credentials: "omit" });
-			if (apiRes.ok) {
-				return await apiRes.json();
-			}
-		} catch (e) {
-			console.debug("API curriculum unavailable, using local fallback:", e.message);
-		}
-		// Fallback to local file (relative path for GitHub Pages)
-		try {
-			const res = await fetch(`./data/curriculum/${lang}/${level.toLowerCase()}.json`, { credentials: "omit" });
-			if (!res.ok) throw new Error("Not found");
-			return await res.json();
-		} catch (e) {
-			console.error("Curriculum load failed:", e);
+		const curriculum = await this.dataLoader.loadCurriculum(lang, level);
+		if (!curriculum) {
 			this.showToast("Müfredat yüklenemedi", "error");
-			return null;
+			return;
 		}
+		this.renderModuleSelection(curriculum);
 	},
 
 	// ============================================
@@ -415,11 +384,11 @@ const State = {
 		// Check which levels are available - test first level file (A1) as representative
 		const availableLevels = new Set();
 		try {
-			const check = await fetch(
+			const check = await this.dataLoader.fetchData(
 				`./data/curriculum/${this.currentLang}/a1.json`,
-				{ method: "HEAD" },
+				false
 			);
-			if (check.ok) {
+			if (check) {
 				// A1 exists, assume all levels present
 				levels.forEach((l) => availableLevels.add(l));
 			}
