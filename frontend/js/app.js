@@ -78,6 +78,10 @@ const State = {
 		if (this.languageSelect.isFirstLaunch) {
 			this.showView("view-language-select");
 		} else {
+			// Ensure dataLoader is initialized
+			if (!this.dataLoader) {
+				this.dataLoader = new DataLoader(this);
+			}
 			await this.loadLanguages();
 			this.renderLevelSelection();
 			this.showView("view-levels");
@@ -264,6 +268,10 @@ const State = {
 	// LANGUAGE & CURRICULUM LOADING
 	// ============================================
 	async loadLanguages() {
+		// Ensure dataLoader is initialized
+		if (!this.dataLoader) {
+			this.dataLoader = new DataLoader(this);
+		}
 		this.languages = await this.dataLoader.loadLanguages();
 		this.renderLanguageSelector();
 	},

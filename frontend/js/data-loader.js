@@ -13,8 +13,6 @@ export const defaultTrEs = {
 	],
 };
 
-const cachedResponse = (res) => res.ok ? res.json() : Promise.reject();
-
 export class DataLoader {
 	constructor(appState) {
 		this.appState = appState;
@@ -43,14 +41,25 @@ export class DataLoader {
 	 * Load languages from API or local fallback
 	 */
 	async loadLanguages() {
+		// Ensure appState.languages has a valid value
+		if (this.appState.languages && this.appState.languages.length > 0) {
+			this.appState.renderLanguageSelector();
+			return;
+		}
+
+		// Fetch from network
 		const fallback = defaultTrEs.languages;
 		const result = await this.fetchData("./data/languages.json", fallback);
 
 		if (Array.isArray(result) && result.length > 0) {
 			this.appState.languages = result;
+			// Save to localStorage for future sessions
+			try {
+				localStorage.setItem("polyglot-languages", JSON.stringify(result));
+			} catch {}
 			this.appState.renderLanguageSelector();
 		} else {
-			// Use defaults if data is empty/malformed
+			// Use absolute defaults if network fallback also fails
 			this.appState.languages = defaultTrEs.languages;
 			this.appState.renderLanguageSelector();
 		}
