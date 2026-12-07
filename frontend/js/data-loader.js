@@ -39,30 +39,31 @@ export class DataLoader {
 
 	/**
 	 * Load languages from API or local fallback
+	 * @returns {Array} Languages array
 	 */
 	async loadLanguages() {
-		// Ensure appState.languages has a valid value
+		// Return existing value if already loaded
 		if (this.appState.languages && this.appState.languages.length > 0) {
-			this.appState.renderLanguageSelector();
-			return;
+			return this.appState.languages;
 		}
 
 		// Fetch from network
 		const fallback = defaultTrEs.languages;
 		const result = await this.fetchData("./data/languages.json", fallback);
 
+		// Always return an array
 		if (Array.isArray(result) && result.length > 0) {
 			this.appState.languages = result;
 			// Save to localStorage for future sessions
 			try {
 				localStorage.setItem("polyglot-languages", JSON.stringify(result));
 			} catch {}
-			this.appState.renderLanguageSelector();
-		} else {
-			// Use absolute defaults if network fallback also fails
-			this.appState.languages = defaultTrEs.languages;
-			this.appState.renderLanguageSelector();
+			return result;
 		}
+
+		// Fallback to defaults
+		this.appState.languages = defaultTrEs.languages;
+		return defaultTrEs.languages;
 	}
 
 	/**
