@@ -1,0 +1,113 @@
+# Supabase Configuration for Polyglot Dictation
+# Run: supabase init (if not already done), then configure this file
+
+project_id = "your-project-ref"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "auth", "storage", "realtime"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+additional_redirect_urls = [
+  "http://localhost:5173/auth/callback",
+  "http://localhost:5173/**",
+  "https://your-production-domain.com/auth/callback",
+  "https://your-production-domain.com/**"
+]
+jwt_expiry = 3600
+refresh_token_rotation_enabled = true
+refresh_token_reuse_interval = 10
+security_captcha_enabled = false
+security_captcha_provider = "hcaptcha"
+security_captcha_secret = ""
+security_manual_linking_enabled = false
+security_update_password_require_reauthentication = true
+security_refresh_token_rotation_enabled = true
+sms_autoconfirm = false
+mailer_autoconfirm = false
+mailer_subjects_confirmation = "Confirm your Polyglot Dictation account"
+mailer_subjects_invitation = "You're invited to Polyglot Dictation"
+mailer_subjects_recovery = "Reset your Polyglot Dictation password"
+mailer_subjects_email_change = "Confirm your email change"
+mailer_templates_confirmation_content = ""
+mailer_templates_invitation_content = ""
+mailer_templates_recovery_content = ""
+mailer_templates_email_change_content = ""
+mailer_templates_recovery_content = ""
+
+[auth.external]
+github_enabled = false
+github_client_id = ""
+github_secret = ""
+google_enabled = false
+google_client_id = ""
+google_secret = ""
+apple_enabled = false
+apple_client_id = ""
+apple_secret = ""
+azure_enabled = false
+azure_client_id = ""
+azure_secret = ""
+azure_tenant_id = ""
+facebook_enabled = false
+facebook_client_id = ""
+facebook_secret = ""
+gitlab_enabled = false
+gitlab_client_id = ""
+gitlab_secret = ""
+bitbucket_enabled = false
+bitbucket_client_id = ""
+bitbucket_secret = ""
+discord_enabled = false
+discord_client_id = ""
+discord_secret = ""
+slack_enabled = false
+slack_client_id = ""
+slack_secret = ""
+spotify_enabled = false
+spotify_client_id = ""
+spotify_secret = ""
+twitch_enabled = false
+twitch_client_id = ""
+twitch_secret = ""
+twitter_enabled = false
+twitter_client_id = ""
+twitter_secret = ""
+workos_enabled = false
+workos_client_id = ""
+workos_secret = ""
+
+[auth.saml]
+enabled = false
+
+[db]
+host = "localhost"
+port = 54322
+user = "postgres"
+password = "postgres"
+name = "postgres"
+
+[realtime]
+enabled = true
+port = 54323
+ip_version = "ipv4"
+
+[storage]
+enabled = true
+port = 54324
+file_size_limit = "50MiB"
+bucket_name = "polyglot-assets"
+
+[edge-functions]
+enabled = true
+port = 54325
+import_map = "./functions/import_map.json"
+
+[studio]
+enabled = true
+port = 54326

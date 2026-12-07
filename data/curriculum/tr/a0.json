@@ -1,0 +1,501 @@
+{
+  "language": "tr",
+  "level": "A0",
+  "name": "Türkçe Temeller - İlk Adımlar",
+  "description": "Türkçenin temelleri: alfabe, temel selamlaşma, sayılar ve günlük hayat için temel kelimeler",
+  "estimatedHours": 5,
+  "modules": [
+    {
+      "id": "modul-1",
+      "title": "Alfabe ve Sesler",
+      "description": "Türkçe alfabe ve temel telaffuz kurallarını öğren",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "ders-1",
+          "title": "Ünlüler (A, E, I, İ, O, Ö, U, Ü)",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "tr-a0-1-1-1",
+              "text": "A",
+              "translation": "A (ünlü)",
+              "phonetic": "/a/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-1-2",
+              "text": "E",
+              "translation": "E (ünlü)",
+              "phonetic": "/e/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-1-3",
+              "text": "I",
+              "translation": "I (kapalı ı)",
+              "phonetic": "/ɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-1-4",
+              "text": "İ",
+              "translation": "İ (açık i)",
+              "phonetic": "/i/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-1-5",
+              "text": "O",
+              "translation": "O (ünlü)",
+              "phonetic": "/o/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-1-6",
+              "text": "Ö",
+              "translation": "Ö (ünlü)",
+              "phonetic": "/ø/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-1-7",
+              "text": "U",
+              "translation": "U (ünlü)",
+              "phonetic": "/u/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-1-8",
+              "text": "Ü",
+              "translation": "Ü (ünlü)",
+              "phonetic": "/y/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-1-9",
+              "text": "ev",
+              "translation": "ev",
+              "phonetic": "/ev/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-1-10",
+              "text": "Türkçe alfabe 29 harften oluşur.",
+              "translation": "Türkçe alfabe 29 harften oluşur.",
+              "phonetic": "/tyɾcˈtʃe alˈfabe jirmi dokuz harften oluˈʃuɾ/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-2",
+          "title": "Özel Ünsüzler (Ç, Ğ, Ş)",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "tr-a0-1-2-1",
+              "text": "Ç",
+              "translation": "Ç (çimçik ç)",
+              "phonetic": "/tʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-2-2",
+              "text": "Ğ",
+              "translation": "Yumuşak g (uzatma)",
+              "phonetic": "/ː/ (önceki sesi uzatır)",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-2-3",
+              "text": "Ş",
+              "translation": "Ş (şın ş)",
+              "phonetic": "/ʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-2-4",
+              "text": "çay",
+              "translation": "çay",
+              "phonetic": "/tʃaj/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-2-5",
+              "text": "dağ",
+              "translation": "dağ",
+              "phonetic": "/daː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-2-6",
+              "text": "şeker",
+              "translation": "şeker",
+              "phonetic": "/ˈʃecɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-2-7",
+              "text": "güneş",
+              "translation": "güneş",
+              "phonetic": "/ɟyˈneʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-2-8",
+              "text": "ağaç",
+              "translation": "ağaç",
+              "phonetic": "/aˈatʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-2-9",
+              "text": "kaş",
+              "translation": "kaş",
+              "phonetic": "/kaʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-1-2-10",
+              "text": "Dağın üzerindeki ağaçların gölgesinde çay içtik.",
+              "translation": "Dağın üzerindeki ağaçların gölgesinde çay içtik.",
+              "phonetic": "/daːn ˈyzeɾindeki aˈatʃlaɾin ɟølgeˈsinde tʃaj ictik/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-2",
+      "title": "Selamlaşma ve Kendini Tanıtma",
+      "description": "Temel selamlaşma ifadeleri ve kendini tanıtma",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "ders-3",
+          "title": "Temel Selamlaşma",
+          "type": "dictation",
+          "order": 1,
+          "items": [
+            {
+              "id": "tr-a0-2-1-1",
+              "text": "Merhaba",
+              "translation": "Merhaba",
+              "phonetic": "/meɾhaˈba/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-1-2",
+              "text": "Günaydın",
+              "translation": "Günaydın",
+              "phonetic": "/ɟynaˈdɯn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-1-3",
+              "text": "İyi günler",
+              "translation": "İyi günler",
+              "phonetic": "/iji ˈɟynleɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-1-4",
+              "text": "İyi akşamlar",
+              "translation": "İyi akşamlar",
+              "phonetic": "/iji akˈʃamlaɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-1-5",
+              "text": "Nasılsın?",
+              "translation": "Nasılsın?",
+              "phonetic": "/naˈsɯɫsɯn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-1-6",
+              "text": "İyiyim, teşekkürler",
+              "translation": "İyiyim, teşekkürler",
+              "phonetic": "/ijiˈjim teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-1-7",
+              "text": "Sen nasılsın?",
+              "translation": "Sen nasılsın?",
+              "phonetic": "/sen naˈsɯɫsɯn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-1-8",
+              "text": "Hoşça kal",
+              "translation": "Hoşça kal",
+              "phonetic": "/hoʃtʃa kaɫ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-1-9",
+              "text": "Görüşürüz",
+              "translation": "Görüşürüz",
+              "phonetic": "/ɟøɾyˈʃyɾyz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-1-10",
+              "text": "Merhaba, günaydın. Nasılsın?",
+              "translation": "Merhaba, günaydın. Nasılsın?",
+              "phonetic": "/meɾhaˈba ɟynaˈdɯn naˈsɯɫsɯn/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-4",
+          "title": "Kendini Tanıtma",
+          "type": "pronunciation",
+          "order": 2,
+          "items": [
+            {
+              "id": "tr-a0-2-2-1",
+              "text": "Benim adım...",
+              "translation": "Benim adım...",
+              "phonetic": "/benim aˈdɯm/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-2-2",
+              "text": "Ben...",
+              "translation": "Ben...",
+              "phonetic": "/ben/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-2-3",
+              "text": "...'lıyım / ...'den geliyorum",
+              "translation": "...'lıyım / ...'den geliyorum",
+              "phonetic": "/...lɯˈjɯm ...den ɟeliˈjoɾum/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-2-4",
+              "text": "...'de yaşıyorum",
+              "translation": "...'de yaşıyorum",
+              "phonetic": "/...de jaˈʃɯjoɾum/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-2-5",
+              "text": "... yaşındayım",
+              "translation": "... yaşındayım",
+              "phonetic": "/... jaˈʃɯndajɯm/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-2-6",
+              "text": "Öğrenciyim",
+              "translation": "Öğrenciyim",
+              "phonetic": "/øɟɾenciˈjim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-2-7",
+              "text": "Öğretmenim",
+              "translation": "Öğretmenim",
+              "phonetic": "/øɟɾetmenim/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-2-8",
+              "text": "Türkçe seviyorum",
+              "translation": "Türkçe seviyorum",
+              "phonetic": "/tyɾcˈtʃe seviˈjoɾum/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-2-9",
+              "text": "Tanıştığımıza memnun oldum",
+              "translation": "Tanıştığımıza memnun oldum",
+              "phonetic": "/taniʃtɯˈʝɯmɯza memˈnun oldum/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-2-2-10",
+              "text": "Benim adım Ayşe. Türkçeyim. Yirmi beş yaşındayım.",
+              "translation": "Benim adım Ayşe. Türkçeyim. Yirmi beş yaşındayım.",
+              "phonetic": "/benim aˈdɯm ajˈʃe tyɾcˈcejim jirmi beʃ jaˈʃɯndajɯm/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-3",
+      "title": "Sayılar ve Temel Kelimeler",
+      "description": "1-20 arası sayılar ve günlük hayattan temel kelimeler",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "ders-5",
+          "title": "Sayılar (1-10)",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "tr-a0-3-1-1",
+              "text": "bir",
+              "translation": "bir",
+              "phonetic": "/biɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-1-2",
+              "text": "iki",
+              "translation": "iki",
+              "phonetic": "/ici/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-1-3",
+              "text": "üç",
+              "translation": "üç",
+              "phonetic": "/ytʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-1-4",
+              "text": "dört",
+              "translation": "dört",
+              "phonetic": "/dœɾt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-1-5",
+              "text": "beş",
+              "translation": "beş",
+              "phonetic": "/beʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-1-6",
+              "text": "altı",
+              "translation": "altı",
+              "phonetic": "/aɫˈtɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-1-7",
+              "text": "yedi",
+              "translation": "yedi",
+              "phonetic": "/jeˈdi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-1-8",
+              "text": "sekiz",
+              "translation": "sekiz",
+              "phonetic": "/seˈciz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-1-9",
+              "text": "dokuz",
+              "translation": "dokuz",
+              "phonetic": "/doˈkuz/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-1-10",
+              "text": "Bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on.",
+              "translation": "Bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on.",
+              "phonetic": "/biɾ ici ytʃ dœɾt beʃ aɫˈtɯ jeˈdi seˈciz doˈkuz on/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "ders-6",
+          "title": "Sayılar (11-20) ve Evet/Hayır",
+          "type": "dictation",
+          "order": 2,
+          "items": [
+            {
+              "id": "tr-a0-3-2-1",
+              "text": "on bir",
+              "translation": "on bir",
+              "phonetic": "/on biɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-2-2",
+              "text": "on iki",
+              "translation": "on iki",
+              "phonetic": "/on ici/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-2-3",
+              "text": "on üç",
+              "translation": "on üç",
+              "phonetic": "/on ytʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-2-4",
+              "text": "on dört",
+              "translation": "on dört",
+              "phonetic": "/on dœɾt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-2-5",
+              "text": "on beş",
+              "translation": "on beş",
+              "phonetic": "/on beʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-2-6",
+              "text": "on altı",
+              "translation": "on altı",
+              "phonetic": "/on aɫˈtɯ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-2-7",
+              "text": "evet",
+              "translation": "evet",
+              "phonetic": "/eˈvet/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-2-8",
+              "text": "hayır",
+              "translation": "hayır",
+              "phonetic": "/haˈjɯɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-2-9",
+              "text": "teşekkürler",
+              "translation": "teşekkürler",
+              "phonetic": "/teʃecˈcyɾleɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "tr-a0-3-2-10",
+              "text": "Evet, on beş yaşındayım. Hayır, yirmi yaşında değilim.",
+              "translation": "Evet, on beş yaşındayım. Hayır, yirmi yaşında değilim.",
+              "phonetic": "/eˈvet on beʃ jaˈʃɯndajɯm haˈjɯɾ jirmi jaˈʃɯnda deˈʝilim/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

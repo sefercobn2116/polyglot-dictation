@@ -1,0 +1,501 @@
+{
+  "language": "es",
+  "level": "A0",
+  "name": "Español Básico - Primeros Pasos",
+  "description": "Fundamentos del español: alfabeto, saludos básicos, números y frases esenciales",
+  "estimatedHours": 5,
+  "modules": [
+    {
+      "id": "modulo-1",
+      "title": "El Alfabeto y Sonidos",
+      "description": "Aprende el alfabeto español y la pronunciación básica",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "leccion-1",
+          "title": "Vocales (A, E, I, O, U)",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "es-a0-1-1-1",
+              "text": "A",
+              "translation": "A (sesli harf)",
+              "phonetic": "/a/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-1-2",
+              "text": "E",
+              "translation": "E (sesli harf)",
+              "phonetic": "/e/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-1-3",
+              "text": "I",
+              "translation": "İ (sesli harf)",
+              "phonetic": "/i/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-1-4",
+              "text": "O",
+              "translation": "O (sesli harf)",
+              "phonetic": "/o/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-1-5",
+              "text": "U",
+              "translation": "U (sesli harf)",
+              "phonetic": "/u/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-1-6",
+              "text": "a e i o u",
+              "translation": "Tüm sesli harfler",
+              "phonetic": "/a e i o u/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-1-7",
+              "text": "casa",
+              "translation": "ev",
+              "phonetic": "/ˈkasa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-1-8",
+              "text": "mesa",
+              "translation": "masa",
+              "phonetic": "/ˈmesa/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-1-9",
+              "text": "libro",
+              "translation": "kitap",
+              "phonetic": "/ˈliβɾo/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-1-10",
+              "text": "El alfabeto español tiene 27 letras.",
+              "translation": "İspanyol alfabesi 27 harften oluşur.",
+              "phonetic": "/el alfaˈβeto espaˈɲol ˈtjene ˈβejnte ˈsjete leˈtɾas/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "leccion-2",
+          "title": "Özel Ünsüzler (Ñ, LL, RR)",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "es-a0-1-2-1",
+              "text": "Ñ",
+              "translation": "eñe (özel n sesi)",
+              "phonetic": "/ˈeɲe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-2-2",
+              "text": "LL",
+              "translation": "elle (y/j benzeri ses)",
+              "phonetic": "/ˈeʎe/ ~ /ˈeʝe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-2-3",
+              "text": "RR",
+              "translation": "erre (titreyen r)",
+              "phonetic": "/ˈere/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-2-4",
+              "text": "niño",
+              "translation": "çocuk (erkek)",
+              "phonetic": "/ˈniɲo/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-2-5",
+              "text": "llave",
+              "translation": "anahtar",
+              "phonetic": "/ˈʎaβe/ ~ /ˈʝaβe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-2-6",
+              "text": "perro",
+              "translation": "köpek",
+              "phonetic": "/ˈpero/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-2-7",
+              "text": "español",
+              "translation": "İspanyolca",
+              "phonetic": "/espaˈɲol/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-2-8",
+              "text": "lluvia",
+              "translation": "yağmur",
+              "phonetic": "/ˈʎuβja/ ~ /ˈʝuβja/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-2-9",
+              "text": "carro",
+              "translation": "araba/araba",
+              "phonetic": "/ˈkaro/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-1-2-10",
+              "text": "El niño juega con la llave bajo la lluvia.",
+              "translation": "Çocuk yağmur altında anahtar ile oynuyor.",
+              "phonetic": "/el ˈniɲo ˈxweɣa kon la ˈʎaβe ˈbaʝo la ˈʎuβja/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modulo-2",
+      "title": "Selamlaşma ve Kendini Tanıtma",
+      "description": "Temel selamlaşma ifadeleri ve kendini tanıtma",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "leccion-3",
+          "title": "Temel Selamlaşma",
+          "type": "dictation",
+          "order": 1,
+          "items": [
+            {
+              "id": "es-a0-2-1-1",
+              "text": "Hola",
+              "translation": "Merhaba",
+              "phonetic": "/ˈola/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-1-2",
+              "text": "Buenos días",
+              "translation": "Günaydın",
+              "phonetic": "/ˈβwenos ˈdi.as/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-1-3",
+              "text": "Buenas tardes",
+              "translation": "İyi günler/İyi akşamlar",
+              "phonetic": "/ˈβwenas ˈtaɾðes/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-1-4",
+              "text": "Buenas noches",
+              "translation": "İyi geceler",
+              "phonetic": "/ˈβwenas ˈnotʃes/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-1-5",
+              "text": "¿Cómo estás?",
+              "translation": "Nasılsın?",
+              "phonetic": "/ˈkomo esˈtas/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-1-6",
+              "text": "Bien, gracias",
+              "translation": "İyiyim, teşekkürler",
+              "phonetic": "/ˈβjen ˈɡɾasjas/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-1-7",
+              "text": "¿Y tú?",
+              "translation": "Ya sen?",
+              "phonetic": "/i ˈtu/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-1-8",
+              "text": "Adiós",
+              "translation": "Hoşça kal",
+              "phonetic": "/aˈðios/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-1-9",
+              "text": "Hasta luego",
+              "translation": "Görüşürüz",
+              "phonetic": "/ˈasta ˈlweɣo/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-1-10",
+              "text": "Hola, buenos días. ¿Cómo estás?",
+              "translation": "Merhaba, günaydın. Nasılsın?",
+              "phonetic": "/ˈola ˈβwenos ˈdi.as ˈkomo esˈtas/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "leccion-4",
+          "title": "Kendini Tanıtma",
+          "type": "pronunciation",
+          "order": 2,
+          "items": [
+            {
+              "id": "es-a0-2-2-1",
+              "text": "Me llamo...",
+              "translation": "Benim adım...",
+              "phonetic": "/me ˈʎamo/ ~ /me ˈʝamo/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-2-2",
+              "text": "Mi nombre es...",
+              "translation": "Adım...",
+              "phonetic": "/mi ˈnomβɾe es/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-2-3",
+              "text": "Soy de...",
+              "translation": "...'lıyım/...'den geliyorum",
+              "phonetic": "/soj ˈde/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-2-4",
+              "text": "Vivo en...",
+              "translation": "...'de yaşıyorum",
+              "phonetic": "/ˈβiβo en/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-2-5",
+              "text": "Tengo... años",
+              "translation": "... yaşındayım",
+              "phonetic": "/ˈteŋɡo ... ˈaɲos/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-2-6",
+              "text": "Soy estudiante",
+              "translation": "Öğrenciyim",
+              "phonetic": "/soj estuˈðjante/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-2-7",
+              "text": "Soy profesor",
+              "translation": "Öğretmenim",
+              "phonetic": "/soj pɾoˈfesoɾ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-2-8",
+              "text": "Me gusta el español",
+              "translation": "İspanyolca seviyorum",
+              "phonetic": "/me ˈɣusta el espaˈɲol/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-2-9",
+              "text": "Mucho gusto",
+              "translation": "Tanıştığımıza memnun oldum",
+              "phonetic": "/ˈmutʃo ˈɣusto/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-2-2-10",
+              "text": "Me llamo Ana. Soy de México. Tengo veinticinco años.",
+              "translation": "Benim adım Ana. Meksikalıyım. Yirmi beş yaşındayım.",
+              "phonetic": "/me ˈʎamo ˈana. soj de ˈmexiko. ˈteŋɡo βejntiˈsiŋko ˈaɲos/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modulo-3",
+      "title": "Sayılar ve Temel Kelimeler",
+      "description": "1-20 arası sayılar ve günlük hayattan temel kelimeler",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "leccion-5",
+          "title": "Sayılar (1-10)",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "es-a0-3-1-1",
+              "text": "uno",
+              "translation": "bir",
+              "phonetic": "/ˈuno/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-1-2",
+              "text": "dos",
+              "translation": "iki",
+              "phonetic": "/ˈdos/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-1-3",
+              "text": "tres",
+              "translation": "üç",
+              "phonetic": "/ˈtɾes/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-1-4",
+              "text": "cuatro",
+              "translation": "dört",
+              "phonetic": "/ˈkwatɾo/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-1-5",
+              "text": "cinco",
+              "translation": "beş",
+              "phonetic": "/ˈsiŋko/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-1-6",
+              "text": "seis",
+              "translation": "altı",
+              "phonetic": "/ˈsejs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-1-7",
+              "text": "siete",
+              "translation": "yedi",
+              "phonetic": "/ˈsjete/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-1-8",
+              "text": "ocho",
+              "translation": "sekiz",
+              "phonetic": "/ˈotʃo/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-1-9",
+              "text": "nueve",
+              "translation": "dokuz",
+              "phonetic": "/ˈnweβe/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-1-10",
+              "text": "Uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez.",
+              "translation": "Bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on.",
+              "phonetic": "/ˈuno ˈdos ˈtɾes ˈkwatɾo ˈsiŋko ˈsejs ˈsjete ˈotʃo ˈnweβe ˈdjes/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "leccion-6",
+          "title": "Sayılar (11-20) ve Evet/Hayır",
+          "type": "dictation",
+          "order": 2,
+          "items": [
+            {
+              "id": "es-a0-3-2-1",
+              "text": "once",
+              "translation": "on bir",
+              "phonetic": "/ˈonse/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-2-2",
+              "text": "doce",
+              "translation": "on iki",
+              "phonetic": "/ˈdoθe/ ~ /ˈdose/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-2-3",
+              "text": "trece",
+              "translation": "on üç",
+              "phonetic": "/ˈtɾese/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-2-4",
+              "text": "catorce",
+              "translation": "on dört",
+              "phonetic": "/kaˈtoɾse/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-2-5",
+              "text": "quince",
+              "translation": "on beş",
+              "phonetic": "/ˈkinse/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-2-6",
+              "text": "dieciséis",
+              "translation": "on altı",
+              "phonetic": "/djeθiˈsejs/ ~ /djesiˈsejs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-2-7",
+              "text": "sí",
+              "translation": "evet",
+              "phonetic": "/ˈsi/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-2-8",
+              "text": "no",
+              "translation": "hayır",
+              "phonetic": "/ˈno/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-2-9",
+              "text": "gracias",
+              "translation": "teşekkürler",
+              "phonetic": "/ˈɡɾasjas/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "es-a0-3-2-10",
+              "text": "Sí, tengo quince años. No, no tengo veinte años.",
+              "translation": "Evet, on beş yaşındayım. Hayır, yirmi yaşında değilim.",
+              "phonetic": "/ˈsi ˈteŋɡo ˈkinse ˈaɲos. ˈno ˈno ˈteŋɡo ˈβejnte ˈaɲos/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

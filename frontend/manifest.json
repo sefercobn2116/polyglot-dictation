@@ -1,0 +1,41 @@
+{
+  "name": "Polyglot Dictation",
+  "short_name": "Polyglot",
+  "description": "Dinle, Yaz, Konuş - Tüm dilleri A0'dan C2'ye öğren",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "tr",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎧</text></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "productivity"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Dinle-Yaz Modu",
+      "short_name": "Dikte",
+      "description": "Sesli dinleyip yazma pratiği",
+      "url": "/?mode=dictation",
+      "icons": [{ "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✍️</text></svg>", "sizes": "96x96" }]
+    },
+    {
+      "name": "Dinle-Konuş Modu",
+      "short_name": "Telaffuz",
+      "description": "Sesli dinleyip tekrar etme pratiği",
+      "url": "/?mode=pronunciation",
+      "icons": [{ "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎤</text></svg>", "sizes": "96x96" }]
+    }
+  ],
+  "prefer_related_applications": false,
+  "related_applications": []
+}

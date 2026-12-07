@@ -1,0 +1,501 @@
+{
+  "language": "de",
+  "level": "A0",
+  "name": "Deutsch Grundlagen - Erste Schritte",
+  "description": "Grundlagen der deutschen Sprache: Alphabet, Grundbegrüßungen, Zahlen und wichtige Phrasen",
+  "estimatedHours": 5,
+  "modules": [
+    {
+      "id": "modul-1",
+      "title": "Das Alphabet und Laute",
+      "description": "Lerne das deutsche Alphabet und die Grundaussprache",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "lektion-1",
+          "title": "Vokale (A, E, I, O, U, Ä, Ö, Ü)",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "de-a0-1-1-1",
+              "text": "A",
+              "translation": "A (Vokal)",
+              "phonetic": "/aː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-1-2",
+              "text": "E",
+              "translation": "E (Vokal)",
+              "phonetic": "/eː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-1-3",
+              "text": "I",
+              "translation": "I (Vokal)",
+              "phonetic": "/iː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-1-4",
+              "text": "O",
+              "translation": "O (Vokal)",
+              "phonetic": "/oː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-1-5",
+              "text": "U",
+              "translation": "U (Vokal)",
+              "phonetic": "/uː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-1-6",
+              "text": "Ä, Ö, Ü",
+              "translation": "Umlaute",
+              "phonetic": "/ɛː/, /øː/, /yː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-1-7",
+              "text": "Haus",
+              "translation": "ev",
+              "phonetic": "/haʊ̯s/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-1-8",
+              "text": "Buch",
+              "translation": "kitap",
+              "phonetic": "/buːx/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-1-9",
+              "text": "Auto",
+              "translation": "araba",
+              "phonetic": "/ˈaʊ̯to/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-1-10",
+              "text": "Das deutsche Alphabet hat sechundzwanzig Buchstaben.",
+              "translation": "Almanca alfabesi yirmi altı harften oluşur.",
+              "phonetic": "/das ˈdɔʏtʃə ˈalfabeːt hat ˈzɛksʔʊntˌt͡svant͡sɪç ˈbuːçʃtaːbn̩/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "lektion-2",
+          "title": "Besondere Konsonanten (CH, SCH, SP, ST)",
+          "type": "mixed",
+          "order": 2,
+          "items": [
+            {
+              "id": "de-a0-1-2-1",
+              "text": "CH (ich-Laut)",
+              "translation": "CH (iç sesi)",
+              "phonetic": "/ç/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-2-2",
+              "text": "CH (ach-Laut)",
+              "translation": "CH (ağzın arkasından)",
+              "phonetic": "/x/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-2-3",
+              "text": "SCH",
+              "translation": "Ş sesi",
+              "phonetic": "/ʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-2-4",
+              "text": "ich",
+              "translation": "ben",
+              "phonetic": "/ɪç/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-2-5",
+              "text": "Buch",
+              "translation": "kitap",
+              "phonetic": "/buːx/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-2-6",
+              "text": "Schule",
+              "translation": "okul",
+              "phonetic": "/ˈʃuːlə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-2-7",
+              "text": "spielen",
+              "translation": "oynamak",
+              "phonetic": "/ˈʃpiːlən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-2-8",
+              "text": "Straße",
+              "translation": "sokak",
+              "phonetic": "/ˈʃtʁaːsə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-2-9",
+              "text": "Fisch",
+              "translation": "balık",
+              "phonetic": "/fɪʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-1-2-10",
+              "text": "Ich spiele in der Schule Schach.",
+              "translation": "Okulda şahmat oynuyorum.",
+              "phonetic": "/ɪç ˈʃpiːlə ɪn deːɐ ˈʃuːlə ʃax/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-2",
+      "title": "Begrüßung und Vorstellung",
+      "description": "Grundbegrüßungen und sich vorstellen",
+      "order": 2,
+      "lessons": [
+        {
+          "id": "lektion-3",
+          "title": "Grundbegrüßungen",
+          "type": "dictation",
+          "order": 1,
+          "items": [
+            {
+              "id": "de-a0-2-1-1",
+              "text": "Hallo",
+              "translation": "Merhaba",
+              "phonetic": "/haˈloː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-1-2",
+              "text": "Guten Morgen",
+              "translation": "Günaydın",
+              "phonetic": "/ˈɡuːtn̩ ˈmɔʁɡn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-1-3",
+              "text": "Guten Tag",
+              "translation": "İyi günler",
+              "phonetic": "/ˈɡuːtn̩ taːk/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-1-4",
+              "text": "Guten Abend",
+              "translation": "İyi akşamlar",
+              "phonetic": "/ˈɡuːtn̩ ˈaːbn̩t/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-1-5",
+              "text": "Wie geht es dir?",
+              "translation": "Nasılsın?",
+              "phonetic": "/viː ɡeːt ɛs diːɐ̯/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-1-6",
+              "text": "Mir geht es gut, danke",
+              "translation": "İyiyim, teşekkürler",
+              "phonetic": "/miːɐ̯ ɡeːt ɛs ɡuːt dankə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-1-7",
+              "text": "Und dir?",
+              "translation": "Sen nasılsın?",
+              "phonetic": "/ʊnt diːɐ̯/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-1-8",
+              "text": "Tschüss",
+              "translation": "Hoşça kal/Güle güle",
+              "phonetic": "/t͡ʃʏs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-1-9",
+              "text": "Auf Wiedersehen",
+              "translation": "Görüşürüz",
+              "phonetic": "/aʊ̯f ˈviːdɐˌzeːən/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-1-10",
+              "text": "Hallo, guten Morgen. Wie geht es dir?",
+              "translation": "Merhaba, günaydın. Nasılsın?",
+              "phonetic": "/haˈloː ˈɡuːtn̩ ˈmɔʁɡn̩ viː ɡeːt ɛs diːɐ̯/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "lektion-4",
+          "title": "Sich Vorstellen",
+          "type": "pronunciation",
+          "order": 2,
+          "items": [
+            {
+              "id": "de-a0-2-2-1",
+              "text": "Ich heiße...",
+              "translation": "Benim adım...",
+              "phonetic": "/ɪç ˈhaɪsə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-2-2",
+              "text": "Mein Name ist...",
+              "translation": "Adım...",
+              "phonetic": "/maɪn naːmə ɪst/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-2-3",
+              "text": "Ich komme aus...",
+              "translation": "...'lıyım/...'den geliyorum",
+              "phonetic": "/ɪç ˈkɔmə aʊs/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-2-4",
+              "text": "Ich wohne in...",
+              "translation": "...'de yaşıyorum",
+              "phonetic": "/ɪç ˈvoːnə ɪn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-2-5",
+              "text": "Ich bin ... Jahre alt",
+              "translation": "... yaşındayım",
+              "phonetic": "/ɪç bɪn ... ˈjaːʁə alt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-2-6",
+              "text": "Ich bin Student",
+              "translation": "Öğrenciyim (erkek)",
+              "phonetic": "/ɪç bɪn ʃtuˈdɛnt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-2-7",
+              "text": "Ich bin Studentin",
+              "translation": "Öğrenciyim (kadın)",
+              "phonetic": "/ɪç bɪn ʃtuˈdɛntɪn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-2-8",
+              "text": "Ich mag Deutsch",
+              "translation": "Almanca seviyorum",
+              "phonetic": "/ɪç maːk dɔʏtʃ/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-2-9",
+              "text": "Freut mich",
+              "translation": "Tanıştığımıza memnun oldum",
+              "phonetic": "/fʁɔʏt mɪç/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-2-2-10",
+              "text": "Ich heiße Hans. Ich komme aus Deutschland. Ich bin fünfundzwanzig Jahre alt.",
+              "translation": "Benim adım Hans. Almanya'dan geliyorum. Yirmi beş yaşındayım.",
+              "phonetic": "/ɪç ˈhaɪsə hans ɪç ˈkɔmə aʊs ˈdɔʏtʃlant ɪç bɪn ˈfʏnfʔʊntˌt͡svant͡sɪç ˈjaːʁə alt/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modul-3",
+      "title": "Zahlen und Grundwortschatz",
+      "description": "Zahlen 1-20 und grundlegender Wortschatz für den Alltag",
+      "order": 3,
+      "lessons": [
+        {
+          "id": "lektion-5",
+          "title": "Zahlen (1-10)",
+          "type": "mixed",
+          "order": 1,
+          "items": [
+            {
+              "id": "de-a0-3-1-1",
+              "text": "eins",
+              "translation": "bir",
+              "phonetic": "/aɪns/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-1-2",
+              "text": "zwei",
+              "translation": "iki",
+              "phonetic": "/t͡svaɪ̯/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-1-3",
+              "text": "drei",
+              "translation": "üç",
+              "phonetic": "/dʁaɪ̯/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-1-4",
+              "text": "vier",
+              "translation": "dört",
+              "phonetic": "/fiːɐ̯/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-1-5",
+              "text": "fünf",
+              "translation": "beş",
+              "phonetic": "/fʏnf/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-1-6",
+              "text": "sechs",
+              "translation": "altı",
+              "phonetic": "/zɛks/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-1-7",
+              "text": "sieben",
+              "translation": "yedi",
+              "phonetic": "/ˈziːbn̩/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-1-8",
+              "text": "acht",
+              "translation": "sekiz",
+              "phonetic": "/axt/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-1-9",
+              "text": "neun",
+              "translation": "dokuz",
+              "phonetic": "/nɔʏn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-1-10",
+              "text": "Eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn.",
+              "translation": "Bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on.",
+              "phonetic": "/aɪns t͡svaɪ̯ dʁaɪ̯ fiːɐ̯ fʏnf zɛks ˈziːbn̩ axt nɔʏn t͡seːn/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        },
+        {
+          "id": "lektion-6",
+          "title": "Zahlen (11-20) und Ja/Nein",
+          "type": "dictation",
+          "order": 2,
+          "items": [
+            {
+              "id": "de-a0-3-2-1",
+              "text": "elf",
+              "translation": "on bir",
+              "phonetic": "/ɛlf/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-2-2",
+              "text": "zwölf",
+              "translation": "on iki",
+              "phonetic": "/t͡svœlf/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-2-3",
+              "text": "dreizehn",
+              "translation": "on üç",
+              "phonetic": "/ˈdʁaɪ̯t͡seːn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-2-4",
+              "text": "vierzehn",
+              "translation": "on dört",
+              "phonetic": "/ˈfiːɐ̯t͡seːn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-2-5",
+              "text": "fünfzehn",
+              "translation": "on beş",
+              "phonetic": "/ˈfʏnft͡seːn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-2-6",
+              "text": "sechzehn",
+              "translation": "on altı",
+              "phonetic": "/ˈzɛçt͡seːn/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-2-7",
+              "text": "ja",
+              "translation": "evet",
+              "phonetic": "/jaː/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-2-8",
+              "text": "nein",
+              "translation": "hayır",
+              "phonetic": "/naɪ̯n/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-2-9",
+              "text": "danke",
+              "translation": "teşekkürler",
+              "phonetic": "/ˈdankə/",
+              "audio_only_checkpoint": false
+            },
+            {
+              "id": "de-a0-3-2-10",
+              "text": "Ja, ich bin fünfzehn Jahre alt. Nein, ich bin nicht zwanzig Jahre alt.",
+              "translation": "Evet, on beş yaşındayım. Hayır, yirmi yaşında değilim.",
+              "phonetic": "/jaː ɪç bɪn ˈfʏnft͡seːn ˈjaːʁə alt naɪ̯n ɪç bɪn nɪçt ˈt͡svant͡sɪç ˈjaːʁə alt/",
+              "audio_only_checkpoint": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
